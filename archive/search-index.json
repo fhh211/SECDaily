@@ -1,7 +1,2345 @@
 {
-  "updated_at": "2026-12-04 03:35:00",
-  "total": 68729,
+  "updated_at": "2026-12-05 11:11:00",
+  "total": 69063,
   "articles": [
+    {
+      "title": "首批“人民信源”生态伙伴！长亭科技以AI安全能力守护时代可信",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390910&idx=2&sn=ec6a40d7d2d75e7ab2b524071dbe3d15",
+      "source": "长亭科技",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "风骚律师s03e01",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-04-better-call-saul-s03e01.html",
+      "source": "SEISAMUSE",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "金融行业网络安全监测月报(202611)",
+      "url": "https://blog.netlab.360.com/jin-rong-xing-ye-wang-luo-an-quan-jian-ce-yue-bao-202611/",
+      "source": "360 Netlab Blog - Network Security Research Lab at 360",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "达成必要的共识并不要求对方的观念彻底改变。",
+      "url": "https://zhurongshuo.com/posts/2026/12/0406/",
+      "source": "祝融说。",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "踩坑的君主",
+      "url": "https://dyrnq.com/%e8%b8%a9%e5%9d%91%e7%9a%84%e5%90%9b%e4%b8%bb/",
+      "source": "博客",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "财通记账、复盘盒子、优理宝……这34款APP及SDK存在违法违规收集个人信息等行为",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269001&idx=2&sn=dfa404389f2931eb52d9dd4d71c2e10a",
+      "source": "中国信息安全",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118097&idx=1&sn=3b58e1189c6663d3d575a77130d85bd8",
+      "source": "极客公园",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "谷歌 Antigravity 桌面端从 0 到 1：2 个实战跑通 Agent，权限、额度、插件一次讲清",
+      "url": "https://mingnify.com/zh/blog/p/google-antigravity-desktop-zero-to-one/",
+      "source": "明立非|Mingnify的博客",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "诚邀渠道合作伙伴共启新征程",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539202&idx=3&sn=c07ca987359bd74805f016ccd4f683d5",
+      "source": "火绒安全",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "评论 | 厘清言论边界，莫让“饭圈”成“戾场”",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269001&idx=5&sn=360e7f5ee925199c1bee12974515385d",
+      "source": "中国信息安全",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "观点 | 智能体“读取”用户手机应用程序里内容的法律思考",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269001&idx=3&sn=9b16cf7bf37019493b4b1347db15e7f5",
+      "source": "中国信息安全",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "观点 | 合理配置智能体应用中网络安全保护义务",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269001&idx=4&sn=e99201fc95249d84f480006af76cb8c3",
+      "source": "中国信息安全",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "行动中的“史密斯探员”：面向互联网规模的 MCP 工具自动化安全分析",
+      "url": "https://paper.seebug.org/3542",
+      "source": "Paper - 知道创宇404实验室",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "腾讯 WorkBuddy：汇报变长，问题解决了吗？",
+      "url": "https://lukefan.com/2026/12/04/tencent-workbuddy-ai-reports-cyber-loop/",
+      "source": "老范讲故事｜AI、大模型与商业世界的故事",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "美国国防部正在将网络安全重点转向武器系统和运营技术",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247516989&idx=2&sn=7ef54a159517afef6fc9698b7c0485d2",
+      "source": "安全内参",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "网络安全信息与动态周报2026年第48期（11月23日-11月29日）",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526607&idx=2&sn=47d17bf73253792c755b916da5d688dd",
+      "source": "深信服千里目安全技术中心",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+      "source": "阮一峰的网络日志",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "用本地大模型实现博客垃圾评论检测接口",
+      "url": "https://www.suiyan.cc/blog/20261204212029",
+      "source": "碎言",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "独立站免费域名邮箱怎么选？3 套零成本收发方案与配置教程汇总",
+      "url": "https://kerrynotes.com/custom-domain-email-guide/",
+      "source": "Kerry的学习笔记",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "火绒小问答——「企业版」摄像头防护如何使用",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539202&idx=1&sn=8757457490c8323b8195d60cacc39a03",
+      "source": "火绒安全",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "深度思考的框架",
+      "url": "https://blog.devtang.com/2026/12/04/deep-thinking-steps/",
+      "source": "唐巧的博客",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "每日安全动态推送(26/12/4)",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDYyNDI0MA==&mid=2651960603&idx=1&sn=582cc36eaf54bd4ef7e76531df8f6b3e",
+      "source": "腾讯玄武实验室",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "每周高级威胁情报解读(2026.11.27~12.03)",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=1&sn=0d8072e147e7105e7db1d821d8744156",
+      "source": "奇安信威胁情报中心",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "每周勒索威胁摘要",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5Mzg5MDM3NQ==&mid=2247498665&idx=1&sn=1d11d5a101b1180ac0d265c82cb3133a",
+      "source": "奇安信病毒响应中心",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "校园里下了一场没留住的雪",
+      "url": "https://xingwangzhe.fun/posts/campus-december-snow-20261203/",
+      "source": "姓王者的博客",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "林酸",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-05-Lin-Sour.html",
+      "source": "SEISAMUSE",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "本地 AMD 显卡部署 vLLM 复盘：从 Ubuntu 到并发压测",
+      "url": "https://paugram.com/tech/local-amd-gpu-vllm-review-from-ubuntu-to-testing.html",
+      "source": "保罗的小宇宙",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "本周五求职专栏！高薪岗位更新汇总",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625166&idx=3&sn=f01b2b3f498620da387691afb5cbb6c0",
+      "source": "看雪学苑",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "曾匹夫之不若，固无可论者也",
+      "url": "https://dyrnq.com/%e6%9b%be%e5%8c%b9%e5%a4%ab%e4%b9%8b%e4%b8%8d%e8%8b%a5%ef%bc%8c%e5%9b%ba%e6%97%a0%e5%8f%af%e8%ae%ba%e8%80%85%e4%b9%9f/",
+      "source": "博客",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "智能体安全迎来“新标尺” 360率先通过中国信通院评估",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587355&idx=1&sn=72c5b15c5e95d335727c1eb2d47474f9",
+      "source": "360数字安全",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "新国标实施！关乎工控、通信、物联网、低空经济设备底层安全",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145428&idx=1&sn=495dcd6653345ed695cd95d0a399161f",
+      "source": "威努特安全网络",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "数据恢复 R-Studio 9.5 Build 191877网络技术员学习版",
+      "url": "https://masuit.net/1538",
+      "source": "懒得勤快的博客_互联网分享精神",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "招商银行万事达人民币借记卡实办：学生怎么领卡，Google Pay 能不能绑？",
+      "url": "https://xingwangzhe.fun/posts/cmb-mastercard-debit-card-google-pay/",
+      "source": "姓王者的博客",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "抖音生活服务反爬专测上线！漏洞奖金1000元起步！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496464&idx=1&sn=fcbd4f0aae94fc3f8bb12d214da3c5e4",
+      "source": "字节跳动安全中心",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "我让一个小型神经网络学习加法，然后打开了它的内部结构",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUyMTUwMzI3Ng==&mid=2247486624&idx=1&sn=65e8a2e0bfd487cf5d34ae2a890f9a5c",
+      "source": "OnionSec",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "我的读书笔记：不复盘的仗，感觉少了灵魂",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3Njk2OTIzOQ==&mid=2247488321&idx=1&sn=d85cf703947db3c84150adcb4fe57a84",
+      "source": "我的安全视界观",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "我用Gemini开发了FoliaMD后卸载了Obsidian和VSCode",
+      "url": "https://mianao.info/gemini-foliamd-uninstall-vscode-obsidian/",
+      "source": "不吐不快",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "工程中心受邀出席学科建设与科研管理交流大会 共探医疗行业网络与数据安全治理新路径",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5OTQ0NzY3Ng==&mid=2247505755&idx=1&sn=a1e77289d002c5052141104cd0045d61",
+      "source": "信息安全国家工程研究中心",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "安全热点周报：黑客利用 WP Rocket 严重漏洞入侵 WordPress 网站，无需认证即可远程执行代码",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508332&idx=1&sn=0163a13978b70f2397243b1211aff961",
+      "source": "奇安信 CERT",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "多国央行加快部署后量子密码，银行业或新增数百亿元网安预算",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247516989&idx=1&sn=d3823e334aef2dce5328da67fa96f0fa",
+      "source": "安全内参",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "博客加速实践：快不快，用数据说话",
+      "url": "https://liudon.com/posts/hugo-blog-ga4-observability/",
+      "source": "序 on 流动",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "南宋光宁",
+      "url": "https://dyrnq.com/%e5%8d%97%e5%ae%8b%e5%85%89%e5%ae%81/",
+      "source": "博客",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "加里宁格勒",
+      "url": "https://dyrnq.com/%e5%8a%a0%e9%87%8c%e5%ae%81%e6%a0%bc%e5%8b%92/",
+      "source": "博客",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "关于“银狐”木马“灰鹦（G04）”团伙攻击态势深入分析报告",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502714&idx=1&sn=c6ae1b5374450ef983de9931be6e3663",
+      "source": "国家互联网应急中心CNCERT",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "共建“AI＋安全”产学研创新高地，长亭科技与中关村两院达成战略合作",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390910&idx=1&sn=2bb94bb91ae1c7c7af1a8e043c33b986",
+      "source": "长亭科技",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "八巨头罕见联手：AI正在拆掉HTTPS的地基",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791082&idx=1&sn=6e197dda1a9f903b671e3746673cb402",
+      "source": "安全客",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "免费开源的 Windows 文件搜索、快速启动器——Win顺(WinShun) 0.65",
+      "url": "https://masuit.net/56",
+      "source": "懒得勤快的博客_互联网分享精神",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "偶遇贺岁纪念币",
+      "url": "https://jiangcl.com/5192",
+      "source": "蒙需",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "修复 Hugo 博客文章修改日期全被 CI 刷新的问题",
+      "url": "https://scottyeung.top/2026/fix-hugo-lastmod-in-ci/",
+      "source": "YeungYeah's Context",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "供应链安全威胁档案周报——W49",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=2&sn=a293b42513a6ab1702135549cf9261df",
+      "source": "奇安信威胁情报中心",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "你的API Key真的安全吗？LiteLLM供应链投毒事件复盘",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500399&idx=1&sn=180064ec3f979c522a7812a5ca0e1c01",
+      "source": "复旦白泽战队",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "伊朗推动情报机构重组并扩大反间谍管理权限，伊国内安全政策调整对我在伊经贸合作、海外战略项目及人员安全带来的潜在风险",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570365&idx=2&sn=f85578f2cb6fca8399db038e38312e5a",
+      "source": "情报分析师",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "从非洲到欧洲——国际刑警组织如何利用跨国数据追踪恐怖主义与犯罪网络？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570365&idx=1&sn=ebb675b5b4105992cfe3ffeca4d8fd6a",
+      "source": "情报分析师",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "从网络防御到业务韧性：构建面向勒索攻击的可信恢复体系",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269001&idx=1&sn=5f0b33576a70d29c23b3e88dc13b2494",
+      "source": "中国信息安全",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "从最近两个月完成的48个项目看 AI 红队和人工红队的区别",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzODQxMjM2NQ==&mid=2247502268&idx=1&sn=09f040ac270ef9f9ec451cbd869ce613",
+      "source": "默安科技",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "从AI对密码学的威胁想开去",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490120&idx=1&sn=986cc8265d7d4ea8efcb8988a1731fea",
+      "source": "青衣十三楼飞花堂",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "中国信息安全测评中心主任彭涛：以人为本 向上向善",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664268985&idx=1&sn=ec95cc288519a87b5a57704bfa8172f3",
+      "source": "中国信息安全",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "【火绒安全周报】勒索组织公开拍卖英伟达绝密数据/六福集团遇数据安全事件",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539202&idx=2&sn=aec7ffc3b909386bec70b700fc1041f3",
+      "source": "火绒安全",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "【漏洞通告】vBulletin远程代码执行漏洞（CVE-2026-137330）",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494426&idx=1&sn=3b5a4296f809cf26073096851afdc415",
+      "source": "绿盟科技CERT",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "【漏洞通告】vBulletin contententry_editor 接口 PHP 对象注入远程代码执行漏洞（CVE-2026-137330）",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526607&idx=1&sn=2b3fcb56240627a2b437af829bbd806b",
+      "source": "深信服千里目安全技术中心",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "【开源报告】德国情报体系改革调研报告",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158144&idx=1&sn=78457a78561e1d01b35339880f0936fc",
+      "source": "丁爸 情报分析师的工具箱",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "【安全圈】沉睡17年钱包集体苏醒：650枚BTC连夜搬迁",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080201&idx=1&sn=b70122af51a73ab33da93ef97dbfc1a5",
+      "source": "安全圈",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "【安全圈】Linux内核21年漏洞：IPv6包绕过防火墙",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080201&idx=3&sn=5eaaa16aaf202e262bb5707bca740cf2",
+      "source": "安全圈",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "【安全圈】700万诈骗案牵出AI算力黑市：非官方Seedance API三层套路翻车",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080201&idx=2&sn=dd64bd48c8dc841ec661950769b38730",
+      "source": "安全圈",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "《中国信息安全》杂志2026年第11期目录",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664268985&idx=2&sn=9930bdc2afcc51811c93c416535c1985",
+      "source": "中国信息安全",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "“产、学、研、用”四方共话抗量子密码迁移提速",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625166&idx=2&sn=cc56d35087b5025168177c08f534fb76",
+      "source": "看雪学苑",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "zimbra-vulnerability-tracker",
+      "url": "https://kitploit.com/en/tools/github/jburgess-r7/zimbra-vulnerability-tracker",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "zimbra-vulnerability-tracker",
+      "url": "https://kitploit.com/en/tools/github/jburgess-r7/zimbra-vulnerability-tracker",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "zaproxy w2026-12-03",
+      "url": "https://kitploit.com/en/posts/zaproxy-c40176e76d508782",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "zaproxy w2026-12-03",
+      "url": "https://kitploit.com/en/posts/zaproxy-c40176e76d508782",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "x86的Windows上用QEMU仿真运行银河麒麟V10 SP1 龙芯版",
+      "url": "https://blog.xulihang.me/try-kylin-os-loongarch-version-with-qemu/",
+      "source": "xulihang's blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "vBulletin2Shell：无需登录即可运行命令的严重漏洞",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527897&idx=2&sn=f802a8346e78796f852bebe46a9c088b",
+      "source": "代码卫士",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "prowler v5.54.0",
+      "url": "https://kitploit.com/en/posts/prowler-6d3e127e03dd254b",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "prowler v5.54.0",
+      "url": "https://kitploit.com/en/posts/prowler-6d3e127e03dd254b",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "product-security",
+      "url": "https://kitploit.com/en/tools/github/nvidia/product-security",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "product-security",
+      "url": "https://kitploit.com/en/tools/github/nvidia/product-security",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "osint_stuff_tool_collection — Updated!",
+      "url": "https://kitploit.com/en/posts/osint_stuff_tool_collection-b24e291345d01da1",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "osint_stuff_tool_collection — Updated!",
+      "url": "https://kitploit.com/en/posts/osint_stuff_tool_collection-b24e291345d01da1",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "openness-collector",
+      "url": "https://kitploit.com/en/tools/github/s4e-io/openness-collector",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "openness-collector",
+      "url": "https://kitploit.com/en/tools/github/s4e-io/openness-collector",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "opencti v7.261204.1",
+      "url": "https://kitploit.com/en/posts/opencti-a7f8dd3614b60aac",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "opencti v7.261204.1",
+      "url": "https://kitploit.com/en/posts/opencti-a7f8dd3614b60aac",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "open-suite",
+      "url": "https://kitploit.com/en/tools/github/scottsturrock/open-suite",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "open-suite",
+      "url": "https://kitploit.com/en/tools/github/scottsturrock/open-suite",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "macOS 下 Obsidian导出 PDF 中文变空白的完美解决方案",
+      "url": "https://www.uedbox.com/post/120211/",
+      "source": "体验盒子",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "curl上传参数核心对比：`-F`、`-d` 与 `-T`",
+      "url": "https://dyrnq.com/curl-%e4%b8%8a%e4%bc%a0%e5%8f%82%e6%95%b0%e6%a0%b8%e5%bf%83%e5%af%b9%e6%af%94%ef%bc%9a-f%e3%80%81-d-%e4%b8%8e-t/",
+      "source": "博客",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "craft-anything v0.6.1-nightly.20261204.47284095854.1.g43e0021289ee",
+      "url": "https://kitploit.com/en/posts/craft-anything-f4a6a70b7544b805",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "craft-anything v0.6.1-nightly.20261204.47284095854.1.g43e0021289ee",
+      "url": "https://kitploit.com/en/posts/craft-anything-f4a6a70b7544b805",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Zimbra Flaws Let Attackers Hijack Mailboxes and Bypass Password Resets",
+      "url": "https://securityaffairs.com/204630/hacking/zimbra-flaws-let-attackers-hijack-mailboxes-and-bypass-password-resets.html",
+      "source": "Security Affairs",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Woolworths discloses data breach affecting 14 million Australians",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Web chat agents: Metrics, Costs, and Common Failure Modes",
+      "url": "https://www.trustlook.com/blog/web-chat-agents-metrics-costs-failure-modes/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Waveglass: An Open-Source Driver for Cheap MSi2500/MSi001 RSP1 Clones and a 24/7 Raspberry Pi Radio Logger",
+      "url": "https://www.rtl-sdr.com/waveglass-an-open-source-driver-for-cheap-msi2500-msi001-rsp1-clones-and-a-24-7-raspberry-pi-radio-logger/",
+      "source": "rtl-sdr.com",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Vulnerability & Patch Roundup — November 2026",
+      "url": "https://blog.sucuri.net/2026/11/vulnerability-patch-roundup-november-2026.html",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Voice-of-customer automation: Workflow Design, Metrics, and Team Handoffs",
+      "url": "https://www.trustlook.com/blog/voice-of-customer-automation-workflow-design-metrics-and-team-handoffs/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Voice-of-customer automation: Practical Playbook for SaaS and B2B Teams",
+      "url": "https://www.trustlook.com/blog/voice-of-customer-automation-practical-playbook-for-saas-and-b2b-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Voice-of-customer automation: How to Turn Conversations Into Actionable Signals",
+      "url": "https://www.trustlook.com/blog/voice-of-customer-automation-how-to-turn-conversations-into-actionable-signals/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Vendor scorecard: Free Template and How to Use It",
+      "url": "https://www.trustlook.com/blog/vendor-scorecard-free-template-and-how-to-use-it/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Vendor scorecard: Examples, Scoring Criteria, and Downloadable Framework",
+      "url": "https://www.trustlook.com/blog/vendor-scorecard-examples-scoring-criteria-and-downloadable-framework/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Vendor scorecard: A Complete 2027 Checklist for Teams",
+      "url": "https://www.trustlook.com/blog/vendor-scorecard-a-complete-2027-checklist-for-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "ValveRadioSdr: A Vintage Vacuum Tube Radio Simulator for the RTL-SDR",
+      "url": "https://www.rtl-sdr.com/valveradiosdr-a-vintage-vacuum-tube-radio-simulator-for-the-rtl-sdr/",
+      "source": "rtl-sdr.com",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Update: search-for-compression.py Version 0.0.9",
+      "url": "https://blog.didierstevens.com/2026/12/04/update-search-for-compression-py-version-0-0-9/",
+      "source": "Didier Stevens",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Update Fri Dec  4 15:35:13 UTC 2026",
+      "url": "https://github.com/trickest/cve/commit/dc847a0c512a3f3fc1175af3c433789654ea01bf",
+      "source": "Recent Commits to cve:main",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "UK Advances Targeted Ransomware Payment Ban",
+      "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "source": "SecurityWeek",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "U.S. CISA adds Acronis Backup flaw to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/204669/hacking/u-s-cisa-adds-acronis-backup-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+      "source": "Security Affairs",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Types of SSL certificates explained: DV, OV, EV, wildcard and SAN",
+      "url": "https://blog.sucuri.net/2026/12/types-of-ssl-certificates-explained-dv-ov-ev-wildcard-and-san.html",
+      "source": "Sucuri Blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Types of SSL certificates explained: DV, OV, EV, wildcard and SAN",
+      "url": "https://blog.sucuri.net/2026/12/types-of-ssl-certificates-explained-dv-ov-ev-wildcard-and-san.html",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Twitter Hacked – The Forum Alias That Led to a Real Name",
+      "url": "https://www.darknet.org.uk/2026/12/twitter-hacked-forum-alias-that-stickler/",
+      "source": "Darknet.org.uk",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Twitter Hacked – The Forum Alias That Led to a Real Name",
+      "url": "https://www.darknet.org.uk/2026/12/twitter-hacked-forum-alias-that-stickler/",
+      "source": "Darknet.org.uk",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Twitter Hacked – The Forum Alias That Led to a Real Name",
+      "url": "https://www.darknet.org.uk/2026/12/twitter-hacked-forum-alias-that-stickler/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Tool-calling APIs: Testing, Versioning, and Troubleshooting Guide",
+      "url": "https://www.trustlook.com/blog/tool-calling-apis-testing-versioning-and-troubleshooting-guide/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Tool-calling APIs: Developer Guide, Examples, and Security Notes",
+      "url": "https://www.trustlook.com/blog/tool-calling-apis-developer-guide-examples-and-security-notes/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Tool-calling APIs: Architecture Patterns for Production Integrations",
+      "url": "https://www.trustlook.com/blog/tool-calling-apis-architecture-patterns-for-production-integrations/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Threat Intelligence",
+      "url": "https://kitploit.com/en/tools/gitlab/darkradarcom/threat-intelligence",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Threat Intelligence",
+      "url": "https://kitploit.com/en/tools/gitlab/darkradarcom/threat-intelligence",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Third-Party Risk",
+      "url": "https://kitploit.com/en/tools/gitlab/darkradarcom/third-party-risk",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Third-Party Risk",
+      "url": "https://kitploit.com/en/tools/gitlab/darkradarcom/third-party-risk",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)",
+      "url": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/",
+      "source": "SentinelOne",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "The Cyber Express Weekly Cyber Roundup: AI-Enabled Hackers Breach Canada, FBI Launches Countershift, and More",
+      "url": "https://thecyberexpress.com/weekly-roundup-canada-ai-breach-fbi/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Texas investigating cyberattack on state environmental agency",
+      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Support automation with webhooks: Testing, Versioning, and Troubleshooting Guide",
+      "url": "https://www.trustlook.com/blog/support-automation-with-webhooks-testing-versioning-and-troubleshooting-guide/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Support automation with webhooks: Developer Guide, Examples, and Security Notes",
+      "url": "https://www.trustlook.com/blog/support-automation-with-webhooks-developer-guide-examples-and-security-notes/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Support automation with webhooks: Architecture Patterns for Production Integrations",
+      "url": "https://www.trustlook.com/blog/support-automation-with-webhooks-architecture-patterns-for-production-integrations/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Support agent downtime: Signals, Alerts, and Runbook Examples",
+      "url": "https://www.trustlook.com/blog/support-agent-downtime-signals-alerts-runbook-examples/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Support agent downtime: Operational Playbook for Production Teams",
+      "url": "https://www.trustlook.com/blog/support-agent-downtime-operational-playbook-production/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Support agent downtime: How to Improve Reliability Without Slowing Delivery",
+      "url": "https://www.trustlook.com/blog/support-agent-downtime-improve-reliability-without-slowing-delivery/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Support agent RFP template: Free Template and How to Use It",
+      "url": "https://www.trustlook.com/blog/support-agent-rfp-template-free-template-and-how-to-use-it/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Support agent RFP template: Examples, Scoring Criteria, and Downloadable Framework",
+      "url": "https://www.trustlook.com/blog/support-agent-rfp-template-examples-scoring-criteria-and-downloadable-framework/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Support agent RFP template: A Complete 2027 Checklist for Teams",
+      "url": "https://www.trustlook.com/blog/support-agent-rfp-template-a-complete-2027-checklist-for-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Sophos says 54% of enterprises paid; public records say 7%",
+      "url": "https://ransomnews.com/sophos-enterprise-ransomware-2026-payment-rate/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Sintesi riepilogativa delle campagne malevole nella settimana del 28 Novembre – 4 Dicembre",
+      "url": "https://cert-agid.gov.it/news/sintesi-riepilogativa-delle-campagne-malevole-nella-settimana-del-28-novembre-4-dicembre/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Sex, drugs, and knives: Amazon cracks down on kids’ AI toys",
+      "url": "https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys",
+      "source": "Malwarebytes",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Sentinel Pi - Personal CLI CyberLab",
+      "url": "https://kitploit.com/en/tools/gitlab/dobybaxter127/sentinelpi",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Sentinel Pi - Personal CLI CyberLab",
+      "url": "https://kitploit.com/en/tools/gitlab/dobybaxter127/sentinelpi",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "S-net 连续波形下载工具",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-04-snet-waveform-tools.html",
+      "source": "SEISAMUSE",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Renewal intelligence: Workflow Design, Metrics, and Team Handoffs",
+      "url": "https://www.trustlook.com/blog/renewal-intelligence-workflow-design-metrics-and-team-handoffs/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Renewal intelligence: Practical Playbook for SaaS and B2B Teams",
+      "url": "https://www.trustlook.com/blog/renewal-intelligence-practical-playbook-for-saas-and-b2b-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Renewal intelligence: How to Turn Conversations Into Actionable Signals",
+      "url": "https://www.trustlook.com/blog/renewal-intelligence-how-to-turn-conversations-into-actionable-signals/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Release management for agents: Signals, Alerts, and Runbook Examples",
+      "url": "https://www.trustlook.com/blog/release-management-for-agents-signals-alerts-and-runbook-examples/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Release management for agents: Operational Playbook for Production Teams",
+      "url": "https://www.trustlook.com/blog/release-management-for-agents-operational-playbook-for-production-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Release management for agents: How to Improve Reliability Without Slowing Delivery",
+      "url": "https://www.trustlook.com/blog/release-management-for-agents-how-to-improve-reliability-without-slowing-delivery/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "QR Porn, Microsoft, Releak, Pluto, Claude, Patch Times, Lark's Tongues, Aaran Leyland - SWN #639",
+      "url": "http://sites.libsyn.com/18678/qr-porn-microsoft-releak-pluto-claude-patch-times-larks-tongues-aaran-leyland-swn-639",
+      "source": "Security Weekly Podcast Network (Audio)",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Product feedback agents: Workflow Design, Metrics, and Team Handoffs",
+      "url": "https://www.trustlook.com/blog/product-feedback-agents-workflow-design-metrics-and-team-handoffs/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Product feedback agents: Practical Playbook for SaaS and B2B Teams",
+      "url": "https://www.trustlook.com/blog/product-feedback-agents-practical-playbook-for-saas-and-b2b-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Product feedback agents: How to Turn Conversations Into Actionable Signals",
+      "url": "https://www.trustlook.com/blog/product-feedback-agents-how-to-turn-conversations-into-actionable-signals/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Post-Quantum Cryptography After the NSA Warning: Find Your 256-Bit Curves, Skip the Panic, Watch for the Scams",
+      "url": "https://cyble.com/blog/post-quantum-cryptography-after-the-nsa-warning/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Polish public health institute restricts IT access after cyber incident",
+      "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Pointers to cryptographic analysis",
+      "url": "https://shostack.org/blog/pointers-to-cryptographic-analysis/",
+      "source": "Shostack & Friends Blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Phishing and Brand Protection",
+      "url": "https://kitploit.com/en/tools/gitlab/darkradarcom/phishing-brand-protection",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Phishing and Brand Protection",
+      "url": "https://kitploit.com/en/tools/gitlab/darkradarcom/phishing-brand-protection",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "PLC2Shell: CODESYS 严重漏洞可使黑客无需密码即可接管工业控制器",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527897&idx=1&sn=3606b51285994558899a29d66586cec5",
+      "source": "代码卫士",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Operation Silent Payout: hackers steal $265,000 through legitimate payment systems",
+      "url": "https://securityaffairs.com/204654/cyber-crime/operation-silent-payout-hackers-steal-265000-through-legitimate-payment-systems.html",
+      "source": "Security Affairs",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Online 55mila password di forze dell’ordine e ministeri, anche la Pec del caso Revolut - IrpiMedia",
+      "url": "https://www.irpimedia.eu/online-55mila-password-di-forze-dell-ordine-e-ministeri-caso-revolut/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Onboarding success agents: Workflow Design, Metrics, and Team Handoffs",
+      "url": "https://www.trustlook.com/blog/onboarding-success-agents-workflow-design-metrics-and-team-handoffs/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Onboarding success agents: Practical Playbook for SaaS and B2B Teams",
+      "url": "https://www.trustlook.com/blog/onboarding-success-agents-practical-playbook-for-saas-and-b2b-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Onboarding success agents: How to Turn Conversations Into Actionable Signals",
+      "url": "https://www.trustlook.com/blog/onboarding-success-agents-how-to-turn-conversations-into-actionable-signals/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Omnichannel agent routing: Metrics, Costs, and Common Failure Modes",
+      "url": "https://www.trustlook.com/blog/omnichannel-agent-routing-metrics-costs-failure-modes/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Omnichannel agent routing: Implementation Guide with Routing Examples",
+      "url": "https://www.trustlook.com/blog/omnichannel-agent-routing-implementation-routing-examples/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Omnichannel agent routing: Channel Strategy, UX, and Security Considerations",
+      "url": "https://www.trustlook.com/blog/omnichannel-agent-routing-channel-strategy-ux-security/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "NPS follow-up agents: Workflow Design, Metrics, and Team Handoffs",
+      "url": "https://www.trustlook.com/blog/nps-follow-up-agents-workflow-design-metrics-and-team-handoffs/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "NPS follow-up agents: Practical Playbook for SaaS and B2B Teams",
+      "url": "https://www.trustlook.com/blog/nps-follow-up-agents-practical-playbook-for-saas-and-b2b-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "NPS follow-up agents: How to Turn Conversations Into Actionable Signals",
+      "url": "https://www.trustlook.com/blog/nps-follow-up-agents-how-to-turn-conversations-into-actionable-signals/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Model outage fallback: Signals, Alerts, and Runbook Examples",
+      "url": "https://www.trustlook.com/blog/model-outage-fallback-signals-alerts-and-runbook-examples/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Model outage fallback: Operational Playbook for Production Teams",
+      "url": "https://www.trustlook.com/blog/model-outage-fallback-operational-playbook-production/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Model outage fallback: How to Improve Reliability Without Slowing Delivery",
+      "url": "https://www.trustlook.com/blog/model-outage-fallback-how-to-improve-reliability-without-slowing-delivery/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "MCP support agents: Testing, Versioning, and Troubleshooting Guide",
+      "url": "https://www.trustlook.com/blog/mcp-support-agents-testing-versioning-and-troubleshooting-guide/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "MCP support agents: Developer Guide, Examples, and Security Notes",
+      "url": "https://www.trustlook.com/blog/mcp-support-agents-developer-guide-examples-and-security-notes/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "MCP support agents: Architecture Patterns for Production Integrations",
+      "url": "https://www.trustlook.com/blog/mcp-support-agents-architecture-patterns-for-production-integrations/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Linux如何优先IPv4避免IPv6不稳定影响网络栈",
+      "url": "https://localfreedom.pages.dev/p/linux%E5%A6%82%E4%BD%95%E4%BC%98%E5%85%88ipv4%E9%81%BF%E5%85%8Dipv6%E4%B8%8D%E7%A8%B3%E5%AE%9A%E5%BD%B1%E5%93%8D%E7%BD%91%E7%BB%9C%E6%A0%88/",
+      "source": "局域自由博客",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Le ultime dall’Italia, minacce e attacchi AI, compromissioni e breach inediti",
+      "url": "https://www.telsy.com/le-ultime-dallitalia-minacce-e-attacchi-ai-compromissioni-e-breach-inediti/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Kaspersky uncovers new HiveMind backdoor targeting Russia and Belarus",
+      "url": "https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html",
+      "source": "Security Affairs",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "source": "SecurityWeek",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Inmarsat-C Signal Meter: A Free Tool for Pointing L-Band Antennas at Inmarsat Satellites",
+      "url": "https://www.rtl-sdr.com/inmarsat-c-signal-meter-a-free-tool-for-pointing-l-band-antennas-at-inmarsat-satellites/",
+      "source": "rtl-sdr.com",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Infrastruttura iperconvergente (HCI): 50 domande per scegliere senza farsi pilotare dal marketing",
+      "url": "https://www.ictsecuritymagazine.com/notizie/infrastruttura-iperconvergente-50-domande-hci/",
+      "source": "ICT Security Magazine",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+      "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+      "source": "SecurityWeek",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "source": "SecurityWeek",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
+      "url": "https://isc.sans.edu/diary/rss/33574",
+      "source": "SANS Internet Storm Center, InfoCON: green",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "IMSIcatcher",
+      "url": "https://kitploit.com/en/tools/github/28zaaky/imsicatcher",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "IMSIcatcher",
+      "url": "https://kitploit.com/en/tools/github/28zaaky/imsicatcher",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "How EFF and Certbot Are Working to Protect Websites",
+      "url": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
+      "source": "Deeplinks",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "How Can Security Teams Defend Against Agentic Offensive Frameworks? What CISA’s November 2026 Alert Means",
+      "url": "https://cyble.com/blog/aof-cisa-alert/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Harvest Now Decrypt Later (HNDL): il grande archivio del futuro, raccogliere oggi, decifrare domani",
+      "url": "https://www.ictsecuritymagazine.com/articoli/harvest-now-decrypt-later-hndl/",
+      "source": "ICT Security Magazine",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Hallucination monitoring: Signals, Alerts, and Runbook Examples",
+      "url": "https://www.trustlook.com/blog/hallucination-monitoring-signals-alerts-and-runbook-examples/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Hallucination monitoring: Operational Playbook for Production Teams",
+      "url": "https://www.trustlook.com/blog/hallucination-monitoring-operational-playbook-for-production-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Hallucination monitoring: How to Improve Reliability Without Slowing Delivery",
+      "url": "https://www.trustlook.com/blog/hallucination-monitoring-how-to-improve-reliability-without-slowing-delivery/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Google Threat Intelligence：AI威胁态势更新报告",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487037&idx=1&sn=78d083a3dbac8e534a4de663da2fda68",
+      "source": "安全行者老霍",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "source": "Schneier on Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Feature request triage: Workflow Design, Metrics, and Team Handoffs",
+      "url": "https://www.trustlook.com/blog/feature-request-triage-workflow-design-metrics-and-team-handoffs/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Feature request triage: Practical Playbook for SaaS and B2B Teams",
+      "url": "https://www.trustlook.com/blog/feature-request-triage-practical-playbook-for-saas-and-b2b-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Feature request triage: How to Turn Conversations Into Actionable Signals",
+      "url": "https://www.trustlook.com/blog/feature-request-triage-how-to-turn-conversations-into-actionable-signals/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Fake GTA VI for PC Is a Cobalt Strike Trap: Inside a Multi-Account GitHub Campaign Targeting Gamers",
+      "url": "https://flare.io/learn/resources/blog/fake-gta-vi-cobalt-strike-github",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+      "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+      "source": "SecurityWeek",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Extortion gang emails LifeStance patients a link to leaked data",
+      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data",
+      "source": "Malwarebytes",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "url": "https://isc.sans.edu/diary/rss/33576",
+      "source": "SANS Internet Storm Center, InfoCON: green",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Executive Protection",
+      "url": "https://kitploit.com/en/tools/gitlab/darkradarcom/executive-protection",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Executive Protection",
+      "url": "https://kitploit.com/en/tools/gitlab/darkradarcom/executive-protection",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Ecosistema italiano della cybersicurezza: il paradosso della sovranità digitale",
+      "url": "https://www.ictsecuritymagazine.com/articoli/ecosistema-italiano-della-cybersicurezza/",
+      "source": "ICT Security Magazine",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "EFF's Reflections from MozFest 2026",
+      "url": "https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026",
+      "source": "Deeplinks",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "DoorDash says AI tools used to steal user data",
+      "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+      "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "source": "SecurityWeek",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "DoorDash Confirms Data Breach After Attackers Use AI Tools to Exploit System Flaw",
+      "url": "https://thecyberexpress.com/doordash-cyberattack/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Developer portals for AI agents: Testing, Versioning, and Troubleshooting Guide",
+      "url": "https://www.trustlook.com/blog/developer-portals-for-ai-agents-testing-versioning-and-troubleshooting-guide/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Developer portals for AI agents: Developer Guide, Examples, and Security Notes",
+      "url": "https://www.trustlook.com/blog/developer-portals-for-ai-agents-developer-guide-examples-and-security-notes/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Developer portals for AI agents: Architecture Patterns for Production Integrations",
+      "url": "https://www.trustlook.com/blog/developer-portals-for-ai-agents-architecture-patterns-for-production-integrations/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+      "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "source": "Schneier on Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Dalla gestione delle CVE al Continuous Threat Exposure Management (CTEM)",
+      "url": "https://www.ictsecuritymagazine.com/articoli/cve-gestione-ctem/",
+      "source": "ICT Security Magazine",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+      "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Customer support agent API: Testing, Versioning, and Troubleshooting Guide",
+      "url": "https://www.trustlook.com/blog/customer-support-agent-api-testing-versioning-and-troubleshooting-guide/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Customer support agent API: Developer Guide, Examples, and Security Notes",
+      "url": "https://www.trustlook.com/blog/customer-support-agent-api-developer-guide-examples-and-security-notes/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Customer support agent API: Architecture Patterns for Production Integrations",
+      "url": "https://www.trustlook.com/blog/customer-support-agent-api-architecture-patterns-for-production-integrations/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Customer success agents: Workflow Design, Metrics, and Team Handoffs",
+      "url": "https://www.trustlook.com/blog/customer-success-agents-workflow-design-metrics-and-team-handoffs/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Customer success agents: Practical Playbook for SaaS and B2B Teams",
+      "url": "https://www.trustlook.com/blog/customer-success-agents-practical-playbook-for-saas-and-b2b-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Customer success agents: How to Turn Conversations Into Actionable Signals",
+      "url": "https://www.trustlook.com/blog/customer-success-agents-how-to-turn-conversations-into-actionable-signals/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Customer health agents: Workflow Design, Metrics, and Team Handoffs",
+      "url": "https://www.trustlook.com/blog/customer-health-agents-workflow-design-metrics-and-team-handoffs/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Customer health agents: Practical Playbook for SaaS and B2B Teams",
+      "url": "https://www.trustlook.com/blog/customer-health-agents-practical-playbook-for-saas-and-b2b-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Customer health agents: How to Turn Conversations Into Actionable Signals",
+      "url": "https://www.trustlook.com/blog/customer-health-agents-how-to-turn-conversations-into-actionable-signals/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Customer advisory workflows: Workflow Design, Metrics, and Team Handoffs",
+      "url": "https://www.trustlook.com/blog/customer-advisory-workflows-workflow-design-metrics-and-team-handoffs/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Customer advisory workflows: Practical Playbook for SaaS and B2B Teams",
+      "url": "https://www.trustlook.com/blog/customer-advisory-workflows-practical-playbook-for-saas-and-b2b-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Customer advisory workflows: How to Turn Conversations Into Actionable Signals",
+      "url": "https://www.trustlook.com/blog/customer-advisory-workflows-how-to-turn-conversations-into-actionable-signals/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "CrashLoopBackOff",
+      "url": "https://dyrnq.com/crashloopbackoff/",
+      "source": "博客",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Conversation QA rubric: Free Template and How to Use It",
+      "url": "https://www.trustlook.com/blog/conversation-qa-rubric-free-template-and-how-to-use-it/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Conversation QA rubric: Examples, Scoring Criteria, and Downloadable Framework",
+      "url": "https://www.trustlook.com/blog/conversation-qa-rubric-examples-scoring-criteria-and-downloadable-framework/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Conversation QA rubric: A Complete 2027 Checklist for Teams",
+      "url": "https://www.trustlook.com/blog/conversation-qa-rubric-a-complete-2027-checklist-for-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Cloudflare 域名邮箱用 Resend + Gmail 发信：补齐 DKIM、550 报错排查与多站管理",
+      "url": "https://kerrynotes.com/cloudflare-resend-gmail-domain-email/",
+      "source": "Kerry的学习笔记",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Claude Code Auto Mode 远程代码执行攻击链复现与分析",
+      "url": "https://xz.aliyun.com/news/93568",
+      "source": "先知安全技术社区",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Claude Code Auto Mode 远程代码执行攻击链复现与分析",
+      "url": "https://xz.aliyun.com/news/93568",
+      "source": "先知安全技术社区",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Churn-risk support agents: Workflow Design, Metrics, and Team Handoffs",
+      "url": "https://www.trustlook.com/blog/churn-risk-support-agents-workflow-design-metrics-and-team-handoffs/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Churn-risk support agents: Practical Playbook for SaaS and B2B Teams",
+      "url": "https://www.trustlook.com/blog/churn-risk-support-agents-practical-playbook-for-saas-and-b2b-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Churn-risk support agents: How to Turn Conversations Into Actionable Signals",
+      "url": "https://www.trustlook.com/blog/churn-risk-support-agents-how-to-turn-conversations-into-actionable-signals/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+      "url": "https://therecord.media/cryptography-google-chrome-security",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
+      "url": "https://therecord.media/china-hackers-russia-belarus",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Checkmarx Named a Leader for the 8th Time in the 2026 Gartner® Magic Quadrant™ for Application Security Testing",
+      "url": "https://checkmarx.com/blog/checkmarx-named-leader-8th-time-2026-gartner-magic-quadrant-ast/",
+      "source": "Checkmarx",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "CNVD第47期周报：0day漏洞占比达77%；AWS监测AI系统成增长最快攻击目标，利用尝试一年增约800%｜牛览",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143467&idx=2&sn=a0419cc26ab21e45907f54d0d0831fca",
+      "source": "安全牛",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "BreachForums leak: dumped on 11 August by a new admin",
+      "url": "https://ransomnews.com/breachforums-bf-st-leak-admin-dump-2026/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "BreachForums Hacked Again as Rival Cybercrime Forum Leaks 711,000 Email Addresses",
+      "url": "https://thecyberexpress.com/breachforums-hacked/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Attack Surface Management",
+      "url": "https://kitploit.com/en/tools/gitlab/darkradarcom/attack-surface-management",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Attack Surface Management",
+      "url": "https://kitploit.com/en/tools/gitlab/darkradarcom/attack-surface-management",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "ArtexPot",
+      "url": "https://kitploit.com/en/tools/github/nebusec/artexpot",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "ArtexPot",
+      "url": "https://kitploit.com/en/tools/github/nebusec/artexpot",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+      "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Android逆向实战：客户端逻辑分析与签名校验研究",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625166&idx=1&sn=db5de60f760c985820decfb770065b46",
+      "source": "看雪学苑",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent trace analysis: Signals, Alerts, and Runbook Examples",
+      "url": "https://www.trustlook.com/blog/agent-trace-analysis-signals-alerts-and-runbook-examples/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent trace analysis: Operational Playbook for Production Teams",
+      "url": "https://www.trustlook.com/blog/agent-trace-analysis-operational-playbook-for-production-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent trace analysis: How to Improve Reliability Without Slowing Delivery",
+      "url": "https://www.trustlook.com/blog/agent-trace-analysis-how-to-improve-reliability-without-slowing-delivery/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent test harnesses: Testing, Versioning, and Troubleshooting Guide",
+      "url": "https://www.trustlook.com/blog/agent-test-harnesses-testing-versioning-and-troubleshooting-guide/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent test harnesses: Developer Guide, Examples, and Security Notes",
+      "url": "https://www.trustlook.com/blog/agent-test-harnesses-developer-guide-examples-and-security-notes/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent test harnesses: Architecture Patterns for Production Integrations",
+      "url": "https://www.trustlook.com/blog/agent-test-harnesses-architecture-patterns-for-production-integrations/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent service-level objectives: Signals, Alerts, and Runbook Examples",
+      "url": "https://www.trustlook.com/blog/agent-service-level-objectives-signals-alerts-and-runbook-examples/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent service-level objectives: Operational Playbook for Production Teams",
+      "url": "https://www.trustlook.com/blog/agent-service-level-objectives-operational-playbook-for-production-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent service-level objectives: How to Improve Reliability Without Slowing Delivery",
+      "url": "https://www.trustlook.com/blog/agent-service-level-objectives-how-to-improve-reliability-without-slowing-delivery/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent risk register: Free Template and How to Use It",
+      "url": "https://www.trustlook.com/blog/agent-risk-register-free-template-and-how-to-use-it/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent risk register: Examples, Scoring Criteria, and Downloadable Framework",
+      "url": "https://www.trustlook.com/blog/agent-risk-register-examples-scoring-criteria-and-downloadable-framework/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent risk register: A Complete 2027 Checklist for Teams",
+      "url": "https://www.trustlook.com/blog/agent-risk-register-a-complete-2027-checklist-for-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent prompt library: Free Template and How to Use It",
+      "url": "https://www.trustlook.com/blog/agent-prompt-library-free-template-and-how-to-use-it/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent prompt library: Examples, Scoring Criteria, and Downloadable Framework",
+      "url": "https://www.trustlook.com/blog/agent-prompt-library-examples-scoring-criteria-and-downloadable-framework/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent prompt library: A Complete 2027 Checklist for Teams",
+      "url": "https://www.trustlook.com/blog/agent-prompt-library-a-complete-2027-checklist-for-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent policy template: Free Template and How to Use It",
+      "url": "https://www.trustlook.com/blog/agent-policy-template-free-template-and-how-to-use-it/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent policy template: Examples, Scoring Criteria, and Downloadable Framework",
+      "url": "https://www.trustlook.com/blog/agent-policy-template-examples-scoring-criteria-and-downloadable-framework/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent policy template: A Complete 2027 Checklist for Teams",
+      "url": "https://www.trustlook.com/blog/agent-policy-template-a-complete-2027-checklist-for-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent launch checklist: Free Template and How to Use It",
+      "url": "https://www.trustlook.com/blog/agent-launch-checklist-free-template-and-how-to-use-it/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent launch checklist: Examples, Scoring Criteria, and Downloadable Framework",
+      "url": "https://www.trustlook.com/blog/agent-launch-checklist-examples-scoring-criteria-and-downloadable-framework/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent launch checklist: A Complete 2027 Checklist for Teams",
+      "url": "https://www.trustlook.com/blog/agent-launch-checklist-a-complete-2027-checklist-for-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent latency optimization: Signals, Alerts, and Runbook Examples",
+      "url": "https://www.trustlook.com/blog/agent-latency-optimization-signals-alerts-and-runbook-examples/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent latency optimization: Operational Playbook for Production Teams",
+      "url": "https://www.trustlook.com/blog/agent-latency-optimization-operational-playbook-for-production-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent latency optimization: How to Improve Reliability Without Slowing Delivery",
+      "url": "https://www.trustlook.com/blog/agent-latency-optimization-how-to-improve-reliability-without-slowing-delivery/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent incident response: Signals, Alerts, and Runbook Examples",
+      "url": "https://www.trustlook.com/blog/agent-incident-response-signals-alerts-runbook-examples/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent incident response: Operational Playbook for Production Teams",
+      "url": "https://www.trustlook.com/blog/agent-incident-response-operational-playbook-production/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent incident response: How to Improve Reliability Without Slowing Delivery",
+      "url": "https://www.trustlook.com/blog/agent-incident-response-improve-reliability-without-slowing-delivery/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent authentication: Testing, Versioning, and Troubleshooting Guide",
+      "url": "https://www.trustlook.com/blog/agent-authentication-testing-versioning-and-troubleshooting-guide/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent authentication: Developer Guide, Examples, and Security Notes",
+      "url": "https://www.trustlook.com/blog/agent-authentication-developer-guide-examples-and-security-notes/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent authentication: Architecture Patterns for Production Integrations",
+      "url": "https://www.trustlook.com/blog/agent-authentication-architecture-patterns-for-production-integrations/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent SDK evaluation: Testing, Versioning, and Troubleshooting Guide",
+      "url": "https://www.trustlook.com/blog/agent-sdk-evaluation-testing-versioning-and-troubleshooting-guide/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent SDK evaluation: Developer Guide, Examples, and Security Notes",
+      "url": "https://www.trustlook.com/blog/agent-sdk-evaluation-developer-guide-examples-and-security-notes/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Agent SDK evaluation: Architecture Patterns for Production Integrations",
+      "url": "https://www.trustlook.com/blog/agent-sdk-evaluation-architecture-patterns-for-production-integrations/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "After-hours support agents: Metrics, Costs, and Common Failure Modes",
+      "url": "https://www.trustlook.com/blog/after-hours-support-agents-metrics-costs-failure-modes/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "After-hours support agents: Implementation Guide with Routing Examples",
+      "url": "https://www.trustlook.com/blog/after-hours-support-agents-implementation-routing-examples/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "After-hours support agents: Channel Strategy, UX, and Security Considerations",
+      "url": "https://www.trustlook.com/blog/after-hours-support-agents-channel-strategy-ux-security/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "After NEXCOL Breach, Canada Takes Armed Forces Recruitment Site Offline",
+      "url": "https://thecyberexpress.com/canada-cyberattacks-armed-forces-portal/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "source": "SecurityWeek",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Accessible AI support: Metrics, Costs, and Common Failure Modes",
+      "url": "https://www.trustlook.com/blog/accessible-ai-support-metrics-costs-failure-modes/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Accessible AI support: Implementation Guide with Routing Examples",
+      "url": "https://www.trustlook.com/blog/accessible-ai-support-implementation-routing-examples/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "Accessible AI support: Channel Strategy, UX, and Security Considerations",
+      "url": "https://www.trustlook.com/blog/accessible-ai-support-channel-strategy-ux-security/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "API rate limits for agents: Testing, Versioning, and Troubleshooting Guide",
+      "url": "https://www.trustlook.com/blog/api-rate-limits-for-agents-testing-versioning-and-troubleshooting-guide/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "API rate limits for agents: Developer Guide, Examples, and Security Notes",
+      "url": "https://www.trustlook.com/blog/api-rate-limits-for-agents-developer-guide-examples-and-security-notes/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "API rate limits for agents: Architecture Patterns for Production Integrations",
+      "url": "https://www.trustlook.com/blog/api-rate-limits-for-agents-architecture-patterns-for-production-integrations/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI安全专题周报（20261204）",
+      "url": "https://blog.netlab.360.com/aian-quan-zhuan-ti-zhou-bao-20261204/",
+      "source": "360 Netlab Blog - Network Security Research Lab at 360",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI与云安全事件案例分析周报 | 2026.11.30- 2026.12.04",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500475&idx=1&sn=e82ba0623f46c6acff931515fcd7c8d5",
+      "source": "绿盟科技研究通讯",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AISI 最难靶场被 5 小时攻破，但靶场本身配错了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143467&idx=1&sn=3b810d07eca89f4f9bc4d6db058bdab4",
+      "source": "安全牛",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI, Post-Quantum Cryptography, and Crypto Agility: Why Organizations Must Prepare Now",
+      "url": "https://www.guidepointsecurity.com/blog/ai-post-quantum-cryptography-and-crypto-agility/",
+      "source": "GuidePoint Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI support runbooks: Signals, Alerts, and Runbook Examples",
+      "url": "https://www.trustlook.com/blog/ai-support-runbooks-signals-alerts-and-runbook-examples/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI support runbooks: Operational Playbook for Production Teams",
+      "url": "https://www.trustlook.com/blog/ai-support-runbooks-operational-playbook-for-production-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI support runbooks: How to Improve Reliability Without Slowing Delivery",
+      "url": "https://www.trustlook.com/blog/ai-support-runbooks-how-to-improve-reliability-without-slowing-delivery/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI support maturity model: Free Template and How to Use It",
+      "url": "https://www.trustlook.com/blog/ai-support-maturity-model-free-template-and-how-to-use-it/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI support maturity model: Examples, Scoring Criteria, and Downloadable Framework",
+      "url": "https://www.trustlook.com/blog/ai-support-maturity-model-examples-scoring-criteria-and-downloadable-framework/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI support maturity model: A Complete 2027 Checklist for Teams",
+      "url": "https://www.trustlook.com/blog/ai-support-maturity-model-a-complete-2027-checklist-for-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI support KPI dashboard: Free Template and How to Use It",
+      "url": "https://www.trustlook.com/blog/ai-support-kpi-dashboard-free-template-and-how-to-use-it/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI support KPI dashboard: Examples, Scoring Criteria, and Downloadable Framework",
+      "url": "https://www.trustlook.com/blog/ai-support-kpi-dashboard-examples-scoring-criteria-and-downloadable-framework/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI support KPI dashboard: A Complete 2027 Checklist for Teams",
+      "url": "https://www.trustlook.com/blog/ai-support-kpi-dashboard-a-complete-2027-checklist-for-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI agent webhooks: Testing, Versioning, and Troubleshooting Guide",
+      "url": "https://www.trustlook.com/blog/ai-agent-webhooks-testing-versioning-and-troubleshooting-guide/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI agent webhooks: Developer Guide, Examples, and Security Notes",
+      "url": "https://www.trustlook.com/blog/ai-agent-webhooks-developer-guide-examples-and-security-notes/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI agent webhooks: Architecture Patterns for Production Integrations",
+      "url": "https://www.trustlook.com/blog/ai-agent-webhooks-architecture-patterns-for-production-integrations/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI agent security checklist: Free Template and How to Use It",
+      "url": "https://www.trustlook.com/blog/ai-agent-security-checklist-free-template-and-how-to-use-it/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI agent security checklist: Examples, Scoring Criteria, and Downloadable Framework",
+      "url": "https://www.trustlook.com/blog/ai-agent-security-checklist-examples-scoring-criteria-and-downloadable-framework/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI agent security checklist: A Complete 2027 Checklist for Teams",
+      "url": "https://www.trustlook.com/blog/ai-agent-security-checklist-a-complete-2027-checklist-for-teams/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI agent observability: Signals, Alerts, and Runbook Examples",
+      "url": "https://www.trustlook.com/blog/ai-agent-observability-signals-alerts-runbook-examples/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI agent observability: Operational Playbook for Production Teams",
+      "url": "https://www.trustlook.com/blog/ai-agent-observability-operational-playbook-production/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI agent observability: How to Improve Reliability Without Slowing Delivery",
+      "url": "https://www.trustlook.com/blog/ai-agent-observability-improve-reliability-without-slowing-delivery/",
+      "source": "Trustlook blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI + 网络信息安全：国际上这 12 张认证，正在成为硬通货",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486366&idx=1&sn=8489602190081e3f6bfabb10cd58f035",
+      "source": "天黑说嘿话",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "AI + 网络信息安全：国际上这 12 张认证，",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486373&idx=1&sn=cee204509c252af7c91bb415794a6d47",
+      "source": "天黑说嘿话",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "8家巨头联名示警：AI正在撬动互联网加密",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544712&idx=1&sn=636f86a354a25544d181e9d0b9288d78",
+      "source": "数世咨询",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "40C3: Überraschungsrunde Tickets",
+      "url": "https://events.ccc.de/2026/12/04/40c3-ueberraschungsrunde-tickets/",
+      "source": "CCC Event Blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "24小时下架防不住仿冒贷：黑产只靠前20分钟变现",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247505942&idx=1&sn=63aede51848c4d0873036d12b15bbb6f",
+      "source": "威胁猎人Threat Hunter",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "2027 Threat Forecast: When AI Accelerates the Attack Chain",
+      "url": "https://flashpoint.io/blog/2027-threat-forecast-when-ai-accelerates-the-attack-chain/",
+      "source": "Over Security",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "2026 年我买到的 36 件好东西",
+      "url": "https://tw93.fun/2026-12-04/goods.html",
+      "source": "Tw93 Blog",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118101&idx=1&sn=f4e0fb1ab5a3dbda5d42c470bc007df2",
+      "source": "极客公园",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
+    {
+      "title": "#1565",
+      "url": "https://ramble.imzh.me/1565/",
+      "source": "jz's ramblings",
+      "date": "2026-12-05",
+      "page": "2026/2026-12-05.html"
+    },
     {
       "title": "高校作品亮相2026星图游戏嘉年华，这届学生脑洞太大了",
       "url": "https://www.yystv.cn/p/14699",
