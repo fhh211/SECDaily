@@ -1,0 +1,1885 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="每日安全资讯（2026-12-06） - SECDaily">
+    <meta name="keywords" content="安全资讯,网络安全,信息安全">
+    <title>每日安全资讯（2026-12-06） - SECDaily</title>
+    <style>
+        :root {
+            --primary: #0ea5e9;
+            --primary-dark: #0284c7;
+            --secondary: #06b6d4;
+            --bg-page: #0f172a;
+            --bg-page-mid: #1e293b;
+            --bg-card: #ffffff;
+            --bg-muted: #f1f5f9;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #94a3b8;
+            --border: #e2e8f0;
+            --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+            --shadow-md: 0 4px 20px rgba(15, 23, 42, 0.12);
+            --shadow-lg: 0 12px 40px rgba(15, 23, 42, 0.15);
+            --radius-sm: 6px;
+            --radius-md: 8px;
+            --radius-lg: 10px;
+            --sidebar-width: 260px;
+            --toc-width: 220px;
+            --gap-section: 12px;
+            --gap-card: 8px;
+            --accent: #10b981;
+            --glow-primary: rgba(14, 165, 233, 0.15);
+            --glow-accent: rgba(16, 185, 129, 0.12);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            font-size: 14px;
+            line-height: 1.5;
+            color: var(--text-primary);
+            background: linear-gradient(165deg, var(--bg-page) 0%, var(--bg-page-mid) 55%, #134e4a 100%);
+            min-height: 100vh;
+            position: relative;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image:
+                radial-gradient(circle at 12% 8%, var(--glow-primary) 0%, transparent 40%),
+                radial-gradient(circle at 88% 92%, var(--glow-accent) 0%, transparent 36%),
+                linear-gradient(rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+            background-size: auto, auto, 24px 24px, 24px 24px;
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        .container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 16px 20px 28px;
+            position: relative;
+            z-index: 1;
+        }
+
+        body:has(.tag-cloud) .container,
+        body:has(.ai-summary-panel) .container {
+            padding-right: calc(var(--sidebar-width) + 28px);
+        }
+        
+        .navigation {
+            background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 8px 14px;
+            margin-bottom: var(--gap-section);
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .nav-brand {
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            color: #fff;
+            background: linear-gradient(135deg, var(--primary-dark), var(--secondary));
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-right: 4px;
+        }
+        
+        .navigation a {
+            color: var(--primary-dark);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.82rem;
+            padding: 4px 10px;
+            border-radius: var(--radius-sm);
+            transition: background 0.2s ease, color 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        
+        .navigation a.nav-back::before {
+            content: '←';
+            font-size: 1em;
+        }
+        
+        .navigation a:hover {
+            background: var(--bg-muted);
+            color: var(--primary);
+        }
+        
+        .navigation span {
+            color: var(--border);
+            user-select: none;
+        }
+
+        .navigation a.nav-external::after {
+            content: '↗';
+            font-size: 0.75em;
+            opacity: 0.65;
+        }
+
+        .nav-search {
+            margin-left: auto;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            min-width: 180px;
+            max-width: 320px;
+            flex: 1;
+            padding: 4px 8px;
+            background: var(--bg-muted);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+        }
+
+        .nav-search input {
+            flex: 1;
+            border: none;
+            background: transparent;
+            font-size: 0.82rem;
+            color: var(--text-primary);
+            outline: none;
+            min-width: 0;
+        }
+
+        .nav-search button {
+            border: none;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: #fff;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 999px;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+        
+        .main-content {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 18px 26px 24px;
+            box-shadow: var(--shadow-md), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            position: relative;
+        }
+        
+        .main-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+            background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent));
+        }
+        
+        .read-progress {
+            position: absolute;
+            top: 3px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--bg-muted);
+            z-index: 2;
+        }
+        
+        .read-progress-bar {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            transition: width 0.1s linear;
+        }
+        
+        .article-layout {
+            display: grid;
+            grid-template-columns: 1fr;
+            column-gap: 16px;
+            row-gap: 14px;
+            align-items: start;
+        }
+
+        .article-layout.has-toc {
+            grid-template-columns: var(--toc-width) minmax(0, 1fr);
+        }
+
+        .article-head {
+            grid-column: 1 / -1;
+        }
+
+        .article-layout.has-toc .toc-panel {
+            grid-column: 1;
+            grid-row: 2;
+        }
+
+        .article-layout.has-toc .main-body {
+            grid-column: 2;
+            grid-row: 2;
+        }
+
+        .article-layout:not(.has-toc) .main-body {
+            grid-column: 1;
+            grid-row: 2;
+        }
+        
+        .toc-panel {
+            position: sticky;
+            top: 16px;
+            align-self: start;
+            background: linear-gradient(180deg, #f8fafc 0%, #fff 100%);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 12px 10px;
+            max-height: calc(100vh - 32px);
+            overflow-y: auto;
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .toc-panel[hidden] { display: none !important; }
+        
+        .toc-head {
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin: 0 0 8px;
+            padding: 0 0 8px;
+            border-bottom: 1px dashed var(--border);
+            line-height: 1.3;
+        }
+        
+        .toc-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .toc-list a {
+            display: block;
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            text-decoration: none;
+            padding: 5px 8px;
+            border-radius: var(--radius-sm);
+            border-left: 2px solid transparent;
+            line-height: 1.35;
+            transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+        
+        .toc-list a:hover {
+            color: var(--primary-dark);
+            background: rgba(14, 165, 233, 0.08);
+        }
+        
+        .toc-list a.is-active {
+            color: var(--primary-dark);
+            font-weight: 600;
+            background: rgba(14, 165, 233, 0.1);
+            border-left-color: var(--primary);
+        }
+        
+        .main-body {
+            min-width: 0;
+        }
+        
+        .main-content h2 {
+            scroll-margin-top: 12px;
+        }
+        
+        .main-content h2:target {
+            outline: 2px solid rgba(14, 165, 233, 0.35);
+            outline-offset: 2px;
+        }
+        
+        .article-head {
+            padding-top: 4px;
+            margin: 0;
+            padding-bottom: 12px;
+            border-bottom: 1px dashed var(--border);
+        }
+        
+        .main-content h1 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+            letter-spacing: -0.02em;
+            line-height: 1.35;
+        }
+        
+        .date {
+            color: var(--primary-dark);
+            font-size: 0.75rem;
+            padding: 4px 10px;
+            background: rgba(14, 165, 233, 0.08);
+            border: 1px solid rgba(14, 165, 233, 0.2);
+            border-radius: 999px;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-weight: 500;
+        }
+        
+        .meta-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 8px;
+        }
+        
+        .meta-tag {
+            font-size: 0.68rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            background: var(--bg-muted);
+            border: 1px solid var(--border);
+            padding: 2px 8px;
+            border-radius: 999px;
+        }
+        
+        .meta-tag.is-ai {
+            color: #047857;
+            background: rgba(16, 185, 129, 0.1);
+            border-color: rgba(16, 185, 129, 0.25);
+        }
+        
+        .main-content hr {
+            border: none;
+            height: 1px;
+            background: var(--border);
+            margin: 16px 0;
+        }
+        
+        .main-content h2 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin: 18px 0 8px 0;
+            padding: 8px 12px 8px 10px;
+            background: linear-gradient(90deg, rgba(14, 165, 233, 0.08) 0%, transparent 100%);
+            border: 1px solid rgba(14, 165, 233, 0.12);
+            border-radius: var(--radius-sm);
+        }
+
+        .source-section > h2 {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 0 0 10px;
+            padding: 10px 12px;
+            line-height: 1.4;
+        }
+
+        .source-section > h2::before {
+            content: '';
+            flex-shrink: 0;
+            width: 4px;
+            height: 1.1em;
+            background: linear-gradient(180deg, var(--primary), var(--secondary));
+            border-radius: 2px;
+            margin-right: 2px;
+        }
+
+        .source-section:first-child > h2 {
+            margin-top: 0;
+        }
+        
+        .main-content blockquote {
+            margin: 10px 0;
+            padding: 10px 14px;
+            border-left: 3px solid var(--secondary);
+            background: var(--bg-muted);
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            color: var(--text-secondary);
+            font-size: 0.88rem;
+        }
+        
+        .main-content code {
+            font-size: 0.85em;
+            padding: 1px 5px;
+            background: #e2e8f0;
+            border-radius: 4px;
+            color: #0f172a;
+        }
+        
+        .main-content h3 {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin: 14px 0 6px 0;
+        }
+        
+        .main-content a {
+            color: var(--primary-dark);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid transparent;
+            transition: color 0.2s ease, border-color 0.2s ease;
+        }
+        
+        .main-content a:hover {
+            color: var(--primary);
+            border-bottom-color: var(--primary);
+        }
+        
+        .main-content ul:not(.article-list):not(.toc-list),
+        .main-content ol {
+            margin: 8px 0;
+            padding-left: 1.35em;
+        }
+        
+        .main-content li:not(.article-item) {
+            margin: 4px 0;
+            line-height: 1.5;
+            color: var(--text-secondary);
+        }
+
+        .main-content .article-list,
+        .main-content .article-list .article-item {
+            margin: 0;
+            padding-left: 0;
+            list-style: none;
+        }
+        
+        .main-content li a {
+            color: var(--primary-dark);
+        }
+
+        .daily-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            margin: 0 0 12px;
+            padding: 10px 12px;
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+        }
+
+        .daily-filter-input,
+        .daily-filter-select {
+            border: 1px solid var(--border);
+            background: #fff;
+            border-radius: var(--radius-sm);
+            font-size: 0.82rem;
+            color: var(--text-primary);
+            padding: 6px 10px;
+            outline: none;
+        }
+
+        .daily-filter-input {
+            flex: 1;
+            min-width: 160px;
+        }
+
+        .daily-filter-select {
+            min-width: 140px;
+            max-width: 220px;
+        }
+
+        .daily-filter-btn {
+            border: 1px solid rgba(14, 165, 233, 0.25);
+            background: rgba(14, 165, 233, 0.08);
+            color: var(--primary-dark);
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 6px 12px;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .daily-filter-btn:hover,
+        .daily-filter-btn.is-active {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-color: transparent;
+            color: #fff;
+        }
+
+        .daily-filter-meta {
+            width: 100%;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        .daily-empty,
+        .daily-filter-empty {
+            text-align: center;
+            padding: 24px 12px;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+        }
+
+        .daily-filter-empty {
+            display: none;
+        }
+
+        .daily-feed {
+            margin: 0;
+        }
+
+        .source-section {
+            margin-bottom: 20px;
+        }
+
+        .source-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .source-section.is-hidden {
+            display: none;
+        }
+
+        .source-count {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 1.5em;
+            padding: 1px 8px;
+            margin-left: 6px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            background: rgba(14, 165, 233, 0.12);
+            border: 1px solid rgba(14, 165, 233, 0.18);
+            border-radius: 999px;
+            vertical-align: middle;
+        }
+
+        .article-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+            background: #fff;
+        }
+
+        .article-item {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 8px 10px 8px 12px;
+            border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+            transition: background 0.2s ease;
+        }
+
+        .article-item:last-child {
+            border-bottom: none;
+        }
+
+        .article-item:hover {
+            background: rgba(14, 165, 233, 0.05);
+        }
+
+        .article-item.is-hidden {
+            display: none;
+        }
+
+        .article-link {
+            flex: 1;
+            min-width: 0;
+            display: block;
+            line-height: 1.55;
+            word-break: break-word;
+        }
+
+        .item-ai-jump {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            flex-shrink: 0;
+            padding-top: 1px;
+        }
+
+        .item-ai-btn {
+            border: 1px solid var(--border);
+            background: #fff;
+            font-size: 0.62rem;
+            font-weight: 600;
+            line-height: 1.2;
+            padding: 4px 7px;
+            border-radius: 999px;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .item-ai-btn.item-ai-deepseek {
+            color: #3b5bdb;
+            border-color: rgba(77, 107, 254, 0.35);
+            background: rgba(77, 107, 254, 0.08);
+        }
+
+        .item-ai-btn.item-ai-chatgpt {
+            color: #0f766e;
+            border-color: rgba(16, 185, 129, 0.35);
+            background: rgba(16, 185, 129, 0.08);
+        }
+
+        .item-ai-btn.item-ai-gemini {
+            color: #1d4ed8;
+            border-color: rgba(59, 130, 246, 0.35);
+            background: rgba(59, 130, 246, 0.08);
+        }
+
+        .item-ai-btn:hover {
+            box-shadow: var(--shadow-sm);
+        }
+
+        .item-ai-btn.item-ai-deepseek:hover {
+            background: rgba(77, 107, 254, 0.16);
+        }
+
+        .item-ai-btn.item-ai-chatgpt:hover {
+            background: rgba(16, 185, 129, 0.18);
+        }
+
+        .item-ai-btn.item-ai-gemini:hover {
+            background: rgba(59, 130, 246, 0.14);
+        }
+
+        .cve-badge {
+            display: inline-block;
+            margin-right: 4px;
+            padding: 1px 6px;
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            color: #b45309;
+            background: #fef3c7;
+            border: 1px solid #fcd34d;
+            border-radius: 999px;
+            vertical-align: middle;
+        }
+        
+        .main-content p {
+            margin: 6px 0;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        
+        .main-content table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 0.82rem;
+        }
+        
+        .main-content th,
+        .main-content td {
+            border: 1px solid var(--border);
+            padding: 6px 8px;
+            text-align: left;
+        }
+        
+        .main-content th {
+            background: var(--bg-muted);
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+        
+        .stats-line {
+            margin: 0 0 14px;
+            padding: 8px 12px;
+            text-align: center;
+            background: linear-gradient(135deg, rgba(14, 165, 233, 0.06) 0%, rgba(6, 182, 212, 0.04) 100%);
+            border: 1px solid rgba(14, 165, 233, 0.15);
+            border-left: 3px solid var(--primary);
+            border-radius: var(--radius-sm);
+            color: var(--text-secondary);
+            font-size: 0.82rem;
+            font-weight: 500;
+        }
+        
+        .stat-separator {
+            margin: 0 12px;
+            color: var(--text-muted);
+        }
+        
+        .tag-cloud {
+            position: fixed;
+            right: 16px;
+            top: 16px;
+            width: var(--sidebar-width);
+            max-height: 38vh;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+            z-index: 999;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .tag-cloud.has-ai-summary {
+            top: auto;
+            bottom: 72px;
+            max-height: calc(36vh - 24px);
+        }
+        
+        .tag-cloud-header {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, #0369a1 100%);
+            color: #fff;
+            padding: 8px 10px;
+            font-weight: 600;
+            font-size: 0.78rem;
+            text-align: center;
+            box-shadow: 0 2px 8px var(--glow-primary);
+        }
+        
+        .tag-cloud-content {
+            padding: 10px;
+            overflow-y: auto;
+            flex: 1;
+            text-align: center;
+            line-height: 1.45;
+        }
+        
+        .tag-cloud-content::-webkit-scrollbar { width: 5px; }
+        .tag-cloud-content::-webkit-scrollbar-track { background: var(--bg-muted); }
+        .tag-cloud-content::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 4px;
+        }
+        
+        .tag-cloud-item {
+            display: inline-block;
+            margin: 2px 3px;
+            padding: 2px 8px;
+            background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+            border-radius: 999px;
+            color: var(--text-secondary);
+            border: 1px solid var(--border);
+            font-weight: 400;
+            cursor: pointer;
+            transition: border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+        }
+        
+        .tag-cloud-item:hover {
+            border-color: rgba(14, 165, 233, 0.5);
+            color: var(--primary-dark);
+            box-shadow: 0 2px 6px var(--glow-primary);
+        }
+        
+        .tag-cloud-item.tag-size-1 { font-size: 0.7em; opacity: 0.65; }
+        .tag-cloud-item.tag-size-2 { font-size: 0.75em; opacity: 0.75; }
+        .tag-cloud-item.tag-size-3 { font-size: 0.8em; opacity: 0.85; }
+        .tag-cloud-item.tag-size-4 { font-size: 0.85em; }
+        .tag-cloud-item.tag-size-5 { font-size: 0.9em; font-weight: 500; }
+        .tag-cloud-item.tag-size-6 { font-size: 0.95em; font-weight: 600; color: var(--primary-dark); }
+        
+        .footer {
+            margin-top: 24px;
+            padding-top: 14px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.78rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 8px;
+        }
+
+        .footer-links a {
+            color: var(--primary-dark);
+            text-decoration: none;
+            padding: 3px 8px;
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(14, 165, 233, 0.25);
+            background: rgba(14, 165, 233, 0.06);
+            font-size: 0.74rem;
+            font-weight: 500;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+
+        .footer-links a:hover {
+            color: #fff;
+            background: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .footer-links span {
+            color: var(--border);
+        }
+        
+        .ai-summary-panel {
+            position: fixed;
+            right: 16px;
+            top: 16px;
+            width: var(--sidebar-width);
+            max-height: 78vh;
+            background: var(--bg-card);
+            border: 1px solid rgba(14, 165, 233, 0.25);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg), 0 0 0 1px rgba(255, 255, 255, 0.05);
+            z-index: 1000;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .ai-summary-header {
+            background: linear-gradient(135deg, #0284c7 0%, #0891b2 50%, #0d9488 100%);
+            color: #fff;
+            padding: 10px 12px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            box-shadow: 0 2px 10px var(--glow-primary);
+            cursor: move;
+            user-select: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .ai-summary-close {
+            cursor: pointer;
+            font-size: 1.35rem;
+            line-height: 1;
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: var(--radius-sm);
+            transition: background 0.2s ease;
+        }
+        
+        .ai-summary-close:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .ai-summary-content {
+            padding: 12px 14px;
+            overflow-y: auto;
+            flex: 1;
+            font-size: 0.82rem;
+            line-height: 1.5;
+            color: var(--text-secondary);
+        }
+        
+        .ai-summary-content::-webkit-scrollbar { width: 6px; }
+        .ai-summary-content::-webkit-scrollbar-track { background: var(--bg-muted); }
+        .ai-summary-content::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 4px;
+        }
+        
+        .ai-summary-content h3 {
+            color: var(--text-primary);
+            margin-top: 0;
+            font-size: 1rem;
+            font-weight: 600;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 8px;
+            margin-bottom: 12px;
+        }
+        
+        .ai-summary-content ul {
+            margin: 12px 0;
+            padding-left: 1.25em;
+        }
+        
+        .ai-summary-content li { margin: 6px 0; }
+        
+        .ai-summary-toggle {
+            position: fixed;
+            right: 16px;
+            bottom: 16px;
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: var(--radius-sm);
+            width: 40px;
+            height: 40px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            box-shadow: var(--shadow-md);
+            z-index: 999;
+            display: none;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+        
+        .ai-summary-toggle:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 64px;
+            right: 16px;
+            width: 40px;
+            height: 40px;
+            background: var(--secondary);
+            color: #fff;
+            border: none;
+            border-radius: var(--radius-sm);
+            font-size: 1.25rem;
+            cursor: pointer;
+            box-shadow: var(--shadow-md);
+            z-index: 998;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+        
+        .back-to-top:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        
+        .back-to-top.has-ai-toggle { bottom: 64px; }
+        
+        @media (max-width: 1280px) {
+            :root { --sidebar-width: 240px; }
+            .container { max-width: 100%; }
+        }
+        
+        @media (max-width: 768px) {
+            body:has(.tag-cloud) .container,
+            body:has(.ai-summary-panel) .container {
+                padding-right: 12px;
+            }
+            .container { padding: 12px 12px 24px; }
+            .navigation { align-items: stretch; }
+            .nav-search {
+                width: 100%;
+                max-width: none;
+                margin-left: 0;
+            }
+            .main-content {
+                margin-right: 0;
+                padding: 14px 16px;
+            }
+            .article-layout,
+            .article-layout.has-toc {
+                grid-template-columns: 1fr;
+            }
+            .article-layout.has-toc .toc-panel,
+            .article-layout.has-toc .main-body {
+                grid-column: 1;
+                grid-row: auto;
+            }
+            .toc-panel {
+                position: static;
+                max-height: none;
+            }
+            .toc-list {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 6px;
+            }
+            .toc-list li { flex: 0 0 auto; }
+            .toc-list a {
+                border: 1px solid var(--border);
+                border-left: 1px solid var(--border);
+                white-space: nowrap;
+            }
+            .main-content h1 { font-size: 1.15rem; }
+            .article-item {
+                flex-wrap: wrap;
+            }
+            .item-ai-jump {
+                width: 100%;
+                justify-content: flex-end;
+                padding-top: 4px;
+            }
+            .ai-summary-panel,
+            .tag-cloud {
+                width: calc(100% - 32px);
+                right: 16px;
+                left: 16px;
+                max-height: 65vh;
+                top: 16px;
+            }
+            .tag-cloud.has-ai-summary {
+                top: auto;
+                bottom: 16px;
+            }
+            .ai-summary-toggle { display: block; }
+            .back-to-top {
+                bottom: 24px;
+                right: 16px;
+                width: 44px;
+                height: 44px;
+            }
+            .back-to-top.has-ai-toggle { bottom: 60px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="navigation">
+            <span class="nav-brand">SECDaily</span>
+            <a class="nav-back" href="../index.html">返回首页</a>
+            <span>|</span>
+            <a href="../index.html#connect">一键接入</a>
+            <span>|</span>
+            <a class="nav-external" href="https://github.com/shellsec/SECDaily" target="_blank" rel="noopener noreferrer" title="SECDaily 开源仓库">GitHub</a>
+            <form class="nav-search" id="navSearchForm">
+                <input type="search" id="navSearchInput" placeholder="全站标题搜索..." autocomplete="off" aria-label="全站标题搜索">
+                <button type="submit">搜索</button>
+            </form>
+        </div>
+        
+        <div class="main-content">
+            <div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="readProgress"></div></div>
+            <div class="article-layout" id="articleLayout">
+                <header class="article-head">
+                    <h1>每日安全资讯（2026-12-06）</h1>
+                    <div class="date">📅 资讯日期: 2026-12-06</div>
+                    <div class="meta-tags">
+                        <span class="meta-tag">安全日报</span>
+                        <span class="meta-tag">96 篇文章</span>
+                        <span class="meta-tag">52 个来源</span>
+                        
+                        
+                        <span class="meta-tag">关键词 30 个</span>
+                    </div>
+                </header>
+                <aside class="toc-panel" id="tocPanel" hidden>
+                    <div class="toc-head">来源导航</div>
+                    <ul class="toc-list" id="tocList"></ul>
+                </aside>
+                <div class="main-body" id="mainBody">
+                    <div class="daily-toolbar" id="dailyToolbar">
+                        <input type="search" class="daily-filter-input" id="articleFilter" placeholder="筛选标题或 CVE..." autocomplete="off" aria-label="筛选文章标题">
+                        <select class="daily-filter-select" id="sourceFilter" aria-label="筛选来源">
+                            <option value="">全部来源</option>
+                        </select>
+                        <button type="button" class="daily-filter-btn" id="cveOnlyBtn">仅 CVE</button>
+                        <button type="button" class="daily-filter-btn" id="clearFilterBtn">清除</button>
+                        <span class="daily-filter-meta" id="filterMeta"></span>
+                    </div>
+                    <div class="stats-line">
+    <span>96 篇文章</span>
+    <span class="stat-separator">|</span>
+    <span>52 个来源</span>
+    <span class="stat-separator">|</span>
+    <span>0 条 CVE</span>
+    <span class="stat-separator">|</span>
+    <span>页面更新: 2026-12-06 10:54:25</span>
+</div><div class="daily-feed" id="dailyFeed">
+<section class="source-section" data-source="Der Flounder" id="source-0-Der-Flounder">
+<h2>Der Flounder <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="funding future you now available on amazon for kindle and in paperback"><a class="article-link" href="https://derflounder.wordpress.com/2026/12/05/funding-future-you-now-available-on-amazon-for-kindle-and-in-paperback/" target="_blank" rel="noopener noreferrer">Funding Future You now available on Amazon for Kindle and in paperback</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Funding Future You now available on Amazon for Kindle and in paperback" data-article-url="https://derflounder.wordpress.com/2026/12/05/funding-future-you-now-available-on-amazon-for-kindle-and-in-paperback/" data-article-source="Der Flounder" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Funding Future You now available on Amazon for Kindle and in paperback" data-article-url="https://derflounder.wordpress.com/2026/12/05/funding-future-you-now-available-on-amazon-for-kindle-and-in-paperback/" data-article-source="Der Flounder" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Funding Future You now available on Amazon for Kindle and in paperback" data-article-url="https://derflounder.wordpress.com/2026/12/05/funding-future-you-now-available-on-amazon-for-kindle-and-in-paperback/" data-article-source="Der Flounder" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Recent Commits to cve:main" id="source-1-Recent-Commits-to-cve-main">
+<h2>Recent Commits to cve:main <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="update sat dec  5 15:57:11 utc 2026"><a class="article-link" href="https://github.com/trickest/cve/commit/288f7df7f925a8fbe133574c35b78e0c1817b895" target="_blank" rel="noopener noreferrer">Update Sat Dec  5 15:57:11 UTC 2026</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Update Sat Dec  5 15:57:11 UTC 2026" data-article-url="https://github.com/trickest/cve/commit/288f7df7f925a8fbe133574c35b78e0c1817b895" data-article-source="Recent Commits to cve:main" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Update Sat Dec  5 15:57:11 UTC 2026" data-article-url="https://github.com/trickest/cve/commit/288f7df7f925a8fbe133574c35b78e0c1817b895" data-article-source="Recent Commits to cve:main" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Update Sat Dec  5 15:57:11 UTC 2026" data-article-url="https://github.com/trickest/cve/commit/288f7df7f925a8fbe133574c35b78e0c1817b895" data-article-source="Recent Commits to cve:main" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="SecurityWeek" id="source-2-SecurityWeek">
+<h2>SecurityWeek <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="british spy chief warns of ai’s ‘catastrophic risks’ and cyber disruption ahead"><a class="article-link" href="https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/" target="_blank" rel="noopener noreferrer">British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead" data-article-url="https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/" data-article-source="SecurityWeek" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead" data-article-url="https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/" data-article-source="SecurityWeek" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead" data-article-url="https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/" data-article-source="SecurityWeek" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="InfoSec Write-ups - Medium" id="source-3-InfoSec-Write-ups---Medium">
+<h2>InfoSec Write-ups - Medium <span class="source-count">3</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="how a forged jwt turned an admin api into a root sql console."><a class="article-link" href="https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d---4" target="_blank" rel="noopener noreferrer">How a forged JWT turned an admin API into a root SQL console.</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="How a forged JWT turned an admin API into a root SQL console." data-article-url="https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d---4" data-article-source="InfoSec Write-ups - Medium" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="How a forged JWT turned an admin API into a root SQL console." data-article-url="https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d---4" data-article-source="InfoSec Write-ups - Medium" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="How a forged JWT turned an admin API into a root SQL console." data-article-url="https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d---4" data-article-source="InfoSec Write-ups - Medium" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="exploiting a file upload race condition to execute a web shell"><a class="article-link" href="https://infosecwriteups.com/exploiting-a-file-upload-race-condition-to-execute-a-web-shell-7390ed49c10d?source=rss----7b722bfd1b8d---4" target="_blank" rel="noopener noreferrer">Exploiting a File Upload Race Condition to Execute a Web Shell</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Exploiting a File Upload Race Condition to Execute a Web Shell" data-article-url="https://infosecwriteups.com/exploiting-a-file-upload-race-condition-to-execute-a-web-shell-7390ed49c10d?source=rss----7b722bfd1b8d---4" data-article-source="InfoSec Write-ups - Medium" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Exploiting a File Upload Race Condition to Execute a Web Shell" data-article-url="https://infosecwriteups.com/exploiting-a-file-upload-race-condition-to-execute-a-web-shell-7390ed49c10d?source=rss----7b722bfd1b8d---4" data-article-source="InfoSec Write-ups - Medium" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Exploiting a File Upload Race Condition to Execute a Web Shell" data-article-url="https://infosecwriteups.com/exploiting-a-file-upload-race-condition-to-execute-a-web-shell-7390ed49c10d?source=rss----7b722bfd1b8d---4" data-article-source="InfoSec Write-ups - Medium" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="otp bypass techniques every bug hunter should know"><a class="article-link" href="https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9?source=rss----7b722bfd1b8d---4" target="_blank" rel="noopener noreferrer">OTP Bypass Techniques Every Bug Hunter Should Know</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="OTP Bypass Techniques Every Bug Hunter Should Know" data-article-url="https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9?source=rss----7b722bfd1b8d---4" data-article-source="InfoSec Write-ups - Medium" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="OTP Bypass Techniques Every Bug Hunter Should Know" data-article-url="https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9?source=rss----7b722bfd1b8d---4" data-article-source="InfoSec Write-ups - Medium" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="OTP Bypass Techniques Every Bug Hunter Should Know" data-article-url="https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9?source=rss----7b722bfd1b8d---4" data-article-source="InfoSec Write-ups - Medium" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="博客" id="source-4-博客">
+<h2>博客 <span class="source-count">4</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="《三国志》全部篇末”评曰”全录"><a class="article-link" href="https://dyrnq.com/%e4%b8%89%e5%9b%bd%e5%bf%97%e7%af%87%e6%9c%ab%e8%af%84%e6%9b%b0/" target="_blank" rel="noopener noreferrer">《三国志》全部篇末”评曰”全录</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="《三国志》全部篇末”评曰”全录" data-article-url="https://dyrnq.com/%e4%b8%89%e5%9b%bd%e5%bf%97%e7%af%87%e6%9c%ab%e8%af%84%e6%9b%b0/" data-article-source="博客" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="《三国志》全部篇末”评曰”全录" data-article-url="https://dyrnq.com/%e4%b8%89%e5%9b%bd%e5%bf%97%e7%af%87%e6%9c%ab%e8%af%84%e6%9b%b0/" data-article-source="博客" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="《三国志》全部篇末”评曰”全录" data-article-url="https://dyrnq.com/%e4%b8%89%e5%9b%bd%e5%bf%97%e7%af%87%e6%9c%ab%e8%af%84%e6%9b%b0/" data-article-source="博客" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="桐木韩家"><a class="article-link" href="https://dyrnq.com/%e6%a1%90%e6%9c%a8%e9%9f%a9%e5%ae%b6/" target="_blank" rel="noopener noreferrer">桐木韩家</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="桐木韩家" data-article-url="https://dyrnq.com/%e6%a1%90%e6%9c%a8%e9%9f%a9%e5%ae%b6/" data-article-source="博客" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="桐木韩家" data-article-url="https://dyrnq.com/%e6%a1%90%e6%9c%a8%e9%9f%a9%e5%ae%b6/" data-article-source="博客" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="桐木韩家" data-article-url="https://dyrnq.com/%e6%a1%90%e6%9c%a8%e9%9f%a9%e5%ae%b6/" data-article-source="博客" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="特色地名"><a class="article-link" href="https://dyrnq.com/%e7%89%b9%e8%89%b2%e5%9c%b0%e5%90%8d/" target="_blank" rel="noopener noreferrer">特色地名</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="特色地名" data-article-url="https://dyrnq.com/%e7%89%b9%e8%89%b2%e5%9c%b0%e5%90%8d/" data-article-source="博客" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="特色地名" data-article-url="https://dyrnq.com/%e7%89%b9%e8%89%b2%e5%9c%b0%e5%90%8d/" data-article-source="博客" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="特色地名" data-article-url="https://dyrnq.com/%e7%89%b9%e8%89%b2%e5%9c%b0%e5%90%8d/" data-article-source="博客" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="带口和带门的地名"><a class="article-link" href="https://dyrnq.com/%e5%8f%a3%e5%92%8c%e9%97%a8/" target="_blank" rel="noopener noreferrer">带口和带门的地名</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="带口和带门的地名" data-article-url="https://dyrnq.com/%e5%8f%a3%e5%92%8c%e9%97%a8/" data-article-source="博客" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="带口和带门的地名" data-article-url="https://dyrnq.com/%e5%8f%a3%e5%92%8c%e9%97%a8/" data-article-source="博客" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="带口和带门的地名" data-article-url="https://dyrnq.com/%e5%8f%a3%e5%92%8c%e9%97%a8/" data-article-source="博客" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" id="source-5-Kitploit-Hacking-PenTest-and-Cybersecuri">
+<h2>Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal! <span class="source-count">9</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="forumpentest"><a class="article-link" href="https://kitploit.com/en/tools/github/lukasz-rybak/forumpentest" target="_blank" rel="noopener noreferrer">ForumPentest</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="ForumPentest" data-article-url="https://kitploit.com/en/tools/github/lukasz-rybak/forumpentest" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="ForumPentest" data-article-url="https://kitploit.com/en/tools/github/lukasz-rybak/forumpentest" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="ForumPentest" data-article-url="https://kitploit.com/en/tools/github/lukasz-rybak/forumpentest" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="joomla-cve"><a class="article-link" href="https://kitploit.com/en/tools/github/lukasz-rybak/joomla-cve" target="_blank" rel="noopener noreferrer">joomla-cve</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="joomla-cve" data-article-url="https://kitploit.com/en/tools/github/lukasz-rybak/joomla-cve" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="joomla-cve" data-article-url="https://kitploit.com/en/tools/github/lukasz-rybak/joomla-cve" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="joomla-cve" data-article-url="https://kitploit.com/en/tools/github/lukasz-rybak/joomla-cve" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="playwright-blocker"><a class="article-link" href="https://kitploit.com/en/tools/github/d4vinci/playwright-blocker" target="_blank" rel="noopener noreferrer">playwright-blocker</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="playwright-blocker" data-article-url="https://kitploit.com/en/tools/github/d4vinci/playwright-blocker" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="playwright-blocker" data-article-url="https://kitploit.com/en/tools/github/d4vinci/playwright-blocker" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="playwright-blocker" data-article-url="https://kitploit.com/en/tools/github/d4vinci/playwright-blocker" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="frida v17.31.0"><a class="article-link" href="https://kitploit.com/en/posts/frida-ba3338e7b7a02ece" target="_blank" rel="noopener noreferrer">frida v17.31.0</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="frida v17.31.0" data-article-url="https://kitploit.com/en/posts/frida-ba3338e7b7a02ece" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="frida v17.31.0" data-article-url="https://kitploit.com/en/posts/frida-ba3338e7b7a02ece" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="frida v17.31.0" data-article-url="https://kitploit.com/en/posts/frida-ba3338e7b7a02ece" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="win32k-hook"><a class="article-link" href="https://kitploit.com/en/tools/github/gmh5225/win32k-hook" target="_blank" rel="noopener noreferrer">win32k-hook</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="win32k-hook" data-article-url="https://kitploit.com/en/tools/github/gmh5225/win32k-hook" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="win32k-hook" data-article-url="https://kitploit.com/en/tools/github/gmh5225/win32k-hook" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="win32k-hook" data-article-url="https://kitploit.com/en/tools/github/gmh5225/win32k-hook" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="bitchat v2.1.3"><a class="article-link" href="https://kitploit.com/en/posts/bitchat-5f9101cc3452961c" target="_blank" rel="noopener noreferrer">bitchat v2.1.3</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="bitchat v2.1.3" data-article-url="https://kitploit.com/en/posts/bitchat-5f9101cc3452961c" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="bitchat v2.1.3" data-article-url="https://kitploit.com/en/posts/bitchat-5f9101cc3452961c" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="bitchat v2.1.3" data-article-url="https://kitploit.com/en/posts/bitchat-5f9101cc3452961c" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="rustdesk v1.5.4"><a class="article-link" href="https://kitploit.com/en/posts/rustdesk-33628138153dea46" target="_blank" rel="noopener noreferrer">rustdesk v1.5.4</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="rustdesk v1.5.4" data-article-url="https://kitploit.com/en/posts/rustdesk-33628138153dea46" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="rustdesk v1.5.4" data-article-url="https://kitploit.com/en/posts/rustdesk-33628138153dea46" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="rustdesk v1.5.4" data-article-url="https://kitploit.com/en/posts/rustdesk-33628138153dea46" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="bettercap — updated!"><a class="article-link" href="https://kitploit.com/en/posts/bettercap-6377174eef2feb50" target="_blank" rel="noopener noreferrer">bettercap — Updated!</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="bettercap — Updated!" data-article-url="https://kitploit.com/en/posts/bettercap-6377174eef2feb50" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="bettercap — Updated!" data-article-url="https://kitploit.com/en/posts/bettercap-6377174eef2feb50" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="bettercap — Updated!" data-article-url="https://kitploit.com/en/posts/bettercap-6377174eef2feb50" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="nuclei — updated!"><a class="article-link" href="https://kitploit.com/en/posts/nuclei-3e783442f8377d6c" target="_blank" rel="noopener noreferrer">nuclei — Updated!</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="nuclei — Updated!" data-article-url="https://kitploit.com/en/posts/nuclei-3e783442f8377d6c" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="nuclei — Updated!" data-article-url="https://kitploit.com/en/posts/nuclei-3e783442f8377d6c" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="nuclei — Updated!" data-article-url="https://kitploit.com/en/posts/nuclei-3e783442f8377d6c" data-article-source="Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Bug Bounty in InfoSec Write-ups on Medium" id="source-6-Bug-Bounty-in-InfoSec-Write-ups-on-Mediu">
+<h2>Bug Bounty in InfoSec Write-ups on Medium <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="how a forged jwt turned an admin api into a root sql console."><a class="article-link" href="https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d--bug_bounty" target="_blank" rel="noopener noreferrer">How a forged JWT turned an admin API into a root SQL console.</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="How a forged JWT turned an admin API into a root SQL console." data-article-url="https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d--bug_bounty" data-article-source="Bug Bounty in InfoSec Write-ups on Medium" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="How a forged JWT turned an admin API into a root SQL console." data-article-url="https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d--bug_bounty" data-article-source="Bug Bounty in InfoSec Write-ups on Medium" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="How a forged JWT turned an admin API into a root SQL console." data-article-url="https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d--bug_bounty" data-article-source="Bug Bounty in InfoSec Write-ups on Medium" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Didier Stevens" id="source-7-Didier-Stevens">
+<h2>Didier Stevens <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="trinitite"><a class="article-link" href="https://blog.didierstevens.com/2026/12/05/trinitite/" target="_blank" rel="noopener noreferrer">Trinitite</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Trinitite" data-article-url="https://blog.didierstevens.com/2026/12/05/trinitite/" data-article-source="Didier Stevens" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Trinitite" data-article-url="https://blog.didierstevens.com/2026/12/05/trinitite/" data-article-source="Didier Stevens" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Trinitite" data-article-url="https://blog.didierstevens.com/2026/12/05/trinitite/" data-article-source="Didier Stevens" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Hexacorn" id="source-8-Hexacorn">
+<h2>Hexacorn <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="anti-ai tricks, part 4"><a class="article-link" href="https://www.hexacorn.com/blog/2026/12/05/anti-ai-tricks-part-4/" target="_blank" rel="noopener noreferrer">Anti-AI tricks, Part 4</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Anti-AI tricks, Part 4" data-article-url="https://www.hexacorn.com/blog/2026/12/05/anti-ai-tricks-part-4/" data-article-source="Hexacorn" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Anti-AI tricks, Part 4" data-article-url="https://www.hexacorn.com/blog/2026/12/05/anti-ai-tricks-part-4/" data-article-source="Hexacorn" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Anti-AI tricks, Part 4" data-article-url="https://www.hexacorn.com/blog/2026/12/05/anti-ai-tricks-part-4/" data-article-source="Hexacorn" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="黑海洋 - AI工具与技术教程｜免费资源与开发实战" id="source-9-黑海洋---AI工具与技术教程-免费资源与开发实战">
+<h2>黑海洋 - AI工具与技术教程｜免费资源与开发实战 <span class="source-count">2</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="qwen4-35b-a3b 本地部署完整指南：百万上下文、多模态"><a class="article-link" href="https://blog.upx8.com/Qwen4-35B-A3B" target="_blank" rel="noopener noreferrer">Qwen4-35B-A3B 本地部署完整指南：百万上下文、多模态</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Qwen4-35B-A3B 本地部署完整指南：百万上下文、多模态" data-article-url="https://blog.upx8.com/Qwen4-35B-A3B" data-article-source="黑海洋 - AI工具与技术教程｜免费资源与开发实战" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Qwen4-35B-A3B 本地部署完整指南：百万上下文、多模态" data-article-url="https://blog.upx8.com/Qwen4-35B-A3B" data-article-source="黑海洋 - AI工具与技术教程｜免费资源与开发实战" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Qwen4-35B-A3B 本地部署完整指南：百万上下文、多模态" data-article-url="https://blog.upx8.com/Qwen4-35B-A3B" data-article-source="黑海洋 - AI工具与技术教程｜免费资源与开发实战" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="3gb 显存跑满血 minimax h3？h3-ncnn-vulkan 本地生成有声视频教程"><a class="article-link" href="https://blog.upx8.com/3GB-MiniMax-H3-h3-ncnn-vulkan" target="_blank" rel="noopener noreferrer">3GB 显存跑满血 MiniMax H3？h3-ncnn-vulkan 本地生成有声视频教程</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="3GB 显存跑满血 MiniMax H3？h3-ncnn-vulkan 本地生成有声视频教程" data-article-url="https://blog.upx8.com/3GB-MiniMax-H3-h3-ncnn-vulkan" data-article-source="黑海洋 - AI工具与技术教程｜免费资源与开发实战" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="3GB 显存跑满血 MiniMax H3？h3-ncnn-vulkan 本地生成有声视频教程" data-article-url="https://blog.upx8.com/3GB-MiniMax-H3-h3-ncnn-vulkan" data-article-source="黑海洋 - AI工具与技术教程｜免费资源与开发实战" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="3GB 显存跑满血 MiniMax H3？h3-ncnn-vulkan 本地生成有声视频教程" data-article-url="https://blog.upx8.com/3GB-MiniMax-H3-h3-ncnn-vulkan" data-article-source="黑海洋 - AI工具与技术教程｜免费资源与开发实战" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="黑鸟" id="source-10-黑鸟">
+<h2>黑鸟 <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="二手5g路由器到手竟自带陌生人的tailscale后门"><a class="article-link" href="https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&amp;mid=2451190247&amp;idx=1&amp;sn=762762c6bfb166e7093c204857461d66" target="_blank" rel="noopener noreferrer">二手5G路由器到手竟自带陌生人的Tailscale后门</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="二手5G路由器到手竟自带陌生人的Tailscale后门" data-article-url="https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&amp;mid=2451190247&amp;idx=1&amp;sn=762762c6bfb166e7093c204857461d66" data-article-source="黑鸟" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="二手5G路由器到手竟自带陌生人的Tailscale后门" data-article-url="https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&amp;mid=2451190247&amp;idx=1&amp;sn=762762c6bfb166e7093c204857461d66" data-article-source="黑鸟" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="二手5G路由器到手竟自带陌生人的Tailscale后门" data-article-url="https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&amp;mid=2451190247&amp;idx=1&amp;sn=762762c6bfb166e7093c204857461d66" data-article-source="黑鸟" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="看雪学苑" id="source-11-看雪学苑">
+<h2>看雪学苑 <span class="source-count">2</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="30小时玩转 ctf！名校冠军讲师带队，多校多企业采购"><a class="article-link" href="https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625169&amp;idx=2&amp;sn=aee56d52df26b0c7fc341316479967be" target="_blank" rel="noopener noreferrer">30小时玩转 CTF！名校冠军讲师带队，多校多企业采购</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="30小时玩转 CTF！名校冠军讲师带队，多校多企业采购" data-article-url="https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625169&amp;idx=2&amp;sn=aee56d52df26b0c7fc341316479967be" data-article-source="看雪学苑" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="30小时玩转 CTF！名校冠军讲师带队，多校多企业采购" data-article-url="https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625169&amp;idx=2&amp;sn=aee56d52df26b0c7fc341316479967be" data-article-source="看雪学苑" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="30小时玩转 CTF！名校冠军讲师带队，多校多企业采购" data-article-url="https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625169&amp;idx=2&amp;sn=aee56d52df26b0c7fc341316479967be" data-article-source="看雪学苑" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="七神分析之还原篇"><a class="article-link" href="https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625169&amp;idx=1&amp;sn=ed82d01c5e3d7d745cd8223f37aa7edb" target="_blank" rel="noopener noreferrer">七神分析之还原篇</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="七神分析之还原篇" data-article-url="https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625169&amp;idx=1&amp;sn=ed82d01c5e3d7d745cd8223f37aa7edb" data-article-source="看雪学苑" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="七神分析之还原篇" data-article-url="https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625169&amp;idx=1&amp;sn=ed82d01c5e3d7d745cd8223f37aa7edb" data-article-source="看雪学苑" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="七神分析之还原篇" data-article-url="https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&amp;mid=2458625169&amp;idx=1&amp;sn=ed82d01c5e3d7d745cd8223f37aa7edb" data-article-source="看雪学苑" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="青衣十三楼飞花堂" id="source-12-青衣十三楼飞花堂">
+<h2>青衣十三楼飞花堂 <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="中学阶段待定系数法求斐波那契数列通项公式"><a class="article-link" href="https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&amp;mid=2247490124&amp;idx=1&amp;sn=76755db5cb60591eaa2ab4d80c54d3a9" target="_blank" rel="noopener noreferrer">中学阶段待定系数法求斐波那契数列通项公式</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="中学阶段待定系数法求斐波那契数列通项公式" data-article-url="https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&amp;mid=2247490124&amp;idx=1&amp;sn=76755db5cb60591eaa2ab4d80c54d3a9" data-article-source="青衣十三楼飞花堂" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="中学阶段待定系数法求斐波那契数列通项公式" data-article-url="https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&amp;mid=2247490124&amp;idx=1&amp;sn=76755db5cb60591eaa2ab4d80c54d3a9" data-article-source="青衣十三楼飞花堂" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="中学阶段待定系数法求斐波那契数列通项公式" data-article-url="https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&amp;mid=2247490124&amp;idx=1&amp;sn=76755db5cb60591eaa2ab4d80c54d3a9" data-article-source="青衣十三楼飞花堂" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="安全分析与研究" id="source-13-安全分析与研究">
+<h2>安全分析与研究 <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="工具输出注入检测与净化"><a class="article-link" href="https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&amp;mid=2247497358&amp;idx=1&amp;sn=58dbeeb1056d342f3211f9904d7611bc" target="_blank" rel="noopener noreferrer">工具输出注入检测与净化</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="工具输出注入检测与净化" data-article-url="https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&amp;mid=2247497358&amp;idx=1&amp;sn=58dbeeb1056d342f3211f9904d7611bc" data-article-source="安全分析与研究" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="工具输出注入检测与净化" data-article-url="https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&amp;mid=2247497358&amp;idx=1&amp;sn=58dbeeb1056d342f3211f9904d7611bc" data-article-source="安全分析与研究" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="工具输出注入检测与净化" data-article-url="https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&amp;mid=2247497358&amp;idx=1&amp;sn=58dbeeb1056d342f3211f9904d7611bc" data-article-source="安全分析与研究" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="安全圈" id="source-14-安全圈">
+<h2>安全圈 <span class="source-count">3</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="【安全圈】nsa一句ai警告，谷歌mozilla弃用p-256：半数证书要换代"><a class="article-link" href="https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&amp;mid=2652080216&amp;idx=3&amp;sn=359cc11d57de5395cc652eee165a7ab1" target="_blank" rel="noopener noreferrer">【安全圈】NSA一句AI警告，谷歌Mozilla弃用P-256：半数证书要换代</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="【安全圈】NSA一句AI警告，谷歌Mozilla弃用P-256：半数证书要换代" data-article-url="https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&amp;mid=2652080216&amp;idx=3&amp;sn=359cc11d57de5395cc652eee165a7ab1" data-article-source="安全圈" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="【安全圈】NSA一句AI警告，谷歌Mozilla弃用P-256：半数证书要换代" data-article-url="https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&amp;mid=2652080216&amp;idx=3&amp;sn=359cc11d57de5395cc652eee165a7ab1" data-article-source="安全圈" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="【安全圈】NSA一句AI警告，谷歌Mozilla弃用P-256：半数证书要换代" data-article-url="https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&amp;mid=2652080216&amp;idx=3&amp;sn=359cc11d57de5395cc652eee165a7ab1" data-article-source="安全圈" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="【安全圈】roblox反作弊注入资源管理器 外挂警告被标成系统通知"><a class="article-link" href="https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&amp;mid=2652080216&amp;idx=2&amp;sn=d79a15eb258766695db6938e5a6bdb47" target="_blank" rel="noopener noreferrer">【安全圈】Roblox反作弊注入资源管理器 外挂警告被标成系统通知</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="【安全圈】Roblox反作弊注入资源管理器 外挂警告被标成系统通知" data-article-url="https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&amp;mid=2652080216&amp;idx=2&amp;sn=d79a15eb258766695db6938e5a6bdb47" data-article-source="安全圈" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="【安全圈】Roblox反作弊注入资源管理器 外挂警告被标成系统通知" data-article-url="https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&amp;mid=2652080216&amp;idx=2&amp;sn=d79a15eb258766695db6938e5a6bdb47" data-article-source="安全圈" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="【安全圈】Roblox反作弊注入资源管理器 外挂警告被标成系统通知" data-article-url="https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&amp;mid=2652080216&amp;idx=2&amp;sn=d79a15eb258766695db6938e5a6bdb47" data-article-source="安全圈" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="【安全圈】量子恐慌先击穿币圈：比特币单日跌近20%，53万人爆仓"><a class="article-link" href="https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&amp;mid=2652080216&amp;idx=1&amp;sn=aa0b2f1c19e1fcd6c3e1c5d66a024d85" target="_blank" rel="noopener noreferrer">【安全圈】量子恐慌先击穿币圈：比特币单日跌近20%，53万人爆仓</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="【安全圈】量子恐慌先击穿币圈：比特币单日跌近20%，53万人爆仓" data-article-url="https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&amp;mid=2652080216&amp;idx=1&amp;sn=aa0b2f1c19e1fcd6c3e1c5d66a024d85" data-article-source="安全圈" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="【安全圈】量子恐慌先击穿币圈：比特币单日跌近20%，53万人爆仓" data-article-url="https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&amp;mid=2652080216&amp;idx=1&amp;sn=aa0b2f1c19e1fcd6c3e1c5d66a024d85" data-article-source="安全圈" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="【安全圈】量子恐慌先击穿币圈：比特币单日跌近20%，53万人爆仓" data-article-url="https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&amp;mid=2652080216&amp;idx=1&amp;sn=aa0b2f1c19e1fcd6c3e1c5d66a024d85" data-article-source="安全圈" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="极客公园" id="source-15-极客公园">
+<h2>极客公园 <span class="source-count">3</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="if 2027 第一日「高光」时刻"><a class="article-link" href="https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&amp;mid=2653118258&amp;idx=1&amp;sn=ff83073777fd5e0d53f2b6cb03d9f6cc" target="_blank" rel="noopener noreferrer">IF 2027 第一日「高光」时刻</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="IF 2027 第一日「高光」时刻" data-article-url="https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&amp;mid=2653118258&amp;idx=1&amp;sn=ff83073777fd5e0d53f2b6cb03d9f6cc" data-article-source="极客公园" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="IF 2027 第一日「高光」时刻" data-article-url="https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&amp;mid=2653118258&amp;idx=1&amp;sn=ff83073777fd5e0d53f2b6cb03d9f6cc" data-article-source="极客公园" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="IF 2027 第一日「高光」时刻" data-article-url="https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&amp;mid=2653118258&amp;idx=1&amp;sn=ff83073777fd5e0d53f2b6cb03d9f6cc" data-article-source="极客公园" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="刘靖康对话 tim：ai 时代，重新理解影像、记录与创造｜if27"><a class="article-link" href="https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&amp;mid=2653118192&amp;idx=1&amp;sn=dbda834f080128c18a14c5f07506f1d1" target="_blank" rel="noopener noreferrer">刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27" data-article-url="https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&amp;mid=2653118192&amp;idx=1&amp;sn=dbda834f080128c18a14c5f07506f1d1" data-article-source="极客公园" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27" data-article-url="https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&amp;mid=2653118192&amp;idx=1&amp;sn=dbda834f080128c18a14c5f07506f1d1" data-article-source="极客公园" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27" data-article-url="https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&amp;mid=2653118192&amp;idx=1&amp;sn=dbda834f080128c18a14c5f07506f1d1" data-article-source="极客公园" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="用创新重估价值｜极客公园 2026 年度「innoforce 50」发布"><a class="article-link" href="https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&amp;mid=2653118142&amp;idx=1&amp;sn=b68bd1a82439d2f6c970ca229fb79a0d" target="_blank" rel="noopener noreferrer">用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布" data-article-url="https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&amp;mid=2653118142&amp;idx=1&amp;sn=b68bd1a82439d2f6c970ca229fb79a0d" data-article-source="极客公园" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布" data-article-url="https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&amp;mid=2653118142&amp;idx=1&amp;sn=b68bd1a82439d2f6c970ca229fb79a0d" data-article-source="极客公园" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布" data-article-url="https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&amp;mid=2653118142&amp;idx=1&amp;sn=b68bd1a82439d2f6c970ca229fb79a0d" data-article-source="极客公园" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="安全行者老霍" id="source-16-安全行者老霍">
+<h2>安全行者老霍 <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="anthropic 搭建蜜罐，测试 ai 智能体是否会突破沙箱"><a class="article-link" href="https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&amp;mid=2247487038&amp;idx=1&amp;sn=033b378e511a4fdc63ed25269eb50b73" target="_blank" rel="noopener noreferrer">Anthropic 搭建蜜罐，测试 AI 智能体是否会突破沙箱</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Anthropic 搭建蜜罐，测试 AI 智能体是否会突破沙箱" data-article-url="https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&amp;mid=2247487038&amp;idx=1&amp;sn=033b378e511a4fdc63ed25269eb50b73" data-article-source="安全行者老霍" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Anthropic 搭建蜜罐，测试 AI 智能体是否会突破沙箱" data-article-url="https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&amp;mid=2247487038&amp;idx=1&amp;sn=033b378e511a4fdc63ed25269eb50b73" data-article-source="安全行者老霍" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Anthropic 搭建蜜罐，测试 AI 智能体是否会突破沙箱" data-article-url="https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&amp;mid=2247487038&amp;idx=1&amp;sn=033b378e511a4fdc63ed25269eb50b73" data-article-source="安全行者老霍" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="大兵说安全" id="source-17-大兵说安全">
+<h2>大兵说安全 <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="护网结束了，十几天7*24小时三班倒的监控和响应"><a class="article-link" href="https://mp.weixin.qq.com/s?__biz=MzI2MzM0NjcxNw==&amp;mid=2247485996&amp;idx=1&amp;sn=9e954ddf0e4a3b3da1fcab423d9c96b1" target="_blank" rel="noopener noreferrer">护网结束了，十几天7*24小时三班倒的监控和响应</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="护网结束了，十几天7*24小时三班倒的监控和响应" data-article-url="https://mp.weixin.qq.com/s?__biz=MzI2MzM0NjcxNw==&amp;mid=2247485996&amp;idx=1&amp;sn=9e954ddf0e4a3b3da1fcab423d9c96b1" data-article-source="大兵说安全" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="护网结束了，十几天7*24小时三班倒的监控和响应" data-article-url="https://mp.weixin.qq.com/s?__biz=MzI2MzM0NjcxNw==&amp;mid=2247485996&amp;idx=1&amp;sn=9e954ddf0e4a3b3da1fcab423d9c96b1" data-article-source="大兵说安全" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="护网结束了，十几天7*24小时三班倒的监控和响应" data-article-url="https://mp.weixin.qq.com/s?__biz=MzI2MzM0NjcxNw==&amp;mid=2247485996&amp;idx=1&amp;sn=9e954ddf0e4a3b3da1fcab423d9c96b1" data-article-source="大兵说安全" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Over Security" id="source-18-Over-Security">
+<h2>Over Security <span class="source-count">5</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="mixpanel discloses new security breach impacting customers"><a class="article-link" href="https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/" target="_blank" rel="noopener noreferrer">Mixpanel discloses new security breach impacting customers</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Mixpanel discloses new security breach impacting customers" data-article-url="https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/" data-article-source="Over Security" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Mixpanel discloses new security breach impacting customers" data-article-url="https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/" data-article-source="Over Security" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Mixpanel discloses new security breach impacting customers" data-article-url="https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/" data-article-source="Over Security" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="anthropic, openai confirm flaws in cryptography securing the internet"><a class="article-link" href="https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" target="_blank" rel="noopener noreferrer">Anthropic, OpenAI confirm flaws in cryptography securing the internet</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Anthropic, OpenAI confirm flaws in cryptography securing the internet" data-article-url="https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" data-article-source="Over Security" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Anthropic, OpenAI confirm flaws in cryptography securing the internet" data-article-url="https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" data-article-source="Over Security" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Anthropic, OpenAI confirm flaws in cryptography securing the internet" data-article-url="https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" data-article-source="Over Security" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="gl.inet admits using reverse shells on routers during breach response"><a class="article-link" href="https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/" target="_blank" rel="noopener noreferrer">GL.iNet admits using reverse shells on routers during breach response</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="GL.iNet admits using reverse shells on routers during breach response" data-article-url="https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/" data-article-source="Over Security" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="GL.iNet admits using reverse shells on routers during breach response" data-article-url="https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/" data-article-source="Over Security" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="GL.iNet admits using reverse shells on routers during breach response" data-article-url="https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/" data-article-source="Over Security" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="ctm360: fake google play and app store pages push casino scams"><a class="article-link" href="https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/" target="_blank" rel="noopener noreferrer">CTM360: Fake Google Play and App Store pages push casino scams</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="CTM360: Fake Google Play and App Store pages push casino scams" data-article-url="https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/" data-article-source="Over Security" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="CTM360: Fake Google Play and App Store pages push casino scams" data-article-url="https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/" data-article-source="Over Security" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="CTM360: Fake Google Play and App Store pages push casino scams" data-article-url="https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/" data-article-source="Over Security" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="nginx2root: from nginx http/2 rce to a verified linux host-root shell"><a class="article-link" href="https://qideng.substack.com/p/nginx2root-from-nginx-http2-rce-to" target="_blank" rel="noopener noreferrer">nginx2root: From nginx HTTP/2 RCE to a Verified Linux Host-Root Shell</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="nginx2root: From nginx HTTP/2 RCE to a Verified Linux Host-Root Shell" data-article-url="https://qideng.substack.com/p/nginx2root-from-nginx-http2-rce-to" data-article-source="Over Security" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="nginx2root: From nginx HTTP/2 RCE to a Verified Linux Host-Root Shell" data-article-url="https://qideng.substack.com/p/nginx2root-from-nginx-http2-rce-to" data-article-source="Over Security" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="nginx2root: From nginx HTTP/2 RCE to a Verified Linux Host-Root Shell" data-article-url="https://qideng.substack.com/p/nginx2root-from-nginx-http2-rce-to" data-article-source="Over Security" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="OnionSec" id="source-19-OnionSec">
+<h2>OnionSec <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="让神经网络做加法，它自己造出了一座钟"><a class="article-link" href="https://mp.weixin.qq.com/s?__biz=MzUyMTUwMzI3Ng==&amp;mid=2247486640&amp;idx=1&amp;sn=c6ea8ac1d93c2b84e16178f59736d0a8" target="_blank" rel="noopener noreferrer">让神经网络做加法，它自己造出了一座钟</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="让神经网络做加法，它自己造出了一座钟" data-article-url="https://mp.weixin.qq.com/s?__biz=MzUyMTUwMzI3Ng==&amp;mid=2247486640&amp;idx=1&amp;sn=c6ea8ac1d93c2b84e16178f59736d0a8" data-article-source="OnionSec" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="让神经网络做加法，它自己造出了一座钟" data-article-url="https://mp.weixin.qq.com/s?__biz=MzUyMTUwMzI3Ng==&amp;mid=2247486640&amp;idx=1&amp;sn=c6ea8ac1d93c2b84e16178f59736d0a8" data-article-source="OnionSec" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="让神经网络做加法，它自己造出了一座钟" data-article-url="https://mp.weixin.qq.com/s?__biz=MzUyMTUwMzI3Ng==&amp;mid=2247486640&amp;idx=1&amp;sn=c6ea8ac1d93c2b84e16178f59736d0a8" data-article-source="OnionSec" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="bellingcat" id="source-20-bellingcat">
+<h2>bellingcat <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="beyond nitazenes: a new generation of deadly synthetic opioids emerges"><a class="article-link" href="https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/" target="_blank" rel="noopener noreferrer">Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges" data-article-url="https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/" data-article-source="bellingcat" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges" data-article-url="https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/" data-article-source="bellingcat" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges" data-article-url="https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/" data-article-source="bellingcat" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Luca Mercatanti" id="source-21-Luca-Mercatanti">
+<h2>Luca Mercatanti <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="analisi forense di claude su un computer: dove l’ai lascia le sue tracce"><a class="article-link" href="https://luca-mercatanti.com/analisi-forense-claude/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=analisi-forense-claude" target="_blank" rel="noopener noreferrer">Analisi forense di Claude su un computer: dove l’AI lascia le sue tracce</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Analisi forense di Claude su un computer: dove l’AI lascia le sue tracce" data-article-url="https://luca-mercatanti.com/analisi-forense-claude/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=analisi-forense-claude" data-article-source="Luca Mercatanti" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Analisi forense di Claude su un computer: dove l’AI lascia le sue tracce" data-article-url="https://luca-mercatanti.com/analisi-forense-claude/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=analisi-forense-claude" data-article-source="Luca Mercatanti" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Analisi forense di Claude su un computer: dove l’AI lascia le sue tracce" data-article-url="https://luca-mercatanti.com/analisi-forense-claude/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=analisi-forense-claude" data-article-source="Luca Mercatanti" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="ICT Security Magazine" id="source-22-ICT-Security-Magazine">
+<h2>ICT Security Magazine <span class="source-count">2</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="ecdsa p-256: dal 15 marzo 2027 chrome ed edge verso lo stop alle ca con questa chiave"><a class="article-link" href="https://www.ictsecuritymagazine.com/notizie/ecdsa-p-256-chrome-edge-ca-certificati-tls/" target="_blank" rel="noopener noreferrer">ECDSA P-256: dal 15 marzo 2027 Chrome ed Edge verso lo stop alle CA con questa chiave</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="ECDSA P-256: dal 15 marzo 2027 Chrome ed Edge verso lo stop alle CA con questa chiave" data-article-url="https://www.ictsecuritymagazine.com/notizie/ecdsa-p-256-chrome-edge-ca-certificati-tls/" data-article-source="ICT Security Magazine" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="ECDSA P-256: dal 15 marzo 2027 Chrome ed Edge verso lo stop alle CA con questa chiave" data-article-url="https://www.ictsecuritymagazine.com/notizie/ecdsa-p-256-chrome-edge-ca-certificati-tls/" data-article-source="ICT Security Magazine" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="ECDSA P-256: dal 15 marzo 2027 Chrome ed Edge verso lo stop alle CA con questa chiave" data-article-url="https://www.ictsecuritymagazine.com/notizie/ecdsa-p-256-chrome-edge-ca-certificati-tls/" data-article-source="ICT Security Magazine" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="togliere codici fiscali e iban da un testo prima di darlo a un llm"><a class="article-link" href="https://www.ictsecuritymagazine.com/articoli/pseudonimizzazione-iban-llm/" target="_blank" rel="noopener noreferrer">Togliere codici fiscali e IBAN da un testo prima di darlo a un LLM</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Togliere codici fiscali e IBAN da un testo prima di darlo a un LLM" data-article-url="https://www.ictsecuritymagazine.com/articoli/pseudonimizzazione-iban-llm/" data-article-source="ICT Security Magazine" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Togliere codici fiscali e IBAN da un testo prima di darlo a un LLM" data-article-url="https://www.ictsecuritymagazine.com/articoli/pseudonimizzazione-iban-llm/" data-article-source="ICT Security Magazine" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Togliere codici fiscali e IBAN da un testo prima di darlo a un LLM" data-article-url="https://www.ictsecuritymagazine.com/articoli/pseudonimizzazione-iban-llm/" data-article-source="ICT Security Magazine" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="LastKnight.com Feed" id="source-23-LastKnight-com-Feed">
+<h2>LastKnight.com Feed <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="il privilegio dell’incompetenza"><a class="article-link" href="https://mgpf.it/2026/12/05/il-privilegio-della-incompetenza.html" target="_blank" rel="noopener noreferrer">Il Privilegio dell’incompetenza</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Il Privilegio dell’incompetenza" data-article-url="https://mgpf.it/2026/12/05/il-privilegio-della-incompetenza.html" data-article-source="LastKnight.com Feed" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Il Privilegio dell’incompetenza" data-article-url="https://mgpf.it/2026/12/05/il-privilegio-della-incompetenza.html" data-article-source="LastKnight.com Feed" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Il Privilegio dell’incompetenza" data-article-url="https://mgpf.it/2026/12/05/il-privilegio-della-incompetenza.html" data-article-source="LastKnight.com Feed" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="ZephrSec - Adventures In Information Security" id="source-24-ZephrSec---Adventures-In-Information-Sec">
+<h2>ZephrSec - Adventures In Information Security <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="step inside the 0day machine - hunting cves with llms"><a class="article-link" href="https://blog.zsec.uk/hunting-cves-with-llms/" target="_blank" rel="noopener noreferrer">Step Inside The 0day Machine - Hunting CVEs with LLMs</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Step Inside The 0day Machine - Hunting CVEs with LLMs" data-article-url="https://blog.zsec.uk/hunting-cves-with-llms/" data-article-source="ZephrSec - Adventures In Information Security" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Step Inside The 0day Machine - Hunting CVEs with LLMs" data-article-url="https://blog.zsec.uk/hunting-cves-with-llms/" data-article-source="ZephrSec - Adventures In Information Security" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Step Inside The 0day Machine - Hunting CVEs with LLMs" data-article-url="https://blog.zsec.uk/hunting-cves-with-llms/" data-article-source="ZephrSec - Adventures In Information Security" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="The Hacker News" id="source-25-The-Hacker-News">
+<h2>The Hacker News <span class="source-count">7</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="openai and anthropic confirm internet cryptography weaknesses found during ai model testing"><a class="article-link" href="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html" target="_blank" rel="noopener noreferrer">OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing" data-article-url="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing" data-article-url="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing" data-article-url="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="fbi warns hackers are using autonomous ai to attack government and critical infrastructure"><a class="article-link" href="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html" target="_blank" rel="noopener noreferrer">FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure" data-article-url="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure" data-article-url="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure" data-article-url="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="google chrome to distrust p-256 ca keys in march 2027 amid growing cryptography concerns"><a class="article-link" href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html" target="_blank" rel="noopener noreferrer">Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns" data-article-url="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns" data-article-url="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns" data-article-url="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="the state of cybersecurity in the age of ai"><a class="article-link" href="https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html" target="_blank" rel="noopener noreferrer">The State of Cybersecurity in the Age of AI</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="The State of Cybersecurity in the Age of AI" data-article-url="https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="The State of Cybersecurity in the Age of AI" data-article-url="https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="The State of Cybersecurity in the Age of AI" data-article-url="https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="hackers exploit 10 veeam and openemr vulnerabilities in active cyberattacks"><a class="article-link" href="https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html" target="_blank" rel="noopener noreferrer">Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks" data-article-url="https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks" data-article-url="https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks" data-article-url="https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="commercial iphone spyware ultramob went undetected on apple&#x27;s app store for six months"><a class="article-link" href="https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html" target="_blank" rel="noopener noreferrer">Commercial iPhone Spyware UltraMob Went Undetected on Apple&#x27;s App Store for Six Months</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Commercial iPhone Spyware UltraMob Went Undetected on Apple&#x27;s App Store for Six Months" data-article-url="https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Commercial iPhone Spyware UltraMob Went Undetected on Apple&#x27;s App Store for Six Months" data-article-url="https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Commercial iPhone Spyware UltraMob Went Undetected on Apple&#x27;s App Store for Six Months" data-article-url="https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="cisa warns of 3 critical pingidm and azure api management flaws under active exploitation"><a class="article-link" href="https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html" target="_blank" rel="noopener noreferrer">CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation" data-article-url="https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation" data-article-url="https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation" data-article-url="https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html" data-article-source="The Hacker News" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="KitPloit - PenTest Tools!" id="source-26-KitPloit---PenTest-Tools">
+<h2>KitPloit - PenTest Tools! <span class="source-count">9</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="forumpentest"><a class="article-link" href="https://kitploit.com/en/tools/github/lukasz-rybak/forumpentest" target="_blank" rel="noopener noreferrer">ForumPentest</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="ForumPentest" data-article-url="https://kitploit.com/en/tools/github/lukasz-rybak/forumpentest" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="ForumPentest" data-article-url="https://kitploit.com/en/tools/github/lukasz-rybak/forumpentest" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="ForumPentest" data-article-url="https://kitploit.com/en/tools/github/lukasz-rybak/forumpentest" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="joomla-cve"><a class="article-link" href="https://kitploit.com/en/tools/github/lukasz-rybak/joomla-cve" target="_blank" rel="noopener noreferrer">joomla-cve</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="joomla-cve" data-article-url="https://kitploit.com/en/tools/github/lukasz-rybak/joomla-cve" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="joomla-cve" data-article-url="https://kitploit.com/en/tools/github/lukasz-rybak/joomla-cve" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="joomla-cve" data-article-url="https://kitploit.com/en/tools/github/lukasz-rybak/joomla-cve" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="playwright-blocker"><a class="article-link" href="https://kitploit.com/en/tools/github/d4vinci/playwright-blocker" target="_blank" rel="noopener noreferrer">playwright-blocker</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="playwright-blocker" data-article-url="https://kitploit.com/en/tools/github/d4vinci/playwright-blocker" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="playwright-blocker" data-article-url="https://kitploit.com/en/tools/github/d4vinci/playwright-blocker" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="playwright-blocker" data-article-url="https://kitploit.com/en/tools/github/d4vinci/playwright-blocker" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="frida v17.31.0"><a class="article-link" href="https://kitploit.com/en/posts/frida-ba3338e7b7a02ece" target="_blank" rel="noopener noreferrer">frida v17.31.0</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="frida v17.31.0" data-article-url="https://kitploit.com/en/posts/frida-ba3338e7b7a02ece" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="frida v17.31.0" data-article-url="https://kitploit.com/en/posts/frida-ba3338e7b7a02ece" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="frida v17.31.0" data-article-url="https://kitploit.com/en/posts/frida-ba3338e7b7a02ece" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="win32k-hook"><a class="article-link" href="https://kitploit.com/en/tools/github/gmh5225/win32k-hook" target="_blank" rel="noopener noreferrer">win32k-hook</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="win32k-hook" data-article-url="https://kitploit.com/en/tools/github/gmh5225/win32k-hook" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="win32k-hook" data-article-url="https://kitploit.com/en/tools/github/gmh5225/win32k-hook" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="win32k-hook" data-article-url="https://kitploit.com/en/tools/github/gmh5225/win32k-hook" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="bitchat v2.1.3"><a class="article-link" href="https://kitploit.com/en/posts/bitchat-5f9101cc3452961c" target="_blank" rel="noopener noreferrer">bitchat v2.1.3</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="bitchat v2.1.3" data-article-url="https://kitploit.com/en/posts/bitchat-5f9101cc3452961c" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="bitchat v2.1.3" data-article-url="https://kitploit.com/en/posts/bitchat-5f9101cc3452961c" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="bitchat v2.1.3" data-article-url="https://kitploit.com/en/posts/bitchat-5f9101cc3452961c" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="rustdesk v1.5.4"><a class="article-link" href="https://kitploit.com/en/posts/rustdesk-33628138153dea46" target="_blank" rel="noopener noreferrer">rustdesk v1.5.4</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="rustdesk v1.5.4" data-article-url="https://kitploit.com/en/posts/rustdesk-33628138153dea46" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="rustdesk v1.5.4" data-article-url="https://kitploit.com/en/posts/rustdesk-33628138153dea46" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="rustdesk v1.5.4" data-article-url="https://kitploit.com/en/posts/rustdesk-33628138153dea46" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="bettercap — updated!"><a class="article-link" href="https://kitploit.com/en/posts/bettercap-6377174eef2feb50" target="_blank" rel="noopener noreferrer">bettercap — Updated!</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="bettercap — Updated!" data-article-url="https://kitploit.com/en/posts/bettercap-6377174eef2feb50" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="bettercap — Updated!" data-article-url="https://kitploit.com/en/posts/bettercap-6377174eef2feb50" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="bettercap — Updated!" data-article-url="https://kitploit.com/en/posts/bettercap-6377174eef2feb50" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="nuclei — updated!"><a class="article-link" href="https://kitploit.com/en/posts/nuclei-3e783442f8377d6c" target="_blank" rel="noopener noreferrer">nuclei — Updated!</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="nuclei — Updated!" data-article-url="https://kitploit.com/en/posts/nuclei-3e783442f8377d6c" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="nuclei — Updated!" data-article-url="https://kitploit.com/en/posts/nuclei-3e783442f8377d6c" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="nuclei — Updated!" data-article-url="https://kitploit.com/en/posts/nuclei-3e783442f8377d6c" data-article-source="KitPloit - PenTest Tools!" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="GRAHAM CLULEY" id="source-27-GRAHAM-CLULEY">
+<h2>GRAHAM CLULEY <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="data breach at woolworths may be australia’s biggest ever – up to 14 million customers exposed"><a class="article-link" href="https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed" target="_blank" rel="noopener noreferrer">Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed" data-article-url="https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed" data-article-source="GRAHAM CLULEY" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed" data-article-url="https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed" data-article-source="GRAHAM CLULEY" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed" data-article-url="https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed" data-article-source="GRAHAM CLULEY" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Deeplinks" id="source-28-Deeplinks">
+<h2>Deeplinks <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="congress could put encrypted messaging at risk in next week’s defense vote"><a class="article-link" href="https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote" target="_blank" rel="noopener noreferrer">Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote" data-article-url="https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote" data-article-source="Deeplinks" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote" data-article-url="https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote" data-article-source="Deeplinks" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote" data-article-url="https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote" data-article-source="Deeplinks" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Security Affairs" id="source-29-Security-Affairs">
+<h2>Security Affairs <span class="source-count">3</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="breachforums leak was copied on handover day in august, not stolen in november"><a class="article-link" href="https://securityaffairs.com/204734/security/breachforums-leak-was-copied-on-handover-day-in-august-not-stolen-in-november.html" target="_blank" rel="noopener noreferrer">BreachForums leak was copied on handover day in August, not stolen in November</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="BreachForums leak was copied on handover day in August, not stolen in November" data-article-url="https://securityaffairs.com/204734/security/breachforums-leak-was-copied-on-handover-day-in-august-not-stolen-in-november.html" data-article-source="Security Affairs" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="BreachForums leak was copied on handover day in August, not stolen in November" data-article-url="https://securityaffairs.com/204734/security/breachforums-leak-was-copied-on-handover-day-in-august-not-stolen-in-november.html" data-article-source="Security Affairs" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="BreachForums leak was copied on handover day in August, not stolen in November" data-article-url="https://securityaffairs.com/204734/security/breachforums-leak-was-copied-on-handover-day-in-august-not-stolen-in-november.html" data-article-source="Security Affairs" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="hackers exploit critical jetbrains teamcity flaw one day after disclosure"><a class="article-link" href="https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html" target="_blank" rel="noopener noreferrer">Hackers exploit critical JetBrains TeamCity flaw one day after disclosure</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Hackers exploit critical JetBrains TeamCity flaw one day after disclosure" data-article-url="https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html" data-article-source="Security Affairs" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Hackers exploit critical JetBrains TeamCity flaw one day after disclosure" data-article-url="https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html" data-article-source="Security Affairs" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Hackers exploit critical JetBrains TeamCity flaw one day after disclosure" data-article-url="https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html" data-article-source="Security Affairs" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="u.s. cisa adds microsoft azure api and ping identity pingidm flaws to its known exploited vulnerabilities catalog"><a class="article-link" href="https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html" target="_blank" rel="noopener noreferrer">U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog" data-article-url="https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html" data-article-source="Security Affairs" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog" data-article-url="https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html" data-article-source="Security Affairs" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog" data-article-url="https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html" data-article-source="Security Affairs" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Jimmy Song – Jimmy Song&#x27;s Blog" id="source-30-Jimmy-Song-Jimmy-Song-s-Blog">
+<h2>Jimmy Song – Jimmy Song&#x27;s Blog <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="ecosystem and tomb: how projects connect, and how they die"><a class="article-link" href="https://jimmysong.io/blog/ai-native-landscape-ecosystem/" target="_blank" rel="noopener noreferrer">Ecosystem and Tomb: How Projects Connect, and How They Die</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Ecosystem and Tomb: How Projects Connect, and How They Die" data-article-url="https://jimmysong.io/blog/ai-native-landscape-ecosystem/" data-article-source="Jimmy Song – Jimmy Song&#x27;s Blog" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Ecosystem and Tomb: How Projects Connect, and How They Die" data-article-url="https://jimmysong.io/blog/ai-native-landscape-ecosystem/" data-article-source="Jimmy Song – Jimmy Song&#x27;s Blog" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Ecosystem and Tomb: How Projects Connect, and How They Die" data-article-url="https://jimmysong.io/blog/ai-native-landscape-ecosystem/" data-article-source="Jimmy Song – Jimmy Song&#x27;s Blog" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="OneV&#x27;s Den" id="source-31-OneV-s-Den">
+<h2>OneV&#x27;s Den <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="一些关于开发的杂谈话题 - 中大型 ai 项目工程治理（上）"><a class="article-link" href="https://onevcat.com/2026/12/surviving-large-codebases-1/" target="_blank" rel="noopener noreferrer">一些关于开发的杂谈话题 - 中大型 AI 项目工程治理（上）</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="一些关于开发的杂谈话题 - 中大型 AI 项目工程治理（上）" data-article-url="https://onevcat.com/2026/12/surviving-large-codebases-1/" data-article-source="OneV&#x27;s Den" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="一些关于开发的杂谈话题 - 中大型 AI 项目工程治理（上）" data-article-url="https://onevcat.com/2026/12/surviving-large-codebases-1/" data-article-source="OneV&#x27;s Den" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="一些关于开发的杂谈话题 - 中大型 AI 项目工程治理（上）" data-article-url="https://onevcat.com/2026/12/surviving-large-codebases-1/" data-article-source="OneV&#x27;s Den" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Lu Shuyu&#x27;s NoteBook" id="source-32-Lu-Shuyu-s-NoteBook">
+<h2>Lu Shuyu&#x27;s NoteBook <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="so minimax m4 distilled. then what? / minimax m4蒸馏了，然后呢？"><a class="article-link" href="https://blog.lushuyu.site/651.html" target="_blank" rel="noopener noreferrer">So MiniMax M4 distilled. Then what? / Minimax M4蒸馏了，然后呢？</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="So MiniMax M4 distilled. Then what? / Minimax M4蒸馏了，然后呢？" data-article-url="https://blog.lushuyu.site/651.html" data-article-source="Lu Shuyu&#x27;s NoteBook" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="So MiniMax M4 distilled. Then what? / Minimax M4蒸馏了，然后呢？" data-article-url="https://blog.lushuyu.site/651.html" data-article-source="Lu Shuyu&#x27;s NoteBook" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="So MiniMax M4 distilled. Then what? / Minimax M4蒸馏了，然后呢？" data-article-url="https://blog.lushuyu.site/651.html" data-article-source="Lu Shuyu&#x27;s NoteBook" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="失眠海峡" id="source-33-失眠海峡">
+<h2>失眠海峡 <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="熊猫小a: 前两天深夜刷小红书，被广告带货了一本杂志：《新哲人 18：直面不确定性》。被带货..."><a class="article-link" href="https://blog.imalan.cn/archives/memo-20261205-2209/" target="_blank" rel="noopener noreferrer">熊猫小A: 前两天深夜刷小红书，被广告带货了一本杂志：《新哲人 18：直面不确定性》。被带货...</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="熊猫小A: 前两天深夜刷小红书，被广告带货了一本杂志：《新哲人 18：直面不确定性》。被带货..." data-article-url="https://blog.imalan.cn/archives/memo-20261205-2209/" data-article-source="失眠海峡" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="熊猫小A: 前两天深夜刷小红书，被广告带货了一本杂志：《新哲人 18：直面不确定性》。被带货..." data-article-url="https://blog.imalan.cn/archives/memo-20261205-2209/" data-article-source="失眠海峡" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="熊猫小A: 前两天深夜刷小红书，被广告带货了一本杂志：《新哲人 18：直面不确定性》。被带货..." data-article-url="https://blog.imalan.cn/archives/memo-20261205-2209/" data-article-source="失眠海峡" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="土木坛子" id="source-34-土木坛子">
+<h2>土木坛子 <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="相信人类的智慧和韧性"><a class="article-link" href="https://tumutanzi.com/archives/17664/" target="_blank" rel="noopener noreferrer">相信人类的智慧和韧性</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="相信人类的智慧和韧性" data-article-url="https://tumutanzi.com/archives/17664/" data-article-source="土木坛子" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="相信人类的智慧和韧性" data-article-url="https://tumutanzi.com/archives/17664/" data-article-source="土木坛子" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="相信人类的智慧和韧性" data-article-url="https://tumutanzi.com/archives/17664/" data-article-source="土木坛子" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="SEISAMUSE" id="source-35-SEISAMUSE">
+<h2>SEISAMUSE <span class="source-count">3</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="卷土重来"><a class="article-link" href="https://www.seis-jun.xyz/blog/2026-12-06-Scrolls-of-Involution.html" target="_blank" rel="noopener noreferrer">卷土重来</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="卷土重来" data-article-url="https://www.seis-jun.xyz/blog/2026-12-06-Scrolls-of-Involution.html" data-article-source="SEISAMUSE" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="卷土重来" data-article-url="https://www.seis-jun.xyz/blog/2026-12-06-Scrolls-of-Involution.html" data-article-source="SEISAMUSE" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="卷土重来" data-article-url="https://www.seis-jun.xyz/blog/2026-12-06-Scrolls-of-Involution.html" data-article-source="SEISAMUSE" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="风骚律师s03e03"><a class="article-link" href="https://www.seis-jun.xyz/blog/2026-12-05-better-call-saul-s03e03.html" target="_blank" rel="noopener noreferrer">风骚律师s03e03</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="风骚律师s03e03" data-article-url="https://www.seis-jun.xyz/blog/2026-12-05-better-call-saul-s03e03.html" data-article-source="SEISAMUSE" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="风骚律师s03e03" data-article-url="https://www.seis-jun.xyz/blog/2026-12-05-better-call-saul-s03e03.html" data-article-source="SEISAMUSE" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="风骚律师s03e03" data-article-url="https://www.seis-jun.xyz/blog/2026-12-05-better-call-saul-s03e03.html" data-article-source="SEISAMUSE" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="风骚律师s03e02"><a class="article-link" href="https://www.seis-jun.xyz/blog/2026-12-05-better-call-saul-s03e02.html" target="_blank" rel="noopener noreferrer">风骚律师s03e02</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="风骚律师s03e02" data-article-url="https://www.seis-jun.xyz/blog/2026-12-05-better-call-saul-s03e02.html" data-article-source="SEISAMUSE" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="风骚律师s03e02" data-article-url="https://www.seis-jun.xyz/blog/2026-12-05-better-call-saul-s03e02.html" data-article-source="SEISAMUSE" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="风骚律师s03e02" data-article-url="https://www.seis-jun.xyz/blog/2026-12-05-better-call-saul-s03e02.html" data-article-source="SEISAMUSE" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="JustZht&#x27;s EchoChamber" id="source-36-JustZht-s-EchoChamber">
+<h2>JustZht&#x27;s EchoChamber <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="2026.12.5"><a class="article-link" href="https://www.justzht.com/2026-12-5/" target="_blank" rel="noopener noreferrer">2026.12.5</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="2026.12.5" data-article-url="https://www.justzht.com/2026-12-5/" data-article-source="JustZht&#x27;s EchoChamber" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="2026.12.5" data-article-url="https://www.justzht.com/2026-12-5/" data-article-source="JustZht&#x27;s EchoChamber" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="2026.12.5" data-article-url="https://www.justzht.com/2026-12-5/" data-article-source="JustZht&#x27;s EchoChamber" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="whyes 的博客" id="source-37-whyes-的博客">
+<h2>whyes 的博客 <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="emerald-2：靶免或单免都不能预防肝癌术后复发"><a class="article-link" href="http://whyes.org/2026/esmo-asia-2026-emerald-2-adjuvant-durvalumab-bevacizumab" target="_blank" rel="noopener noreferrer">EMERALD-2：靶免或单免都不能预防肝癌术后复发</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="EMERALD-2：靶免或单免都不能预防肝癌术后复发" data-article-url="http://whyes.org/2026/esmo-asia-2026-emerald-2-adjuvant-durvalumab-bevacizumab" data-article-source="whyes 的博客" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="EMERALD-2：靶免或单免都不能预防肝癌术后复发" data-article-url="http://whyes.org/2026/esmo-asia-2026-emerald-2-adjuvant-durvalumab-bevacizumab" data-article-source="whyes 的博客" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="EMERALD-2：靶免或单免都不能预防肝癌术后复发" data-article-url="http://whyes.org/2026/esmo-asia-2026-emerald-2-adjuvant-durvalumab-bevacizumab" data-article-source="whyes 的博客" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="愆伏" id="source-38-愆伏">
+<h2>愆伏 <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="2013，原来她们也在用"><a class="article-link" href="https://www.tortorse.com/archives/they-were-using-pregnancy-reminder-too-2013/" target="_blank" rel="noopener noreferrer">2013，原来她们也在用</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="2013，原来她们也在用" data-article-url="https://www.tortorse.com/archives/they-were-using-pregnancy-reminder-too-2013/" data-article-source="愆伏" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="2013，原来她们也在用" data-article-url="https://www.tortorse.com/archives/they-were-using-pregnancy-reminder-too-2013/" data-article-source="愆伏" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="2013，原来她们也在用" data-article-url="https://www.tortorse.com/archives/they-were-using-pregnancy-reminder-too-2013/" data-article-source="愆伏" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="拾月的博客" id="source-39-拾月的博客">
+<h2>拾月的博客 <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="2026年11月拾遗"><a class="article-link" href="https://www.skyue.com/26120523.html" target="_blank" rel="noopener noreferrer">2026年11月拾遗</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="2026年11月拾遗" data-article-url="https://www.skyue.com/26120523.html" data-article-source="拾月的博客" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="2026年11月拾遗" data-article-url="https://www.skyue.com/26120523.html" data-article-source="拾月的博客" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="2026年11月拾遗" data-article-url="https://www.skyue.com/26120523.html" data-article-source="拾月的博客" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Lei Mao&#x27;s Log Book" id="source-40-Lei-Mao-s-Log-Book">
+<h2>Lei Mao&#x27;s Log Book <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="2026 midway shelter winter run 10k 竞赛"><a class="article-link" href="https://leimao.github.io/life/2026-Midway-Shelter-Winter-Run-10K/" target="_blank" rel="noopener noreferrer">2026 Midway Shelter Winter Run 10K 竞赛</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="2026 Midway Shelter Winter Run 10K 竞赛" data-article-url="https://leimao.github.io/life/2026-Midway-Shelter-Winter-Run-10K/" data-article-source="Lei Mao&#x27;s Log Book" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="2026 Midway Shelter Winter Run 10K 竞赛" data-article-url="https://leimao.github.io/life/2026-Midway-Shelter-Winter-Run-10K/" data-article-source="Lei Mao&#x27;s Log Book" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="2026 Midway Shelter Winter Run 10K 竞赛" data-article-url="https://leimao.github.io/life/2026-Midway-Shelter-Winter-Run-10K/" data-article-source="Lei Mao&#x27;s Log Book" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Wang Fenjin" id="source-41-Wang-Fenjin">
+<h2>Wang Fenjin <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="智能体之年：从 anthropic 一手资料看 ai agent 的演进与未来"><a class="article-link" href="https://www.wangfenjin.com/posts/anthropic-agent-year-2026/" target="_blank" rel="noopener noreferrer">智能体之年：从 Anthropic 一手资料看 AI agent 的演进与未来</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="智能体之年：从 Anthropic 一手资料看 AI agent 的演进与未来" data-article-url="https://www.wangfenjin.com/posts/anthropic-agent-year-2026/" data-article-source="Wang Fenjin" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="智能体之年：从 Anthropic 一手资料看 AI agent 的演进与未来" data-article-url="https://www.wangfenjin.com/posts/anthropic-agent-year-2026/" data-article-source="Wang Fenjin" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="智能体之年：从 Anthropic 一手资料看 AI agent 的演进与未来" data-article-url="https://www.wangfenjin.com/posts/anthropic-agent-year-2026/" data-article-source="Wang Fenjin" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="静风说" id="source-42-静风说">
+<h2>静风说 <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="游惠州植物园、西湖、合江楼、水东街等"><a class="article-link" href="https://www.jfsay.com/archives/6267.html" target="_blank" rel="noopener noreferrer">游惠州植物园、西湖、合江楼、水东街等</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="游惠州植物园、西湖、合江楼、水东街等" data-article-url="https://www.jfsay.com/archives/6267.html" data-article-source="静风说" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="游惠州植物园、西湖、合江楼、水东街等" data-article-url="https://www.jfsay.com/archives/6267.html" data-article-source="静风说" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="游惠州植物园、西湖、合江楼、水东街等" data-article-url="https://www.jfsay.com/archives/6267.html" data-article-source="静风说" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="碎言" id="source-43-碎言">
+<h2>碎言 <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="pi+strata+qwen4-35b-a3b-compact 到底能不能打？"><a class="article-link" href="https://www.suiyan.cc/blog/20261205215143" target="_blank" rel="noopener noreferrer">Pi+Strata+Qwen4-35B-A3B-Compact 到底能不能打？</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Pi+Strata+Qwen4-35B-A3B-Compact 到底能不能打？" data-article-url="https://www.suiyan.cc/blog/20261205215143" data-article-source="碎言" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Pi+Strata+Qwen4-35B-A3B-Compact 到底能不能打？" data-article-url="https://www.suiyan.cc/blog/20261205215143" data-article-source="碎言" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Pi+Strata+Qwen4-35B-A3B-Compact 到底能不能打？" data-article-url="https://www.suiyan.cc/blog/20261205215143" data-article-source="碎言" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="又耳笔记" id="source-44-又耳笔记">
+<h2>又耳笔记 <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="ssh协议不只是连接协议"><a class="article-link" href="https://youerning.top/post/ssh-not-just-protocol/" target="_blank" rel="noopener noreferrer">ssh协议不只是连接协议</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="ssh协议不只是连接协议" data-article-url="https://youerning.top/post/ssh-not-just-protocol/" data-article-source="又耳笔记" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="ssh协议不只是连接协议" data-article-url="https://youerning.top/post/ssh-not-just-protocol/" data-article-source="又耳笔记" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="ssh协议不只是连接协议" data-article-url="https://youerning.top/post/ssh-not-just-protocol/" data-article-source="又耳笔记" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="文武科技柜" id="source-45-文武科技柜">
+<h2>文武科技柜 <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="captae：开源视频下载器+素材库，能搜字幕、接 ai"><a class="article-link" href="https://www.wangdu.site/software/tools/2435.html" target="_blank" rel="noopener noreferrer">Captae：开源视频下载器+素材库，能搜字幕、接 AI</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="Captae：开源视频下载器+素材库，能搜字幕、接 AI" data-article-url="https://www.wangdu.site/software/tools/2435.html" data-article-source="文武科技柜" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="Captae：开源视频下载器+素材库，能搜字幕、接 AI" data-article-url="https://www.wangdu.site/software/tools/2435.html" data-article-source="文武科技柜" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="Captae：开源视频下载器+素材库，能搜字幕、接 AI" data-article-url="https://www.wangdu.site/software/tools/2435.html" data-article-source="文武科技柜" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Kaffa.im" id="source-46-Kaffa-im">
+<h2>Kaffa.im <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="《kaffaweb.八柱》规划"><a class="article-link" href="https://kaffa.im/kaffaweb-bazhu.html" target="_blank" rel="noopener noreferrer">《KaffaWeb.八柱》规划</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="《KaffaWeb.八柱》规划" data-article-url="https://kaffa.im/kaffaweb-bazhu.html" data-article-source="Kaffa.im" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="《KaffaWeb.八柱》规划" data-article-url="https://kaffa.im/kaffaweb-bazhu.html" data-article-source="Kaffa.im" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="《KaffaWeb.八柱》规划" data-article-url="https://kaffa.im/kaffaweb-bazhu.html" data-article-source="Kaffa.im" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="云心怀鹤" id="source-47-云心怀鹤">
+<h2>云心怀鹤 <span class="source-count">2</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="重逛青秀山：看菊展，看三角梅"><a class="article-link" href="https://bluehe.cn/archives/qxs-chrys-2026" target="_blank" rel="noopener noreferrer">重逛青秀山：看菊展，看三角梅</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="重逛青秀山：看菊展，看三角梅" data-article-url="https://bluehe.cn/archives/qxs-chrys-2026" data-article-source="云心怀鹤" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="重逛青秀山：看菊展，看三角梅" data-article-url="https://bluehe.cn/archives/qxs-chrys-2026" data-article-source="云心怀鹤" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="重逛青秀山：看菊展，看三角梅" data-article-url="https://bluehe.cn/archives/qxs-chrys-2026" data-article-source="云心怀鹤" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="全文/摘要输出：想听听订阅者的意见"><a class="article-link" href="https://bluehe.cn/archives/rss-opinion" target="_blank" rel="noopener noreferrer">全文/摘要输出：想听听订阅者的意见</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="全文/摘要输出：想听听订阅者的意见" data-article-url="https://bluehe.cn/archives/rss-opinion" data-article-source="云心怀鹤" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="全文/摘要输出：想听听订阅者的意见" data-article-url="https://bluehe.cn/archives/rss-opinion" data-article-source="云心怀鹤" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="全文/摘要输出：想听听订阅者的意见" data-article-url="https://bluehe.cn/archives/rss-opinion" data-article-source="云心怀鹤" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Razeen&#x27;s Blog" id="source-48-Razeen-s-Blog">
+<h2>Razeen&#x27;s Blog <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="100天生死线：chrome 紧急封杀 p-256 ca，密码学进入战时状态？"><a class="article-link" href="https://razeen.me/posts/chrome-p256-ca-distrust-100-days/" target="_blank" rel="noopener noreferrer">100天生死线：Chrome 紧急封杀 P-256 CA，密码学进入战时状态？</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="100天生死线：Chrome 紧急封杀 P-256 CA，密码学进入战时状态？" data-article-url="https://razeen.me/posts/chrome-p256-ca-distrust-100-days/" data-article-source="Razeen&#x27;s Blog" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="100天生死线：Chrome 紧急封杀 P-256 CA，密码学进入战时状态？" data-article-url="https://razeen.me/posts/chrome-p256-ca-distrust-100-days/" data-article-source="Razeen&#x27;s Blog" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="100天生死线：Chrome 紧急封杀 P-256 CA，密码学进入战时状态？" data-article-url="https://razeen.me/posts/chrome-p256-ca-distrust-100-days/" data-article-source="Razeen&#x27;s Blog" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="WSH" id="source-49-WSH">
+<h2>WSH <span class="source-count">2</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="还没到站吗"><a class="article-link" href="https://www.wsh233.cn/post/还没到站吗" target="_blank" rel="noopener noreferrer">还没到站吗</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="还没到站吗" data-article-url="https://www.wsh233.cn/post/还没到站吗" data-article-source="WSH" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="还没到站吗" data-article-url="https://www.wsh233.cn/post/还没到站吗" data-article-source="WSH" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="还没到站吗" data-article-url="https://www.wsh233.cn/post/还没到站吗" data-article-source="WSH" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+<li class="article-item" data-title="在秋天开始"><a class="article-link" href="https://www.wsh233.cn/post/在秋天开始" target="_blank" rel="noopener noreferrer">在秋天开始</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="在秋天开始" data-article-url="https://www.wsh233.cn/post/在秋天开始" data-article-source="WSH" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="在秋天开始" data-article-url="https://www.wsh233.cn/post/在秋天开始" data-article-source="WSH" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="在秋天开始" data-article-url="https://www.wsh233.cn/post/在秋天开始" data-article-source="WSH" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="Lex Blog" id="source-50-Lex-Blog">
+<h2>Lex Blog <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="信息保持、压缩与表示冗余"><a class="article-link" href="https://dreams.plus/blog/2026/0020-information-preservation-compression-and-representational-redundancy" target="_blank" rel="noopener noreferrer">信息保持、压缩与表示冗余</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="信息保持、压缩与表示冗余" data-article-url="https://dreams.plus/blog/2026/0020-information-preservation-compression-and-representational-redundancy" data-article-source="Lex Blog" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="信息保持、压缩与表示冗余" data-article-url="https://dreams.plus/blog/2026/0020-information-preservation-compression-and-representational-redundancy" data-article-source="Lex Blog" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="信息保持、压缩与表示冗余" data-article-url="https://dreams.plus/blog/2026/0020-information-preservation-compression-and-representational-redundancy" data-article-source="Lex Blog" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+<section class="source-section" data-source="映屿" id="source-51-映屿">
+<h2>映屿 <span class="source-count">1</span></h2>
+<ul class="article-list">
+<li class="article-item" data-title="柳林大道东#1"><a class="article-link" href="https://blog.verdant.ee/posts/tj-mhc-1/" target="_blank" rel="noopener noreferrer">柳林大道东#1</a><span class="item-ai-jump"><button type="button" class="item-ai-btn item-ai-chatgpt" data-ai="chatgpt" data-article-title="柳林大道东#1" data-article-url="https://blog.verdant.ee/posts/tj-mhc-1/" data-article-source="映屿" data-article-cve="false" aria-label="用 ChatGPT 分析此条">ChatGPT</button><button type="button" class="item-ai-btn item-ai-gemini" data-ai="gemini" data-article-title="柳林大道东#1" data-article-url="https://blog.verdant.ee/posts/tj-mhc-1/" data-article-source="映屿" data-article-cve="false" aria-label="用 Gemini 分析此条">Gemini</button><button type="button" class="item-ai-btn item-ai-deepseek" data-ai="deepseek" data-article-title="柳林大道东#1" data-article-url="https://blog.verdant.ee/posts/tj-mhc-1/" data-article-source="映屿" data-article-cve="false" aria-label="用 DeepSeek 分析此条">DeepSeek</button></span></li>
+</ul></section>
+</div>
+                    <div class="daily-filter-empty" id="dailyFilterEmpty">没有匹配的文章，请调整筛选条件</div>
+                    <div class="footer">
+                        <p>Generated by SECDaily - 2026 · 页面更新 2026-12-06 10:54:25</p>
+                        <div class="footer-links">
+                            <a href="https://github.com/shellsec/SECDaily" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+                            <span>|</span>
+                            <a href="../index.html">归档首页</a>
+                            <span>|</span>
+                            <a href="../index.html#connect">一键接入</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    
+    <div class="tag-cloud " id="tagCloud">
+        <div class="tag-cloud-header">🏷️ 关键词标签云</div>
+        <div class="tag-cloud-content">
+            
+                <span class="tag-cloud-item tag-size-6" title="出现 11 次">ai</span>
+            
+                <span class="tag-cloud-item tag-size-2" title="出现 4 次">2026</span>
+            
+                <span class="tag-cloud-item tag-size-2" title="出现 4 次">how</span>
+            
+                <span class="tag-cloud-item tag-size-2" title="出现 4 次">api</span>
+            
+                <span class="tag-cloud-item tag-size-2" title="出现 4 次">updated</span>
+            
+                <span class="tag-cloud-item tag-size-2" title="出现 4 次">256</span>
+            
+                <span class="tag-cloud-item tag-size-2" title="出现 4 次">anthropic</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 3 次">warns</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 3 次">root</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 3 次">minimax</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 3 次">安全圈</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 3 次">2027</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 3 次">breach</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 3 次">flaws</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 3 次">cryptography</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 3 次">un</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 3 次">chrome</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 3 次">ca</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 3 次">hackers</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 3 次">critical</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 2 次">15</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 2 次">forged</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 2 次">jwt</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 2 次">turned</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 2 次">admin</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 2 次">sql</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 2 次">console</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 2 次">shell</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 2 次">forumpentest</span>
+            
+                <span class="tag-cloud-item tag-size-1" title="出现 2 次">joomla</span>
+            
+        </div>
+    </div>
+    
+    
+    
+    
+    <!-- 回到顶部按钮 -->
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()" title="回到顶部" aria-label="回到顶部">↑</button>
+    
+    <script>
+        // 拖拽功能
+        let isDragging = false;
+        let currentX;
+        let currentY;
+        let initialX;
+        let initialY;
+        let xOffset = 0;
+        let yOffset = 0;
+        
+        const panel = document.getElementById('aiSummaryPanel');
+        const toggle = document.getElementById('aiSummaryToggle');
+        
+        if (panel) {
+            const header = panel.querySelector('.ai-summary-header');
+            
+            header.addEventListener('mousedown', dragStart);
+            document.addEventListener('mousemove', drag);
+            document.addEventListener('mouseup', dragEnd);
+        }
+        
+        function dragStart(e) {
+            if (e.target.classList.contains('ai-summary-close')) {
+                return;
+            }
+            initialX = e.clientX - xOffset;
+            initialY = e.clientY - yOffset;
+            
+            if (e.target === header || header.contains(e.target)) {
+                isDragging = true;
+            }
+        }
+        
+        function drag(e) {
+            if (isDragging) {
+                e.preventDefault();
+                currentX = e.clientX - initialX;
+                currentY = e.clientY - initialY;
+                
+                xOffset = currentX;
+                yOffset = currentY;
+                
+                setTranslate(currentX, currentY, panel);
+            }
+        }
+        
+        function dragEnd(e) {
+            initialX = currentX;
+            initialY = currentY;
+            isDragging = false;
+        }
+        
+        function setTranslate(xPos, yPos, el) {
+            el.style.transform = `translate3d(${xPos}px, ${yPos}px, 0)`;
+        }
+        
+        // 显示/隐藏功能
+        function toggleSummary() {
+            if (panel) {
+                if (panel.style.display === 'none' || panel.style.display === '') {
+                    panel.style.display = 'flex';
+                    if (toggle) toggle.textContent = '🤖';
+                } else {
+                    panel.style.display = 'none';
+                    if (toggle) toggle.textContent = '🤖';
+                }
+            }
+        }
+        
+        // 响应式处理：窗口大小改变时调整
+        function handleResize() {
+            if (window.innerWidth <= 768) {
+                // 移动端：默认隐藏，显示切换按钮
+                if (panel && panel.style.display !== 'none') {
+                    // 如果当前显示，可以选择隐藏或保持显示
+                    // 这里保持当前状态，不强制隐藏
+                }
+            } else {
+                // 桌面端：默认显示
+                if (panel && panel.style.display === 'none') {
+                    panel.style.display = 'flex';
+                }
+            }
+        }
+        
+        // 监听窗口大小改变
+        window.addEventListener('resize', handleResize);
+        
+        // 移动端初始状态：默认隐藏
+        if (window.innerWidth <= 768) {
+            if (panel) {
+                panel.style.display = 'none';
+            }
+        }
+        
+        // 回到顶部功能
+        const backToTopBtn = document.getElementById('backToTop');
+        const aiSummaryToggle = document.getElementById('aiSummaryToggle');
+        
+        // 检查是否有AI总结按钮，调整回到顶部按钮位置
+        if (aiSummaryToggle && backToTopBtn) {
+            backToTopBtn.classList.add('has-ai-toggle');
+        }
+        
+        // 调整标签云位置（如果有AI总结）
+        const tagCloud = document.getElementById('tagCloud');
+        if (tagCloud && panel) {
+            // 如果AI总结面板存在，标签云会自动通过CSS类调整位置
+            // 这里可以添加额外的JavaScript逻辑如果需要
+        }
+        
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        (function initNavSearch() {
+            const form = document.getElementById('navSearchForm');
+            const input = document.getElementById('navSearchInput');
+            if (!form || !input) return;
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const query = input.value.trim();
+                if (!query) {
+                    window.location.href = '../index.html';
+                    return;
+                }
+                window.location.href = '../index.html?mode=title&q=' + encodeURIComponent(query);
+            });
+        })();
+
+        (function initItemAiJump() {
+            const buildPrompt = (meta) => {
+                const lines = [
+                    '你是资深网络安全分析助手。以下是一条来自 SECDaily 安全资讯聚合的单条资讯（含标题与原文链接）。',
+                    '请优先结合原文链接内容分析；若无法访问原文，请基于标题合理推断，并明确标注「仅凭标题推断」的部分。',
+                    '',
+                    '【资讯元数据】',
+                    meta.source ? `- 来源：${meta.source}` : null,
+                    meta.date ? `- 日期：${meta.date}` : null,
+                    meta.hasCve ? '- 标题含 CVE 标记：是（请重点核查漏洞编号、影响版本与修复状态）' : null,
+                    `- 标题：${meta.title}`,
+                    meta.url ? `- 原文链接：${meta.url}` : '- 原文链接：（无外链，仅按标题分析）',
+                    '',
+                    '【请完成以下分析】',
+                    '1. 事件定性：漏洞/CVE、网络攻击、数据泄露、供应链、钓鱼社工、合规监管、威胁情报或其他？',
+                    '2. 核心事实：发生了什么、涉及谁/哪家厂商/哪类产品、时间线（若可推断）',
+                    '3. 威胁与技术：攻击手法、利用条件、是否 0day/在野利用、相关 CVE 编号与严重级别（CVSS 逻辑）',
+                    '4. 影响评估：风险等级（高/中/低）及理由；受影响行业、资产类型、典型受害面',
+                    '5. 防守与响应：检测思路（日志/IOC/行为）、缓解与加固、补丁/配置、是否建议启动应急响应',
+                    '6. 关联延伸：与近期热点（APT、勒索、AI 安全、供应链等）是否相关；建议持续跟踪的关键词',
+                    '7. 阅读建议：是否值得点开原文深读；预计阅读价值（高/中/低）',
+                    '',
+                    '【输出要求】',
+                    '- 使用 Markdown，先给 TL;DR（3 条以内要点），再分节展开',
+                    '- 结论具体、可执行，避免空泛套话；不确定处请写明假设',
+                ];
+                return lines.filter((line) => line !== null).join('\n');
+            };
+
+            const copyTextSync = (text) => {
+                if (!text) return false;
+                try {
+                    const ta = document.createElement('textarea');
+                    ta.value = text;
+                    ta.setAttribute('readonly', '');
+                    ta.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0';
+                    document.body.appendChild(ta);
+                    ta.focus();
+                    ta.select();
+                    ta.setSelectionRange(0, text.length);
+                    const ok = document.execCommand('copy');
+                    document.body.removeChild(ta);
+                    return ok;
+                } catch (e) {
+                    return false;
+                }
+            };
+
+            const copyText = async (text) => {
+                if (copyTextSync(text)) return true;
+                if (navigator.clipboard && window.isSecureContext) {
+                    try {
+                        await navigator.clipboard.writeText(text);
+                        return true;
+                    } catch (e) {
+                        return false;
+                    }
+                }
+                return false;
+            };
+
+            document.addEventListener('click', async (e) => {
+                const btn = e.target.closest('.item-ai-btn');
+                if (!btn) return;
+                e.preventDefault();
+                e.stopPropagation();
+
+                const title = btn.dataset.articleTitle || '';
+                const url = (btn.dataset.articleUrl || '').replace(/&amp;/g, '&');
+                if (!title) return;
+
+                const headerDate = (document.querySelector('.article-head .date')?.textContent || '').match(/\d{4}-\d{2}-\d{2}/);
+                const meta = {
+                    title,
+                    url,
+                    source: btn.dataset.articleSource || '',
+                    date: btn.dataset.articleDate || (headerDate ? headerDate[0] : ''),
+                    hasCve: btn.dataset.articleCve === 'true',
+                };
+                const prompt = buildPrompt(meta);
+                let copied = copyTextSync(prompt);
+                if (!copied) {
+                    copied = await copyText(prompt);
+                }
+                const kind = btn.dataset.ai;
+                const shortHint = [
+                    '请按我剪贴板中的 SECDaily 单条安全资讯分析提示词执行：',
+                    '事件定性、威胁技术、CVE/影响、防守响应、关联延伸、阅读建议；Markdown 输出，先 TL;DR。',
+                ].join('');
+                let openUrl = 'https://gemini.google.com/app';
+                if (kind === 'deepseek') {
+                    openUrl = 'https://chat.deepseek.com/';
+                } else if (kind === 'chatgpt') {
+                    openUrl = prompt.length <= 2400
+                        ? 'https://chatgpt.com/?q=' + encodeURIComponent(prompt)
+                        : 'https://chatgpt.com/?q=' + encodeURIComponent(shortHint);
+                }
+
+                const oldLabel = btn.textContent;
+                btn.textContent = copied ? '已复制' : '复制失败';
+                btn.disabled = true;
+                setTimeout(() => {
+                    btn.textContent = oldLabel;
+                    btn.disabled = false;
+                }, copied ? 2000 : 2800);
+
+                if (copied) {
+                    window.open(openUrl, '_blank', 'noopener,noreferrer');
+                } else {
+                    window.prompt('复制未成功，请手动全选复制以下分析提示词：', prompt);
+                }
+            });
+        })();
+        
+        (function initDailyFilter() {
+            const mainBody = document.getElementById('mainBody');
+            const filterInput = document.getElementById('articleFilter');
+            const sourceFilter = document.getElementById('sourceFilter');
+            const cveOnlyBtn = document.getElementById('cveOnlyBtn');
+            const clearFilterBtn = document.getElementById('clearFilterBtn');
+            const filterMeta = document.getElementById('filterMeta');
+            const filterEmpty = document.getElementById('dailyFilterEmpty');
+            const feed = document.getElementById('dailyFeed');
+            if (!feed || !filterInput) return;
+
+            const sections = [...feed.querySelectorAll('.source-section')];
+            let cveOnly = false;
+
+            sections.forEach((section) => {
+                const sourceName = section.dataset.source || '';
+                if (sourceFilter && sourceName) {
+                    const option = document.createElement('option');
+                    option.value = sourceName;
+                    option.textContent = sourceName.length > 28 ? sourceName.slice(0, 28) + '…' : sourceName;
+                    option.title = sourceName;
+                    sourceFilter.appendChild(option);
+                }
+            });
+
+            const applyFilter = () => {
+                const query = filterInput.value.trim().toLowerCase();
+                const selectedSource = sourceFilter ? sourceFilter.value : '';
+                let visibleArticles = 0;
+                let visibleSections = 0;
+
+                sections.forEach((section) => {
+                    const sourceName = section.dataset.source || '';
+                    const items = [...section.querySelectorAll('.article-item')];
+                    let sectionVisible = 0;
+
+                    items.forEach((item) => {
+                        const title = item.dataset.title || item.textContent.toLowerCase();
+                        const matchQuery = !query || title.includes(query);
+                        const matchSource = !selectedSource || sourceName === selectedSource;
+                        const matchCve = !cveOnly || item.classList.contains('is-cve');
+                        const show = matchQuery && matchSource && matchCve;
+                        item.classList.toggle('is-hidden', !show);
+                        if (show) sectionVisible++;
+                    });
+
+                    const showSection = sectionVisible > 0;
+                    section.classList.toggle('is-hidden', !showSection);
+                    if (showSection) {
+                        visibleSections++;
+                        visibleArticles += sectionVisible;
+                    }
+                });
+
+                if (filterMeta) {
+                    filterMeta.textContent = query || selectedSource || cveOnly
+                        ? `显示 ${visibleArticles} 篇文章 · ${visibleSections} 个来源`
+                        : `共 ${sections.length} 个来源`;
+                }
+                if (filterEmpty) {
+                    filterEmpty.style.display = visibleArticles === 0 ? 'block' : 'none';
+                }
+            };
+
+            filterInput.addEventListener('input', applyFilter);
+            if (sourceFilter) sourceFilter.addEventListener('change', applyFilter);
+            if (cveOnlyBtn) {
+                cveOnlyBtn.addEventListener('click', () => {
+                    cveOnly = !cveOnly;
+                    cveOnlyBtn.classList.toggle('is-active', cveOnly);
+                    applyFilter();
+                });
+            }
+            if (clearFilterBtn) {
+                clearFilterBtn.addEventListener('click', () => {
+                    filterInput.value = '';
+                    if (sourceFilter) sourceFilter.value = '';
+                    cveOnly = false;
+                    if (cveOnlyBtn) cveOnlyBtn.classList.remove('is-active');
+                    applyFilter();
+                });
+            }
+
+            document.querySelectorAll('.tag-cloud-item').forEach((tag) => {
+                tag.addEventListener('click', () => {
+                    filterInput.value = tag.textContent.trim();
+                    applyFilter();
+                    document.getElementById('dailyToolbar')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                });
+            });
+
+            applyFilter();
+        })();
+
+        (function initReadingEnhancements() {
+            const mainBody = document.getElementById('mainBody');
+            const tocPanel = document.getElementById('tocPanel');
+            const tocList = document.getElementById('tocList');
+            const articleLayout = document.getElementById('articleLayout');
+            const progressBar = document.getElementById('readProgress');
+            if (!mainBody) return;
+            
+            const headings = mainBody.querySelectorAll('h2');
+            if (headings.length && tocList && tocPanel) {
+                tocPanel.hidden = false;
+                articleLayout.classList.add('has-toc');
+                headings.forEach((heading, index) => {
+                    const text = heading.textContent.trim();
+                    if (!text) return;
+                    let id = heading.id;
+                    if (!id) {
+                        id = 'section-' + index + '-' + text.replace(/\s+/g, '-').replace(/[^\w\u4e00-\u9fff-]/g, '').slice(0, 40);
+                        heading.id = id;
+                    }
+                    const li = document.createElement('li');
+                    const a = document.createElement('a');
+                    a.href = '#' + id;
+                    a.textContent = text.length > 28 ? text.slice(0, 28) + '…' : text;
+                    a.title = text;
+                    a.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        document.getElementById(id).scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    });
+                    li.appendChild(a);
+                    tocList.appendChild(li);
+                });
+                
+                const tocLinks = tocList.querySelectorAll('a');
+                const onScroll = () => {
+                    let active = 0;
+                    headings.forEach((h, i) => {
+                        if (h.getBoundingClientRect().top <= 120) active = i;
+                    });
+                    tocLinks.forEach((link, i) => link.classList.toggle('is-active', i === active));
+                };
+                window.addEventListener('scroll', onScroll, { passive: true });
+                onScroll();
+            }
+            
+            if (progressBar) {
+                window.addEventListener('scroll', () => {
+                    const rect = mainBody.getBoundingClientRect();
+                    const total = mainBody.scrollHeight - window.innerHeight;
+                    const scrolled = Math.min(Math.max(-rect.top, 0), total);
+                    const pct = total > 0 ? (scrolled / total) * 100 : 0;
+                    progressBar.style.width = pct + '%';
+                }, { passive: true });
+            }
+        })();
+    </script>
+</body>
+</html>
