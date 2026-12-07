@@ -1,7 +1,644 @@
 {
-  "updated_at": "2026-12-06 10:54:25",
-  "total": 69159,
+  "updated_at": "2026-12-07 12:02:59",
+  "total": 69250,
   "articles": [
+    {
+      "title": "黄仁勋：我从不搞末位淘汰",
+      "url": "https://blog.est.im/2026/stdin-24",
+      "source": "est の 输入 输出和出入",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "风骚律师s03e04",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-06-better-call-saul-s03e04.html",
+      "source": "SEISAMUSE",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "重温了《教父》系列",
+      "url": "http://afoo.me/posts/2026-12-07-revisit-GodFather-series.html",
+      "source": "王福强的个人博客：一个架构士的思考与沉淀",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "让 Hermes Agent 吃自己的狗粮：记一次 AI Agent 修 Bug 的实践",
+      "url": "https://liudon.com/posts/hermes-agent-fix-own-bug/",
+      "source": "序 on 流动",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "第181篇：揭秘美国NSA的全球IP资产测绘系统\"TreasureMap藏宝图\"（网络战绘制全球互联网实时地图）-上篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzMjI1NjI3Ng==&mid=2247488727&idx=1&sn=1a191937a83119a71a9c104441b591eb",
+      "source": "希潭实验室",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "第181篇：揭秘美国NSA的全球IP资产测绘系统",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzMjI1NjI3Ng==&mid=2247488732&idx=1&sn=67f51ba1ca3065e76e53448c289393ea",
+      "source": "希潭实验室",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "秋天",
+      "url": "https://www.skyue.com/26120623.html",
+      "source": "拾月的博客",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "知识产权诉讼泛滥的趋势还在",
+      "url": "https://jiangcl.com/5197",
+      "source": "蒙需",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "用AI生成的代码，自己不测试一下吗？",
+      "url": "https://www.suiyan.cc/blog/20261206202449",
+      "source": "碎言",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "爆款标题的 5 种套路和 1 个公式：我让 AI 从 4000 篇文章总结了一个 skill",
+      "url": "https://blog.diqigan.cn/posts/coding/ai/catchy-title-skill-from-4000-posts.html",
+      "source": "刘拾柒的个人博客",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "比特币加密体系为何依然安全",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190259&idx=1&sn=bee02dc8c0a6b4d5881ee855b15111a0",
+      "source": "黑鸟",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "指标异动归因分析",
+      "url": "https://leovan.me/cn/2026/12/metric-anomaly-root-cause-analysis-part-2-basic-method/",
+      "source": "中文博客 on 范叶亮 | Leo Van",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "当好产品开始懂得「分寸感」：2026 年度极客最爱好物",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118292&idx=1&sn=8fce8b3e5c7e3007468855850742ad48",
+      "source": "极客公园",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "当一个人决定在Cozy游戏中“上班”",
+      "url": "https://www.yystv.cn/p/14715",
+      "source": "游研社",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "广告拦截专家 Adguard for Mac v2.20.4 TNT正式学习版",
+      "url": "https://masuit.net/1613",
+      "source": "懒得勤快的博客_互联网分享精神",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "年末个人理财 checklist",
+      "url": "https://blog.douchi.space/personal-finance-year-end-checklist/?utm_source=rss",
+      "source": "椒盐豆豉",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "多模态注入跨通道攻击面分析",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497359&idx=1&sn=bbe7f63ecc5d5181efe588524fe054ed",
+      "source": "安全分析与研究",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "哈利波特女版马尔福爆火后，讲故事才是本事",
+      "url": "https://lukefan.com/2026/12/06/harry-potter-female-malfoy-ai-storytelling/",
+      "source": "老范讲故事｜AI、大模型与商业世界的故事",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "向云端｜西南自驾16 - 曲靖",
+      "url": "https://blog.ops-coffee.com/r/2026-southwest-road-trip-16-qujing.html",
+      "source": "运维咖啡吧",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "动视为《光环》单独成立全新工作室",
+      "url": "https://www.yystv.cn/p/14713",
+      "source": "游研社",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "免费开源的 Windows 文件搜索、快速启动器——Win顺(WinShun) 0.70.1",
+      "url": "https://masuit.net/56",
+      "source": "懒得勤快的博客_互联网分享精神",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "傻人傻福",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-07-God-Blesses-Fools.html",
+      "source": "SEISAMUSE",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "俺寻思发个邮件也没那么难啊",
+      "url": "https://www.paddysun.top/archives/5719",
+      "source": "Under the Sun with Paddy",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "优化底层战斗系统，《王者荣耀世界》的新解法",
+      "url": "https://www.yystv.cn/p/14712",
+      "source": "游研社",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "专访复旦彭鑫：别被AI编程榜单带偏，复杂系统里“人是司令员”",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4NDU4OTM4OQ==&mid=2247518179&idx=1&sn=f762e81a0e1d084f372daa9556beb6c8",
+      "source": "CodeWisdom",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "不按常理出牌，这家工作室凭什么能拿下多个爆款？",
+      "url": "https://www.yystv.cn/p/14714",
+      "source": "游研社",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "【资源】一些情报相关网站汇总",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158154&idx=2&sn=08a6a6148595020ded8d8285a3effb32",
+      "source": "丁爸 情报分析师的工具箱",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "【蓝灯怎么样】蓝灯还能用吗？蓝灯中国测评",
+      "url": "https://qiangwaikan.com/lantern/",
+      "source": "墙外看",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "【永恒的舞动】那晚路灯下，林浩终于说出了口｜有声分镜剧",
+      "url": "https://nicrosoft.net/blog/2346/",
+      "source": "农码生涯，无酒无花 – The coding life, no wine, no shine.",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "【开源报告】越南情报机构深度调研报告",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158154&idx=1&sn=4e97d2f40283465138fb9ac85317386f",
+      "source": "丁爸 情报分析师的工具箱",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "【安全圈】谷歌反重力新增支持港澳，港区订阅可直接用",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080235&idx=3&sn=3cadaefc2f5e7a33e198408b04d97ad2",
+      "source": "安全圈",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "【安全圈】Chrome明年3月起不再信任P-256证书，海量网站需换证",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080235&idx=1&sn=56140e0ac72b77ffd6a19547ae4dca1c",
+      "source": "安全圈",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "【安全圈】6亿条AI假数据守株待兔，漏洞网站专钓黑产",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080235&idx=2&sn=1f36ab5f877c5bdadd08a3312ddfeac1",
+      "source": "安全圈",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "【Surfshark怎么样】Surfshark中国详细使用测评",
+      "url": "https://qiangwaikan.com/surfshark-review/",
+      "source": "墙外看",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "【PureVPN怎么样】PureVPN中国详细使用测评",
+      "url": "https://qiangwaikan.com/pure-review/",
+      "source": "墙外看",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "【PrivateVPN怎么样】PrivateVPN中国详细使用测评",
+      "url": "https://qiangwaikan.com/private-review/",
+      "source": "墙外看",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "【NordVPN怎么样】NordVPN中国详细使用测评",
+      "url": "https://qiangwaikan.com/nord-review/",
+      "source": "墙外看",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "《逆性莫比乌斯》参加RPG Maker Festival 2027啦~",
+      "url": "https://naiwenel.com/posts/rpg_maker_festival_2027",
+      "source": "小涵Naiwenelの个人网站",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "《超时空辉夜姬》的圣地巡礼夜晚版",
+      "url": "https://www.wikimoe.com/post/t-tpm7lyvp",
+      "source": "维基萌",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "《博德之门》设计总监：做游戏做到精疲力尽，我甚至开始讨厌同行",
+      "url": "https://www.yystv.cn/p/14711",
+      "source": "游研社",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "wBlock v4.0.0",
+      "url": "https://kitploit.com/en/posts/wblock-f3815124a183cd1b",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "wBlock v4.0.0",
+      "url": "https://kitploit.com/en/posts/wblock-f3815124a183cd1b",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "smolvm v1.39.5",
+      "url": "https://kitploit.com/en/posts/smolvm-a896093f6798c5ad",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "smolvm v1.39.5",
+      "url": "https://kitploit.com/en/posts/smolvm-a896093f6798c5ad",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "sentinai-guardian",
+      "url": "https://kitploit.com/en/tools/gitlab/malwar77/sentinai-guardian",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "sentinai-guardian",
+      "url": "https://kitploit.com/en/tools/gitlab/malwar77/sentinai-guardian",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "libmirisdr-6: An Open-Source libusb Driver for All SDRplay RSPs Without the Proprietary API Service",
+      "url": "https://www.rtl-sdr.com/libmirisdr-6-an-open-source-libusb-driver-for-all-sdrplay-rsps-without-the-proprietary-api-service/",
+      "source": "rtl-sdr.com",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "lamda v10.15",
+      "url": "https://kitploit.com/en/posts/lamda-1fa7979754b724b8",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "lamda v10.15",
+      "url": "https://kitploit.com/en/posts/lamda-1fa7979754b724b8",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "bla bla-agents-3.8.1",
+      "url": "https://kitploit.com/en/posts/bla-f02ca403a98dd1a0",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "bla bla-agents-3.8.1",
+      "url": "https://kitploit.com/en/posts/bla-f02ca403a98dd1a0",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "airframes-mcp: Query Airframes.io ACARS, VDL2 and HFDL Data with Claude, ChatGPT or Grok in Plain English",
+      "url": "https://www.rtl-sdr.com/airframes-mcp-query-airframes-io-acars-vdl2-and-hfdl-data-with-claude-chatgpt-or-grok-in-plain-english/",
+      "source": "rtl-sdr.com",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "[安全周报] NFS 9.8 仍需手动缓解 | WP 插件 205 条披露 | 自托管 CMS 双 9.8 | 蜜罐上线 35 h即被扫（2026年12月6日）",
+      "url": "https://www.paddysun.top/archives/5726",
+      "source": "Under the Sun with Paddy",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Zero-Breach-Toolkit v3.0.4",
+      "url": "https://kitploit.com/en/posts/zero-breach-toolkit-23e0c89e363c8151",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Zero-Breach-Toolkit v3.0.4",
+      "url": "https://kitploit.com/en/posts/zero-breach-toolkit-23e0c89e363c8151",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+      "url": "https://isc.sans.edu/diary/rss/33578",
+      "source": "SANS Internet Storm Center, InfoCON: green",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Weekly Issue-《出远门》",
+      "url": "https://zdyxry.github.io/2026/12/06/Weekly-Issue-Far-from-Home/",
+      "source": "Yiran's Blog",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Vol.129 唱反调：从AI十条建议到任务验收、成本核算与收益分配，把判断权交回工程师和团队",
+      "url": "https://liduos.com/weekly/the-weekly-gradient-129",
+      "source": "莫尔索随笔",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Update Sun Dec  6 16:27:32 UTC 2026",
+      "url": "https://github.com/trickest/cve/commit/5298f17a213d1717a6956ef76a5c74e27942f036",
+      "source": "Recent Commits to cve:main",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Shizue+Strata+Qwen4-35B-A3B-Compact本地模型在浏览器里也终于可以硬气一把了",
+      "url": "https://www.suiyan.cc/blog/20261206084953",
+      "source": "碎言",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Security Affairs newsletter Round 607 by Pierluigi Paganini – INTERNATIONAL EDITION",
+      "url": "https://securityaffairs.com/204767/security/security-affairs-newsletter-round-607-by-pierluigi-paganini-international-edition.html",
+      "source": "Security Affairs",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 125",
+      "url": "https://securityaffairs.com/204778/breaking-news/security-affairs-malware-newsletter-round-125.html",
+      "source": "Security Affairs",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 11",
+      "url": "https://securityaffairs.com/204803/ai/security-affairs-ai-cybersecurity-newsletter-round-11.html",
+      "source": "Security Affairs",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "RTX 3060 6GB 笔记本实测 Qwen4-35B-A3B：两轮显存调优、真实小坑与 64K 估算",
+      "url": "https://nicksxs.me/2026/12/06/RTX3060-6GB%E6%98%BE%E5%AD%98%E5%AE%9E%E6%B5%8B-Qwen4-35B-A3B/",
+      "source": "Nicksxs's Blog",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "source": "Over Security",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Plaud Note Pro 上手体验（配合 Voicenotes 使用的工作流）",
+      "url": "https://anotherdayu.com/plaud-note-pro/",
+      "source": "Another Dayu",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Not Today, So Today",
+      "url": "https://geekplux.com/posts/not-today-so-today/",
+      "source": "GeekPlux",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "NSFOCUS旧友记--没有红阳这顿饭，这个家得散",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490130&idx=1&sn=0ae8f2cf91b6998a6ff4d58147e12e02",
+      "source": "青衣十三楼飞花堂",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "source": "Over Security",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "Over Security",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "KittyLoader",
+      "url": "https://kitploit.com/en/tools/github/plumotter/kittyloader",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "KittyLoader",
+      "url": "https://kitploit.com/en/tools/github/plumotter/kittyloader",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Inception lists KFC and Taco Bell, flagged a day earlier",
+      "url": "https://ransomnews.com/inception-kfc-taco-bell-astrazeneca-abbvie-2026/",
+      "source": "Over Security",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "IF 2027 次日高光：未来就在新产品里",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118312&idx=1&sn=a777b199ee2d567cf38f7f516c023f3e",
+      "source": "极客公园",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Greece takes tax portal offline after cyberattack on government systems",
+      "url": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
+      "source": "Security Affairs",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "Over Security",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Die Kursbuchdruckerei vermeldet: Der Fahrplan zum 40C3 steht!",
+      "url": "https://events.ccc.de/2026/12/06/die-kursbuchdruckerei-vermeldet-der-fahrplan-zum-40c3-steht/",
+      "source": "CCC Event Blog",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Cyberattacco Grecia: indagine sui sistemi informativi del governo, myAADE offline e il precedente VAPOR PANDA",
+      "url": "https://www.ictsecuritymagazine.com/notizie/cyberattacco-grecia-myaade-vapor-panda/",
+      "source": "ICT Security Magazine",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "CubeSandbox — Updated!",
+      "url": "https://kitploit.com/en/posts/cubesandbox-1e37da668be3b3c1",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "CubeSandbox — Updated!",
+      "url": "https://kitploit.com/en/posts/cubesandbox-1e37da668be3b3c1",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Cloud Sovereignty: la sovranità digitale si misura nel controllo, non nella geografia dei dati",
+      "url": "https://www.ictsecuritymagazine.com/articoli/cloud-sovereignty/",
+      "source": "ICT Security Magazine",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "CiArpeConnect 2.2: A Windows Decoder Suite for the SDRplay RSPdx Adds VHF/UHF Decoders and Experimental RTL-SDR Support",
+      "url": "https://www.rtl-sdr.com/ciarpeconnect-2-2-a-windows-decoder-suite-for-the-sdrplay-rspdx-adds-vhf-uhf-decoders-and-experimental-rtl-sdr-support/",
+      "source": "rtl-sdr.com",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "CPU-Z 3.2.1 CPU检测软件官方简体中文绿色版",
+      "url": "https://masuit.net/1529",
+      "source": "懒得勤快的博客_互联网分享精神",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Browser 虚拟定位",
+      "url": "https://localfreedom.pages.dev/p/browser-%E8%99%9A%E6%8B%9F%E5%AE%9A%E4%BD%8D/",
+      "source": "局域自由博客",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Beacon",
+      "url": "https://kitploit.com/en/tools/gitlab/roxanne_ardary/beacon",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Beacon",
+      "url": "https://kitploit.com/en/tools/gitlab/roxanne_ardary/beacon",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "Over Security",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "Airwaves: An Open-Source RTL-SDR Receiver with Full Screen Reader Support for Blind and Low Vision Users",
+      "url": "https://www.rtl-sdr.com/airwaves-an-open-source-rtl-sdr-receiver-with-full-screen-reader-support-for-blind-and-low-vision-users/",
+      "source": "rtl-sdr.com",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "AI网络攻防的拐点已经到来",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NDQ5NjM5NQ==&mid=2651626512&idx=1&sn=733ebbd5d1b8cf3d44420c099ac53f6b",
+      "source": "赵武的自留地",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "AI渗透：新手怎么用AI做渗透？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3Njk2OTIzOQ==&mid=2247488329&idx=1&sn=f8dcd57d2a9d3843d12af81afa2d5de0",
+      "source": "我的安全视界观",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
+    {
+      "title": "AI 网络防火墙：为什么传统安全必须进化",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487049&idx=1&sn=259d0620077b750a026f25a8791cbaf3",
+      "source": "安全行者老霍",
+      "date": "2026-12-07",
+      "page": "2026/2026-12-07.html"
+    },
     {
       "title": "风骚律师s03e03",
       "url": "https://www.seis-jun.xyz/blog/2026-12-05-better-call-saul-s03e03.html",
