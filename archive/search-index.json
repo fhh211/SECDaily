@@ -1,7 +1,1295 @@
 {
-  "updated_at": "2026-12-07 12:02:59",
-  "total": 69250,
+  "updated_at": "2026-12-08 13:42:09",
+  "total": 69434,
   "articles": [
+    {
+      "title": "黑客攻击冲击全球冷链防线：拆解制冷系统攻击链与OT防护重点",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145450&idx=1&sn=bbfb158237d2da8df759c3fe7c3d16bb",
+      "source": "威努特安全网络",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "青藤无相AI入选《2026年上海市网络安全产业创新攻关成果目录》",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNDE4Mzc1NA==&mid=2650852249&idx=1&sn=6559798049562807ec485a4be7488632",
+      "source": "青藤云安全",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "隆兴北伐对比开禧北伐",
+      "url": "https://dyrnq.com/%e9%9a%86%e5%85%b4%e5%8c%97%e4%bc%90%e5%af%b9%e6%af%94%e5%bc%80%e7%a6%a7%e5%8c%97%e4%bc%90/",
+      "source": "博客",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "问AI的问题备份 20261207",
+      "url": "https://z.arlmy.me/posts/ZArlmyMe/QuestionsWithGemini_20261206/",
+      "source": "左素生",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "针对闲置GPU的挖矿分析",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyOTY1NDE5Mg==&mid=2247485803&idx=1&sn=df8ec6809a46c54189b26f662cff4a9c",
+      "source": "huasec",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "都埋了",
+      "url": "https://w.toomore.us/posts/youth/already-buried/",
+      "source": "WangDeer",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "诚邀渠道合作伙伴共启新征程",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539214&idx=2&sn=9466b0b947a66789d3564aec9621fddc",
+      "source": "火绒安全",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "评论 | 智能穿戴要守牢消费安全底线",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269032&idx=5&sn=7644946c9670d01da379aac0284e059b",
+      "source": "中国信息安全",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "观点 | 守正创新 引导AI“善改”",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269032&idx=4&sn=ca7c4b41deed6924692f8ee0e58c1f2b",
+      "source": "中国信息安全",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "自媒体「百日连更挑战」落败",
+      "url": "https://ourai.ws/posts/concluding-regaining-the-feel-for-getting-things-done-phase/",
+      "source": "欧雷流",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "美梦",
+      "url": "https://zhongxiaojie.cn/post/2587/",
+      "source": "obaby 𝐢‍𝐧⃝ void",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "网络犯罪分子使用的 ARTEX，可能被其攻击目标反噬",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487089&idx=1&sn=8c473ccea211082c01dce5fe7d32415f",
+      "source": "安全行者老霍",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "电池巨头因网络攻击全球停产，南京九座工厂亦受影响",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247516995&idx=1&sn=9849d6bd592c5c5e618c6449a68bc2d9",
+      "source": "安全内参",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "生化危机",
+      "url": "https://leimao.github.io/essay/%E7%94%9F%E5%8C%96%E5%8D%B1%E6%9C%BA-Resident-Evil-2026/",
+      "source": "Lei Mao's Log Book",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "父权解构之后，生物爹该何去何从",
+      "url": "https://blog.est.im/2026/stderr-35",
+      "source": "est の 输入 输出和出入",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "游客们观测到了小球飞鱼在水面上游玩的讯息。",
+      "url": "/weekly/2026/major-snow/",
+      "source": "小球飞鱼",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "没有模型的\"MIT AI API\"：1.5k Star 仓库瞄准编码代理的 shell",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521685&idx=1&sn=d34e0c09abdea55882051c667f0e32a2",
+      "source": "奇安信威胁情报中心",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "比特币暴跌背后是新千年虫生意吗",
+      "url": "https://lukefan.com/2026/12/07/bitcoin-crash-ai-post-quantum-upgrade-business/",
+      "source": "老范讲故事｜AI、大模型与商业世界的故事",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "极端网络事件即将到来，国际金融巨头正在强化网灾应对能力",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247516995&idx=2&sn=ec6d27ebdf6eea8a2771478d7a53e974",
+      "source": "安全内参",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "有乐趣才有生命力",
+      "url": "https://ioerr.github.io/posts/you-lequ-cai-you-shengmingli/",
+      "source": "读写错误",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "明年 3 月起人民币利率换算有变化",
+      "url": "https://jiangcl.com/5201",
+      "source": "蒙需",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "披露期缩到 30 天，你的漏洞 SLA 还转得动吗",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143495&idx=1&sn=c216e72905e250c25a85102604f80119",
+      "source": "安全牛",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "手机与 Windows Mac 电脑互传文件免装App：nekodrop 和 anDrop 上手",
+      "url": "https://blog.zhheo.com/p/4nof3lib.html",
+      "source": "张洪Heo",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "愚者之夜",
+      "url": "https://xeonzilla.top/fool-night/",
+      "source": "x7aNote",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "当 AI 撬动密码学的地基：一场变局、一轮暴涨与一次集体澄清",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUyMDQ4OTkyMg==&mid=2247556664&idx=1&sn=bb811e4786b1461942e64e545b60d242",
+      "source": "安全419",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "张俊的中兴四将和岳庙四奸",
+      "url": "https://dyrnq.com/%e5%bc%a0%e4%bf%8a%e7%9a%84%e4%b8%ad%e5%85%b4%e5%9b%9b%e5%b0%86%e5%92%8c%e5%b2%b3%e5%ba%99%e5%9b%9b%e5%a5%b8/",
+      "source": "博客",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "密码学“最后防线”被攻破？厘清近日AI密码地震",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzMDE5MDI5Mg==&mid=2247512292&idx=1&sn=8af1f007c825605d9a68fdcae97f1c38",
+      "source": "数说安全",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "威胁情报｜DocSend 文档钓鱼，窃取钱包助记词与密码",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4ODQ3NTM2OA==&mid=2247506678&idx=1&sn=244b5506d5134ccb61d6288efa03427e",
+      "source": "慢雾科技",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "天气渐冷，记得添衣。",
+      "url": "https://www.suiyan.cc/blog/20261207184158",
+      "source": "碎言",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "大雪 | 奔赴冬日浪漫 守护网络平安",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539214&idx=1&sn=eff92f87d3b1fc234f7641eb6ec6ebf6",
+      "source": "火绒安全",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "基于全同态加密的计算高效非线性加密动态控制",
+      "url": "https://paper.seebug.org/3543",
+      "source": "Paper - 知道创宇404实验室",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "后量子密码（PQC）时代加速来临！ 密码迁移：立足当下、未雨绸缪、分级有序推进",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5OTQ0NzY3Ng==&mid=2247505789&idx=1&sn=989674c9f88b43f3dbf329d2372f8ca1",
+      "source": "信息安全国家工程研究中心",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "古法秘传",
+      "url": "https://www.seis-jun.xyz/blog/2026-12-08-Secret-Ancient-Fomula.html",
+      "source": "SEISAMUSE",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "原来 SwiftUI 曾经真有开源的念头 - 肘子的 Swift 周报 #165",
+      "url": "https://fatbobman.com/zh/weekly/issue-165/",
+      "source": "肘子的 Swift 记事本 ｜ Fatbobman's Blog",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "博客加速实践：补齐国内回源的最后一公里",
+      "url": "https://liudon.com/posts/hugo-blog-domestic-origin/",
+      "source": "序 on 流动",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "前沿 | 风险、权利与治理平衡下的人工智能法律规制分析",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269032&idx=1&sn=d8b017748999f7b7529570d2e2bf97c1",
+      "source": "中国信息安全",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "利用AI人工智能辅助逆向分析",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625172&idx=2&sn=7dc471d313a719ac91ed09a25241f25d",
+      "source": "看雪学苑",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "决战 384 天：阿里与荣耀战略合作始末",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118390&idx=1&sn=671efca570af7cd8baee6e5a87bed856",
+      "source": "极客公园",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "关注 | 公安部网安局公布帮助信息网络犯罪活动罪5起典型案例",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269032&idx=2&sn=c8f10aaf92f97dd4978b10734990f9c9",
+      "source": "中国信息安全",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "信息噪音",
+      "url": "https://tumutanzi.com/archives/17665/",
+      "source": "土木坛子",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "价格行为学 - 震荡日里的 Limit Order Market 与被套解套逻辑",
+      "url": "https://blog.forecho.com/price-action-rose-limit-order-market.html",
+      "source": "forecho's Blog",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "价格行为学 - Rose 的微观读盘法则：Bad Signal Bar、实体重叠与配对原则",
+      "url": "https://blog.forecho.com/price-action-rose-micro-reading-rules.html",
+      "source": "forecho's Blog",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "从定期扫描到持续检测：AI时代的漏洞管理正在发生变化",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544719&idx=1&sn=3ed5a9ec886eb658a745564d18fc3bed",
+      "source": "数世咨询",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "从ClientHello结构到服务端指纹、反向代理架构与ECH",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190266&idx=1&sn=ce0c17b1ea32f6b47aca831a9fd44874",
+      "source": "黑鸟",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "中美都在管机器人，为什么我仍认定合作是唯一出路",
+      "url": "https://lukefan.com/2026/12/07/civilian-robots-china-hardware-american-brains/",
+      "source": "老范讲故事｜AI、大模型与商业世界的故事",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "两姨外戚",
+      "url": "https://dyrnq.com/%e4%b8%a4%e5%a7%a8%e5%a4%96%e6%88%9a/",
+      "source": "博客",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "东晋门阀执政",
+      "url": "https://dyrnq.com/%e4%b8%9c%e6%99%8b%e9%97%a8%e9%98%80%e6%89%a7%e6%94%bf/",
+      "source": "博客",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "【漏洞通告】Microsoft Exchange Server欺骗漏洞（CVE-2026-145693）",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494431&idx=1&sn=cd806b9506bb14fa0b89a36b68cd960a",
+      "source": "绿盟科技CERT",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "【安全圈】黑客竟是我自己🤡广联智通(GL.iNet)承认建立反向Shell 安全研究员误以为是黑客活动",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080255&idx=1&sn=7540de8861d2a8762b78f64fbd94dc62",
+      "source": "安全圈",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "【安全圈】芝奇官网下载链接被篡改：灯控包藏后门，官方沉默",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080255&idx=2&sn=ed0c8899d6e70ed883bcfddfa8b0d3ac",
+      "source": "安全圈",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "【安全圈】Chrome 弃用旧版 Win10：浏览器内置探针扫描 TPM 与安全启动",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080255&idx=3&sn=2ec92620d78790dea20bf9acfa5bb5a6",
+      "source": "安全圈",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "【在野利用】Microsoft Exchange Server OWA 跨站脚本漏洞(CVE-2026-145693)安全风险通告",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508346&idx=1&sn=16d9e2e64ed1fbd0e89b6bf91596cd2b",
+      "source": "奇安信 CERT",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "source": "The Hacker News",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "“产、学、研、用”四方共话抗量子密码迁移提速",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUyMDQ4OTkyMg==&mid=2247556664&idx=2&sn=1c5e231e9dee2bef554c34f78d751cf0",
+      "source": "安全419",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "smbc-source-oct-2026",
+      "url": "https://kitploit.com/en/tools/github/pavja2/smbc-source-oct-2026",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "smbc-source-oct-2026",
+      "url": "https://kitploit.com/en/tools/github/pavja2/smbc-source-oct-2026",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "scanopy v0.20.3",
+      "url": "https://kitploit.com/en/posts/scanopy-fcda42489fc86a97",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "scanopy v0.20.3",
+      "url": "https://kitploit.com/en/posts/scanopy-fcda42489fc86a97",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "safeclone",
+      "url": "https://kitploit.com/en/tools/github/hamarshehmhmd/safeclone",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "safeclone",
+      "url": "https://kitploit.com/en/tools/github/hamarshehmhmd/safeclone",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "redwitness v1.7.0",
+      "url": "https://kitploit.com/en/posts/redwitness-e7146265c254ad12",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "redwitness v1.7.0",
+      "url": "https://kitploit.com/en/posts/redwitness-e7146265c254ad12",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "pocget",
+      "url": "https://kitploit.com/en/tools/github/0xtrx/pocget",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "pocget",
+      "url": "https://kitploit.com/en/tools/github/0xtrx/pocget",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "open-suite",
+      "url": "https://kitploit.com/en/tools/github/open-web-security/open-suite",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "open-suite",
+      "url": "https://kitploit.com/en/tools/github/open-web-security/open-suite",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "n0n retailer claims: 8 of 12 sites run Bloomreach",
+      "url": "https://ransomnews.com/n0n-retail-claims-bloomreach-search-data-2026/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "libreOSINT",
+      "url": "https://kitploit.com/en/tools/github/nullkristaps/libreosint",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "libreOSINT",
+      "url": "https://kitploit.com/en/tools/github/nullkristaps/libreosint",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "frigate v0.18.4",
+      "url": "https://kitploit.com/en/posts/frigate-553fd2402a4a07d1",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "frigate v0.18.4",
+      "url": "https://kitploit.com/en/posts/frigate-553fd2402a4a07d1",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "dsh-infinite-gen-5 v1.6.0",
+      "url": "https://kitploit.com/en/posts/dsh-infinite-gen-5-5dbe123417373ab8",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "dsh-infinite-gen-5 v1.6.0",
+      "url": "https://kitploit.com/en/posts/dsh-infinite-gen-5-5dbe123417373ab8",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "claude-react-security",
+      "url": "https://kitploit.com/en/tools/github/parmarg/claude-react-security",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "claude-react-security",
+      "url": "https://kitploit.com/en/tools/github/parmarg/claude-react-security",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "ai-security-audit-skills",
+      "url": "https://kitploit.com/en/tools/github/wangssc/ai-security-audit-skills",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "ai-security-audit-skills",
+      "url": "https://kitploit.com/en/tools/github/wangssc/ai-security-audit-skills",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Your bank may have sent your SSN to Reddit and X",
+      "url": "https://www.malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x",
+      "source": "Malwarebytes",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "WordPress + Cloudflare 免费提速指南：从 9.2 秒到 230ms、PageSpeed 98/100 满分（附排障实录）",
+      "url": "https://kerrynotes.com/wordpress-cloudflare-speed-optimization-guide/",
+      "source": "Kerry的学习笔记",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Why Erasure Coding on Tape Is NOT a Category Error",
+      "url": "https://blog.save-web.org/blog/2026/12/08/why-erasure-coding-on-tape-is-not-a-category-error/",
+      "source": "Save the Web Project",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "What could go wrong, AI edition",
+      "url": "https://shostack.org/blog/what-could-go-wrong-ai-edition/",
+      "source": "Shostack & Friends Blog",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "What Is Social Engineering? Tactics, Examples & How to Defend Your Website",
+      "url": "https://blog.sucuri.net/2026/12/what-is-social-engineering-tactics-examples-how-to-defend-your-website.html",
+      "source": "Sucuri Blog",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "What Is Social Engineering? Tactics, Examples & How to Defend Your Website",
+      "url": "https://blog.sucuri.net/2026/12/what-is-social-engineering-tactics-examples-how-to-defend-your-website.html",
+      "source": "Sucuri Blog",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "What Is Social Engineering? Tactics, Examples & How to Defend Your Website",
+      "url": "https://blog.sucuri.net/2026/12/what-is-social-engineering-tactics-examples-how-to-defend-your-website.html",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless",
+      "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable",
+      "source": "Deeplinks",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Update Mon Dec  7 15:48:30 UTC 2026",
+      "url": "https://github.com/trickest/cve/commit/0fd2a727ec1da891bc9f6b1a29d23b5ab44ae073",
+      "source": "Recent Commits to cve:main",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+      "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "US Power Giant NRG Reveals Customer Data Theft",
+      "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+      "source": "SecurityWeek",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "UN Refugee Agency says 660,000 impacted by data breach",
+      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "U.S. CISA adds Microsoft Exchange Server flaw to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+      "source": "Security Affairs",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Transnet declares force majeure after cyber incident disrupts South African ports",
+      "url": "https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html",
+      "source": "Security Affairs",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Toots 447 2026 Nov.22 - Nov.28",
+      "url": "https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261128/",
+      "source": "左素生",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "The Pre-Quantum Review: Seven Questions to Answer Before You Migrate",
+      "url": "https://blog.qualys.com/category/qualys-insights",
+      "source": "Qualys Security Blog",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "The Gentlemen list Allianz Life, breached in 2025",
+      "url": "https://ransomnews.com/allianz-life-the-gentlemen-ransomware-claim-2026/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "source": "The Hacker News",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "The 2026 AI Threat Landscape: From AI-Assisted Cybercrime to Autonomous Attacks",
+      "url": "https://flashpoint.io/blog/the-2026-ai-threat-landscape-from-ai-assisted-cybercrime-to-autonomous-attacks/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "source": "The Hacker News",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+      "url": "https://isc.sans.edu/diary/rss/33584",
+      "source": "SANS Internet Storm Center, InfoCON: green",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Shadowbroker v0.9.86",
+      "url": "https://kitploit.com/en/posts/shadowbroker-abe57081031f6890",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Shadowbroker v0.9.86",
+      "url": "https://kitploit.com/en/posts/shadowbroker-abe57081031f6890",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Seven Years Running: Akamai Named a 2026 Gartner Peer Insights™ Customers’ Choice for Cloud WAAP",
+      "url": "https://www.akamai.com/blog/security/2026/dec/akamai-named-2026-gartner-customers-choice-cloud-waap",
+      "source": "Blog",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "SSH Bots Guess the Default Usernames of AI Agents",
+      "url": "https://zeltser.com/ssh-bots-ai-agent-accounts",
+      "source": "Lenny Zeltser",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "SSH Bots Guess the Default Usernames of AI Agents",
+      "url": "https://zeltser.com/ssh-bots-ai-agent-accounts",
+      "source": "Lenny Zeltser",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "RustScan – Fast Port Scanner That Hands Open Ports to Nmap",
+      "url": "https://www.darknet.org.uk/2026/12/rustscan-fast-port-scanner-nmap/",
+      "source": "Darknet.org.uk",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "RustScan – Fast Port Scanner That Hands Open Ports to Nmap",
+      "url": "https://www.darknet.org.uk/2026/12/rustscan-fast-port-scanner-nmap/",
+      "source": "Darknet.org.uk",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "RustScan – Fast Port Scanner That Hands Open Ports to Nmap",
+      "url": "https://www.darknet.org.uk/2026/12/rustscan-fast-port-scanner-nmap/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+      "url": "https://therecord.media/reddit-online-safety-uk-fine",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "RedTeamTools",
+      "url": "https://kitploit.com/en/tools/github/lengjibo/redteamtools",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "RedTeamTools",
+      "url": "https://kitploit.com/en/tools/github/lengjibo/redteamtools",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "React Router 漏洞：无需登录即可导致 web 应用崩溃",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527905&idx=1&sn=7f482ea4cb2852859083289d670614d8",
+      "source": "代码卫士",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Privacy Violations in LLMs",
+      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "source": "Schneier on Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+      "source": "The Hacker News",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "PocOrExp_in_Github",
+      "url": "https://kitploit.com/en/tools/github/ycdxsb/pocorexp_in_github",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "PocOrExp_in_Github",
+      "url": "https://kitploit.com/en/tools/github/ycdxsb/pocorexp_in_github",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Più libri più liberi: Guerra profonda alla fiera della piccola e media editoria",
+      "url": "https://dicorinto.it/guerra-profonda/piu-libri-piu-liberi-guerra-profonda-alla-fiera-della-piccola-e-media-editoria/",
+      "source": "Arturo Di Corinto",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "source": "The Hacker News",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+      "url": "https://isc.sans.edu/diary/rss/33582",
+      "source": "SANS Internet Storm Center, InfoCON: green",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "source": "The Hacker News",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Nestlé probes $80m ransom claim; NYCERS, Swiss bank listed",
+      "url": "https://ransomnews.com/nestle-emperador-nycers-maerki-baumann-claims-2026/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "NSA Post-Quantum Cryptography Advisory: What CISOs Should Do Next",
+      "url": "https://www.netspi.com/blog/executive-blog/ciso-perspectives/nsa-post-quantum-cryptography-advisory-what-cisos-should-do-next/",
+      "source": "NetSPI",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Mobile-Security-Framework-MobSF v4.7.1",
+      "url": "https://kitploit.com/en/posts/mobile-security-framework-mobsf-669dd7fc519f8632",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Mobile-Security-Framework-MobSF v4.7.1",
+      "url": "https://kitploit.com/en/posts/mobile-security-framework-mobsf-669dd7fc519f8632",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+      "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+      "source": "SecurityWeek",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Minimax M4 粉碎了美国黄仁勋的算力神话！价格屠夫",
+      "url": "https://www.ccgxk.com/emlog_dev/956.html",
+      "source": "独元殇 Web 出海  ⭐️",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Microsoft warns of actively exploited Exchange Server zero-day vulnerability",
+      "url": "https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html",
+      "source": "Security Affairs",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+      "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+      "source": "SecurityWeek",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Matt Pocock 的 Agent Skills 源码通读：40 个 skill 各自解决什么问题",
+      "url": "https://blog.diqigan.cn/posts/coding/ai/mattpocock-skills-source-reading.html",
+      "source": "刘拾柒的个人博客",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Magnitude 开源引擎实测：把 SSD 当「显存扩展」，让 100GB 大模型跑在 24GB 显卡上",
+      "url": "https://blog.upx8.com/Magnitude-SSD-100GB-24GB",
+      "source": "黑海洋 - AI工具与技术教程｜免费资源与开发实战",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "LG Energy Solution resumes production at seven plants after global cyberattack",
+      "url": "https://securityaffairs.com/204874/hacking/lg-energy-solution-resumes-production-at-seven-plants-after-global-cyberattack.html",
+      "source": "Security Affairs",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Intelligenza artificiale nelle PMI: rischi, responsabilità e clausole contrattuali",
+      "url": "https://www.ictsecuritymagazine.com/notizie/intelligenza-artificiale-nelle-pmi-clausole-contrattuali/",
+      "source": "ICT Security Magazine",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+      "url": "https://isc.sans.edu/diary/rss/33580",
+      "source": "SANS Internet Storm Center, InfoCON: green",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "How a Multi-Brand Retail Organization Uses Interactive Malware Analysis to Support Cybersecurity Operations",
+      "url": "https://any.run/cybersecurity-blog/retail-group-success-story/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Hackers claim they leaked Liberty Mutual customers’ home photos",
+      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos",
+      "source": "Malwarebytes",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Guerra profonda alla Sapienza di Roma",
+      "url": "https://dicorinto.it/guerra-profonda/guerra-profonda-alla-sapienza-di-roma/",
+      "source": "Arturo Di Corinto",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Greece takes tax portal offline amid investigation into cyberattack",
+      "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "GitHub 热门项目周刊 · 第 40 期 · 2026 年第 50 周",
+      "url": "https://www.dqzboy.com/20503.html",
+      "source": "浅时光博客",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "From Specifying Actions to Specifying What We Want",
+      "url": "https://danielmiessler.com/blog/specifying-what-we-want?utm_source=rss&utm_medium=feed&utm_campaign=website",
+      "source": "Daniel Miessler",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "From Roblox to Adult Content in Three Seconds",
+      "url": "https://bfore.ai/report/from-roblox-to-adult-content-in-three-seconds/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Falso avviso dell’Agenzia delle Entrate: un allegato ZIP distribuisce ValleyRAT",
+      "url": "https://www.d3lab.net/falso-avviso-dellagenzia-delle-entrate-un-allegato-zip-distribuisce-valleyrat/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Falso avviso dell’Agenzia delle Entrate: un allegato ZIP distribuisce ValleyRAT",
+      "url": "https://www.d3lab.net/falso-avviso-dellagenzia-delle-entrate-un-allegato-zip-distribuisce-valleyrat/",
+      "source": "D3Lab",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "FBI Most Wanted Fraudster Returned From Vietnam to Face $142M Medicare Charges",
+      "url": "https://thecyberexpress.com/medicare-fraud-scheme-lab-owner-back/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "DoorDash (2026) - 273,905,108 breached accounts",
+      "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "DoorDash (2026) - 273,905,108 breached accounts",
+      "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+      "source": "Have I Been Pwned latest breaches",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Don't wait for the patch: how to find your risk before vendor coverage arrives",
+      "url": "https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk",
+      "source": "Tenable Blog",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Dictation on a Foot Pedal, a Hotkey and a Mouse Button",
+      "url": "https://danielmiessler.com/blog/dictation-pedal-key-mouse?utm_source=rss&utm_medium=feed&utm_campaign=website",
+      "source": "Daniel Miessler",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+      "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+      "source": "SecurityWeek",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "DEMAND 研究：中期肝癌的一线治疗可以不做介入？ #ESMOAsia26",
+      "url": "http://whyes.org/2026/demand-atezo-bev-tace-esmo-asia",
+      "source": "whyes 的博客",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Crittografia post-quantistica: prepararsi oggi alle minacce di domani",
+      "url": "https://cert-agid.gov.it/news/crittografia-post-quantistica-prepararsi-oggi-alle-minacce-di-domani/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Crittografia post-quantistica: ACN accelera, la sfida italiana dei 33 milioni di certificati di firma digitale",
+      "url": "https://www.ictsecuritymagazine.com/notizie/crittografia-post-quantistica-acn-servizi-fiduciari/",
+      "source": "ICT Security Magazine",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Conference hacking events with Intigriti: a light-touch option for businesses",
+      "url": "https://www.intigriti.com/blog/business-insights/conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses",
+      "source": "Intigriti",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "CVE-2010-2883漏洞分析报告",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625172&idx=1&sn=de3a2b55be131e711ec1c93d34560b1b",
+      "source": "看雪学苑",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "CNCERT | 关于“银狐”木马“灰鹦（G04）”团伙攻击态势深入分析报告",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269032&idx=3&sn=52823ff7365a59f69e281cd6782707d7",
+      "source": "中国信息安全",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Breach of Confidence: 07 December 2026",
+      "url": "https://javvadmalik.com/2026/12/07/breach-of-confidence-07-december-2026/",
+      "source": "Javvad Malik",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+      "url": "https://therecord.media/lg-energy-cyberattack-factories",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Bain-Backed WHI Pulls Tokyo IPO Days Before Listing After Cyberattack",
+      "url": "https://thecyberexpress.com/whi-cyberattack-derails-billion-tokyo-ipo/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Australia’s Cyber Rulebook Isn’t Law, but It Decides Which Systems Are Allowed to Run",
+      "url": "https://thecyberexpress.com/information-security-manual-asd-framework/",
+      "source": "Over Security",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Architectural fitness functions that scale past one repository",
+      "url": "https://www.sonarsource.com/blog/architectural-fitness-functions/",
+      "source": "Sonar Blog",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds",
+      "url": "https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds",
+      "source": "Deeplinks",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Apache 不打算修复这个严重的 Submarine 漏洞",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527905&idx=2&sn=79c4774b0caf32001af50e9918f99467",
+      "source": "代码卫士",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "source": "The Hacker News",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "Anthropic与OpenAI证实互联网关键密码技术存在安全缺陷；CNCERT起底“灰鹦（G04）”：十二条投毒链专猎跨境办公人群｜牛览",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143495&idx=2&sn=1e0a1d6eb71118071508344a4f398097",
+      "source": "安全牛",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "AI安全案例分析｜一封邮件就能偷走企业数据？Microsoft 365 Copilot 遭遇三条零点击攻击链",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyMTI0NjA3OA==&mid=2247495816&idx=1&sn=3ed15267da1cfaebbbed5d6b3b35cb63",
+      "source": "M01N Team",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "source": "The Hacker News",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "AI 商业化的两个新问题：如何向用户收钱，如何替用户花钱",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118395&idx=1&sn=e8fa7549b5e8a1fc65a9b751bf3c5dc3",
+      "source": "极客公园",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "AI exploits drive new high for ransomware, are cyber stocks linked to AI, & the news - Lauren Winchester - ESW #488",
+      "url": "http://sites.libsyn.com/18678/ai-exploits-drive-new-high-for-ransomware-are-cyber-stocks-linked-to-ai-the-news-lauren-winchester-esw-488",
+      "source": "Security Weekly Podcast Network (Audio)",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "AI and hybrid warfare: MI6 warns of growing threats to democracies",
+      "url": "https://securityaffairs.com/204790/intelligence/ai-and-hybrid-warfare-mi6-warns-of-growing-threats-to-democracies.html",
+      "source": "Security Affairs",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "AI Coding 团队如何管理 API 调用成本？体验 APINebula 的团队管理功能",
+      "url": "https://www.iyouhun.com/post-319.html",
+      "source": "游魂博客",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "A week in security (November 30 – December 6)",
+      "url": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6",
+      "source": "Malwarebytes",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "5 Actionable Steps to Eliminate Shadow AI",
+      "url": "https://www.akamai.com/blog/ai/2026/dec/5-actionable-steps-to-eliminate-shadow-ai",
+      "source": "Blog",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "360发布11月勒索软件态势报告：攻击链走向AI化，供应链、OT 资产成新软肋",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587361&idx=1&sn=4273b4270b873c35253972d80595985c",
+      "source": "360数字安全",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "2026年的年底，北京下雪了",
+      "url": "https://www.xiabingbao.com/post/2026-bg-snow-tpoopk.html",
+      "source": "蚊子的前端博客",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "2026年11月阅读书摘",
+      "url": "https://www.domon.cn/2026-11yue-yue-du-shu-zhai/",
+      "source": "Dennis",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
+    {
+      "title": "2026 AI 安全年报：从\"一句话越权\"到\"13 分钟 4.8 万次攻击\"",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486379&idx=1&sn=23776b9c9c3d22a488289a2a57458eb4",
+      "source": "天黑说嘿话",
+      "date": "2026-12-08",
+      "page": "2026/2026-12-08.html"
+    },
     {
       "title": "黄仁勋：我从不搞末位淘汰",
       "url": "https://blog.est.im/2026/stdin-24",
