@@ -1,7 +1,791 @@
 {
-  "updated_at": "2027-01-01 10:15:24",
-  "total": 73906,
+  "updated_at": "2027-01-02 09:50:20",
+  "total": 74018,
   "articles": [
+    {
+      "title": "黑科技，让安卓上直接跑 Winodws 应用程序！",
+      "url": "https://www.ccgxk.com/984.html",
+      "source": "独元殇 Web 出海  ⭐️",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "魔法对冲的独立博客，是否还有意义",
+      "url": "https://fxpai.com/article/mofaduichongdedulibokewoshifouhaiyouyiyi",
+      "source": "非学·派'",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "马斯克500亿美元数据中心遭上诉：40位居民开价1.5亿美元，要么买断要么隔音",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI4NjEyMDk0MA==&mid=2649852415&idx=1&sn=5a78b4e1a7a355142958a26186d0947f",
+      "source": "红日安全",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "风骚律师s04e01",
+      "url": "https://www.seis-jun.xyz/blog/2027-01-01-better-call-saul-s04e01.html",
+      "source": "SEISAMUSE",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "陶哲轩说的认知肥胖是什么？普通人怎么用AI练脑子？",
+      "url": "https://lukefan.com/2027/01/01/ai-cognitive-obesity-terence-tao-brain-gym/",
+      "source": "老范讲故事｜AI、大模型与商业世界的故事",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "闲谈 “AI 驱动的网络安全攻击狂潮”",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUxMjkxMzY2OA==&mid=2247483892&idx=1&sn=fad8a2b4fdd4130e4e5a8a6108db283a",
+      "source": "执经衡门",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "钻咖和她的朋友们，2026年都在读什么？",
+      "url": "https://www.yystv.cn/p/14835",
+      "source": "游研社",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "诚邀渠道合作伙伴共启新征程",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539868&idx=4&sn=82888e812a3c9ad62027dd1c6bbef83e",
+      "source": "火绒安全",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "让ChatGPT为我写的一封年度信",
+      "url": "https://www.moeworld.top/2027/01/01/%e8%ae%a9chatgpt%e4%b8%ba%e6%88%91%e5%86%99%e7%9a%84%e4%b8%80%e5%b0%81%e5%b9%b4%e5%ba%a6%e4%bf%a1/",
+      "source": "晓空blog",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "网络安全市场：饿狗争食",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI0NDA5MDYyNA==&mid=2648257417&idx=1&sn=2d6c5c1a0b2ad0e3c6697007fe68a00d",
+      "source": "皮相",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "筹笔驿",
+      "url": "https://blog.wohin.me/morning/chou-bi-yi/",
+      "source": "Fernweh",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "笔记：2026年咬人画的-美术小课堂总结",
+      "url": "https://mag267.github.io/2026/12/31/summary-yaoren-2026/",
+      "source": "Mag's Blog",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "科斯定理：很多外部性问题，真正的障碍是交易成本",
+      "url": "https://www.jeffjade.com/2027/01/01/268-coase-theorem/",
+      "source": "晚晴幽草轩",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "用ai搓了一个休闲小游戏",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1NTUzMjUzMQ==&mid=2247484841&idx=1&sn=05763914de7f95b00aecd630bd12cf76",
+      "source": "汉客儿",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "火绒小问答——「企业版」组织架构功能介绍",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539868&idx=2&sn=1a1744cd7364eb1c13dc1a0875e75ffe",
+      "source": "火绒安全",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "浏览器指纹锁定真实设备：账号盗用溯源与企业防护实践",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNTA4NDAwOQ==&mid=2650737103&idx=1&sn=f807a67a2ca0b8b6a189c20373fbc27a",
+      "source": "信息时代的犯罪侦查",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "每周高级威胁情报解读(2026.12.25~12.31)",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247522018&idx=1&sn=5f368b2a568539ab0c12d3580c45e8ef",
+      "source": "奇安信威胁情报中心",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "最新微博：2027 年 1 月 1 日",
+      "url": "https://www.changhai.org/articles/miscellaneous/blog/202701.php#latest",
+      "source": "卢昌海个人主页",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "新域名上线！（而且备案了）",
+      "url": "https://blog.yukiakari.net/2027/01/beian-and-new-site-domain/",
+      "source": "Cysime Moflu",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "文章分类与统计",
+      "url": "https://blog.wohin.me/post-categories/",
+      "source": "Fernweh",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "按喇叭的司机",
+      "url": "https://www.seis-jun.xyz/blog/2027-01-02-wait-for-greenlight.html",
+      "source": "SEISAMUSE",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "愿新岁所行皆坦途，所求皆如愿。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5Mjc3MDM2Mw==&mid=2651145004&idx=1&sn=69976a9b220bd2488fc63442ca9492f3",
+      "source": "吾爱破解论坛",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "感谢愿意把时间花给我的人",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490184&idx=1&sn=5e16e53f21a9c3d0b17f7f752d770dfc",
+      "source": "青衣十三楼飞花堂",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "快报 | 美芯片管制法案元旦成法、iOS零点击漏洞工具包在野迭代……",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269723&idx=1&sn=c4e6906a794c94423ced6503c9764ae5",
+      "source": "中国信息安全",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "岁启 2027｜聚力守安，攻防不止",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4ODYzMjU0NQ==&mid=2652318676&idx=1&sn=84a6314865d83389c80245c91e55ed7e",
+      "source": "网安国际",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "学校的文创，有点泛滥了",
+      "url": "https://fxpai.com/article/xuexiaodewenchuangyoudianfanlanle",
+      "source": "非学·派'",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "周五求职专栏 | 新年，新局，新出发",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625834&idx=2&sn=b9d927f5e8bb9e11c7be0de6368ce08c",
+      "source": "看雪学苑",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "发布 ｜ 《中华人民共和国人工智能法（草案）》征求意见稿全文",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269728&idx=1&sn=66df9ed78e21aaeabf4523a966a5b122",
+      "source": "中国信息安全",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "全球多家银行业将网络安全列为首要任务：不惜成本阻止黑客入侵",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247545111&idx=1&sn=ece61af4a7f02b436affe89f60a4a5dc",
+      "source": "数世咨询",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "免费开源的解压缩软件——7-Zip-zstd 26.7 64位美化版",
+      "url": "https://masuit.net/179",
+      "source": "懒得勤快的博客_互联网分享精神",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "免费停车两小时，我却连半小时都不敢停",
+      "url": "https://www.seis-jun.xyz/blog/2027-01-01-parking-fee.html",
+      "source": "SEISAMUSE",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "元旦・新序｜岁启新章，万事可期",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNTQxMjQyNg==&mid=2247495076&idx=1&sn=cc1ea9ae123c39360eab763f60fdd47b",
+      "source": "锦行科技",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "允许生活留白 Making Room for the Unplanned",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUyMTUwMzI3Ng==&mid=2247486674&idx=1&sn=ee225d017860b3e170c701281d4a352c",
+      "source": "OnionSec",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "修修补补又一年——2027 年元旦感言",
+      "url": "https://fxpai.com/article/xiububuyouyinian-2027nianyuandanganyan",
+      "source": "非学·派'",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "供应链安全威胁档案周报——W53",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247522018&idx=2&sn=644ae657adc08b97f362f8963e87dbcb",
+      "source": "奇安信威胁情报中心",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "佳 2026",
+      "url": "https://z.arlmy.me/posts/YearlyBest/YearlyBest_2026/",
+      "source": "左素生",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "休息",
+      "url": "https://www.seis-jun.xyz/blog/2027-01-02-rest.html",
+      "source": "SEISAMUSE",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "从IOS 27漏洞利用工具包d0wnp0ur、P7到DarkSword挂马潮",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193348&idx=1&sn=b99de0ae0cdcbe8e1113ecbe00baa304",
+      "source": "黑鸟",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "为何桌面台历至今未没落",
+      "url": "https://jiangcl.com/5257",
+      "source": "蒙需",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "为了少翻几本规范，我给自己做了个给排水规范库",
+      "url": "https://fxpai.com/article/water-design-code-library",
+      "source": "非学·派'",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "一个打工人的 8 年阅读迁移史：加班、辞职、生死与 AI 冲击",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU0MzgzNTU0Mw==&mid=2247486176&idx=1&sn=4019a4c0423b11b031656bfed61aca93",
+      "source": "漏洞战争",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "【重磅发布】银企直联攻击事件关联漏洞自查工具",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNzcxNTczNA==&mid=2247488546&idx=1&sn=b2db1a8e316551714dbdab4d3ad38a14",
+      "source": "Beacon Tower Lab",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "【火绒安全周报】多所高校发布紧急通知/日韩政府网站遭攻击",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539868&idx=3&sn=df1941418a89567fd124327b75d23e33",
+      "source": "火绒安全",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "【密码学工程专题】后量子 TLS 1.3 与 X.509 证书链握手实验室：TCP IW10 悬崖、1-MSS 分片与 MTC/KEMTLS 推演",
+      "url": "https://quant67.com/post/crypt/pqc-migration/pqc-tls-lab.html",
+      "source": "土法炼钢兴趣小组",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "【安全圈】网络攻击一个月内“攻陷”美国五州，弗吉尼亚州宣布进入紧急状态",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080587&idx=1&sn=25dfa1f19156c55ecb48b70e0c7bf2e5",
+      "source": "安全圈",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "【安全圈】法国国家安全证件局官网遭黑客入侵，护照、驾照办理等服务全面暂停",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080587&idx=2&sn=ed81f8db008dcd1bb61fbc31189829b7",
+      "source": "安全圈",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "【安全圈】P-256 正式被弃用！美国五部门点名 4 类高危加密算法，2027 年底后禁用",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080587&idx=3&sn=420b50472c75224ca892754c2d7c2f02",
+      "source": "安全圈",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "《折光旅人》：我的第一款个人小游戏",
+      "url": "https://www.dqzboy.com/20520.html",
+      "source": "浅时光博客",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "worldmonitor — Updated!",
+      "url": "https://kitploit.com/en/posts/worldmonitor-e81ce55cda5aba3c",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "worldmonitor — Updated!",
+      "url": "https://kitploit.com/en/posts/worldmonitor-e81ce55cda5aba3c",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "trap",
+      "url": "https://dyrnq.com/trap/",
+      "source": "博客",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "maltrail v4.0",
+      "url": "https://kitploit.com/en/posts/maltrail-3ba1bd71d9a43791",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "maltrail v4.0",
+      "url": "https://kitploit.com/en/posts/maltrail-3ba1bd71d9a43791",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "jumpserver — Updated!",
+      "url": "https://kitploit.com/en/posts/jumpserver-ef88affd1c1e90f1",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "jumpserver — Updated!",
+      "url": "https://kitploit.com/en/posts/jumpserver-ef88affd1c1e90f1",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "glibc提权漏洞PoC公开：排查与加固",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486713&idx=1&sn=f720d72df1f6f12da84827a5decf7893",
+      "source": "天黑说嘿话",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "frigate v0.19.0-beta1",
+      "url": "https://kitploit.com/en/posts/frigate-4585fe42557d7fbb",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "frigate v0.19.0-beta1",
+      "url": "https://kitploit.com/en/posts/frigate-4585fe42557d7fbb",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "docker run –init",
+      "url": "https://dyrnq.com/docker-run-init/",
+      "source": "博客",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "[安全周报] 中国支付机构迎来 AI 辅助攻击浪潮，Webmin 未认证伪造登录拿 root、Dokploy 部署注入，蜜罐观测到下载执行投递链（2026-12-28）",
+      "url": "https://www.paddysun.top/archives/5787",
+      "source": "Under the Sun with Paddy",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Zoho Confirms Employee Credentials Stolen in Social Engineering Attack",
+      "url": "https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html",
+      "source": "Security Affairs",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Zine#61 - 讓生活慢下來一些、Internet Friends、高能動性",
+      "url": "https://taxodium.ink/61.html",
+      "source": "Taxodium",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Zine#61 - 讓生活慢下來一些、Internet Friends、高能動性",
+      "url": "https://taxodium.ink/61.html",
+      "source": "Taxodium",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "source": "The Hacker News",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Windows 内核驱动 Fuzz 实战：kAFL + 结构感知（CLFS 与 bindflt 两例）",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625834&idx=1&sn=b469d89cf822c11decb5a514c67b4474",
+      "source": "看雪学苑",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "What Should a Voice Agent Remember When You Interrupt It?",
+      "url": "https://blog.aeilot.top/2026/12/31/interrupting-haru/",
+      "source": "Louis C Deng's Blog",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Update Fri Jan  1 16:09:36 UTC 2027",
+      "url": "https://github.com/trickest/cve/commit/da897027b349b1c5fb85480fcb51173e6a83edfc",
+      "source": "Recent Commits to cve:main",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "U.S. CISA adds Halo Service Solutions HaloPSA flaw to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/207013/security/u-s-cisa-adds-halo-service-solutions-halopsa-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+      "source": "Security Affairs",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "The Hacker News",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "The Will Come Soft Rains, Identity, Agentic AI, Brent Midwood, and More... - Brent Midwood - SWN #647",
+      "url": "http://sites.libsyn.com/18678/the-will-come-soft-rains-identity-agentic-ai-brent-midwood-and-more-brent-midwood-swn-647",
+      "source": "Security Weekly Podcast Network (Audio)",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 1 (2027)",
+      "url": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-1-9/",
+      "source": "SentinelOne",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "The Cyber Express Weekly Roundup: Coinbase Theft, Woolworths’ A$1 Billion Loss, and More",
+      "url": "https://thecyberexpress.com/weekly-roundup-coinbase-woolworths-cyberattack/",
+      "source": "Over Security",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "The 30-minute New Year security reset",
+      "url": "https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset",
+      "source": "Malwarebytes",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653120156&idx=1&sn=9a845d789f5b2f6099aaf6d7d87d6f27",
+      "source": "极客公园",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Should auld LLVM be forgot?",
+      "url": "https://maskray.me/blog/should-auld-llvm-be-forgot",
+      "source": "MaskRay",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Ransomware 2026 in review: 12,738 claims, 1,184 confirmed",
+      "url": "https://ransomnews.com/ransomware-2026-year-in-review/",
+      "source": "Over Security",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Protecting a Game Account From Password-Stealing Malware",
+      "url": "https://0x3a.com/protect-game-account-from-stealing-malware/",
+      "source": "Everyday Computer Safety",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "source": "The Hacker News",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "ProjectDiscovery blames own agents for signed Nuclei stealer",
+      "url": "https://ransomnews.com/projectdiscovery-nuclei-templates-signed-stealer-2027/",
+      "source": "Over Security",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Overview of Content Published in December",
+      "url": "https://blog.didierstevens.com/2027/01/01/overview-of-content-published-in-december-11/",
+      "source": "Didier Stevens",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "North Korea, Where Cybercrime Pays the State’s Bills",
+      "url": "https://securityaffairs.com/207000/cyber-crime/north-korea-where-cybercrime-pays-the-states-bills.html",
+      "source": "Security Affairs",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Nopilot: Disabling Nonconsensual Code Reviews from GitHub Copilot",
+      "url": "https://soatok.blog/2027/01/01/nopilot-disabling-nonconsensual-code-reviews-from-github-copilot/",
+      "source": "Dhole Moments",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "source": "Over Security",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "NemoClaw v0.1.3",
+      "url": "https://kitploit.com/en/posts/nemoclaw-7c30fbf7763ce8a8",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "NemoClaw v0.1.3",
+      "url": "https://kitploit.com/en/posts/nemoclaw-7c30fbf7763ce8a8",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Malicious Word and Office Attachments: How to Handle Them Safely",
+      "url": "https://0x3a.com/handling-suspicious-office-attachments/",
+      "source": "Everyday Computer Safety",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control",
+      "url": "https://securityaffairs.com/207026/malware/linux-vc2-a-new-iot-botnet-combines-ddos-attacks-proxy-abuse-and-remote-control.html",
+      "source": "Security Affairs",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Latest post on Threads：2027.01.01",
+      "url": "https://www.changhai.org/articles/miscellaneous/eblog/2027.php#latest",
+      "source": "卢昌海个人主页",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "How to Tell If a WordPress Site Has Been Compromised and How to Clean It Up",
+      "url": "https://0x3a.com/signs-your-wordpress-site-is-compromised/",
+      "source": "Everyday Computer Safety",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "How Software Updates Are Kept Safe: Signed Code, HTTPS and Automatic Updates",
+      "url": "https://0x3a.com/how-software-updates-are-kept-safe/",
+      "source": "Everyday Computer Safety",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "How Ransomware Reaches a Computer and Why Offline Backups Matter",
+      "url": "https://0x3a.com/how-ransomware-reaches-your-computer/",
+      "source": "Everyday Computer Safety",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Health Insider Swapped Its Kilo Buy Buttons And Kept Publishing",
+      "url": "https://secjuice.com/health-insider-swapped-its-kilo-buy-buttons-and-kept-publishing/",
+      "source": "Over Security",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "G.O.S.S.I.P 2027 新年寄语",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502766&idx=1&sn=bbb06e07e21b5d0511dab59c17284d8f",
+      "source": "安全研究GoSSIP",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+      "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+      "source": "Schneier on Security",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "source": "The Hacker News",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Cyberattacks Disrupt Services of European Banks",
+      "url": "https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html",
+      "source": "Security Affairs",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "source": "The Hacker News",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Apktool v3.1.0",
+      "url": "https://kitploit.com/en/posts/apktool-4115130f3aeb0ede",
+      "source": "Kitploit — Hacking, PenTest, and Cybersecurity Tools for Your Security Arsenal!",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Apktool v3.1.0",
+      "url": "https://kitploit.com/en/posts/apktool-4115130f3aeb0ede",
+      "source": "KitPloit - PenTest Tools!",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Users’ Chat Titles and Location Data With Fraud Detection Vendor",
+      "url": "https://securityaffairs.com/206990/cyber-crime/anthropic-admits-sharing-claude-users-chat-titles-and-location-data-with-fraud-detection-vendor.html",
+      "source": "Security Affairs",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "source": "The Hacker News",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33666",
+      "source": "SANS Internet Storm Center, InfoCON: green",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "Agents Don’t Hallucinate",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "source": "Armin Ronacher's Thoughts and Writings",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "source": "The Hacker News",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "AI 网络攻击的下一步演进与爆炸半径",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzODQxMjM2NQ==&mid=2247502520&idx=1&sn=1669d7fd6f36a26c1a889027a250a675",
+      "source": "默安科技",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "2027 开年就折腾",
+      "url": "https://blog.est.im/2027/stdout.01",
+      "source": "est の 输入 输出和出入",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "2026年，出门三次，把博客重做了一遍",
+      "url": "https://bluehe.cn/archives/2026-year-in-review",
+      "source": "云心怀鹤",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "2026 年终总结",
+      "url": "https://bili33.top/posts/2026-year-end-summary/",
+      "source": "GamerNoTitle",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "2026 年个人总结",
+      "url": "https://blog.devtang.com/2027/01/01/2026-summary/",
+      "source": "唐巧的博客",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "2026 十二问",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5NDY4ODM1MA==&mid=2247486414&idx=1&sn=56554513fbd7a75a8351581594660b81",
+      "source": "吴鲁加",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "2026",
+      "url": "https://blog.lyunvy.top/2026/",
+      "source": "Blog | Lyunvy",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
+    {
+      "title": "2026",
+      "url": "https://www.jackpu.com/2026/",
+      "source": "Jack Pu's Blog (蒲小花的博客－ポーのブログ)",
+      "date": "2027-01-02",
+      "page": "2027/2027-01-02.html"
+    },
     {
       "title": "高危预警：iPhone点网页被控，短信相册全外泄",
       "url": "https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506404&idx=1&sn=60c0175bdb114d7f1d798712b84163f2",
